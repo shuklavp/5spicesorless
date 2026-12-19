@@ -213,7 +213,7 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }
                 }}
-                className="p-7 rounded-2xl bg-white dark:bg-[#0F1829] border border-slate-200 dark:border-slate-800 hover:border-[#DE2573]/60 transition-all flex flex-col justify-between group shadow-sm hover:shadow-md cursor-pointer"
+                className="p-7 rounded-2xl bg-white dark:bg-[#0F1829] border border-slate-200 dark:border-slate-800 hover:border-[#DE2573]/60 editorial-card flex flex-col justify-between group shadow-sm hover:shadow-md cursor-pointer"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between text-xs font-mono">

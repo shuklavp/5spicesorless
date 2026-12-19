@@ -55,7 +55,7 @@ export default function WritingBoard() {
               <a
                 key={essay.id || essay.slug}
                 href={storyUrl}
-                className="group rounded-3xl p-7 bg-white dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-berry-600 dark:hover:border-berry-500 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col justify-between"
+                className="group rounded-3xl p-7 bg-white dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-berry-600 dark:hover:border-berry-500 editorial-card flex flex-col justify-between"
               >
                 <div>
                   {/* Top Metadata: Date & Read Time */}

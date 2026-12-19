@@ -216,3 +216,100 @@
 .skip-link:focus {
   top: 1rem;
 }
+
+/* Editorial motion polish ------------------------------------------------ */
+
+/* Photo and sketch fade-in. Images are visible by default; only the small
+   inline script in ImageFade.astro adds these classes, and only to images
+   that have not finished loading. The animation ends at each image's own
+   opacity, so sketches that are deliberately faint stay faint. */
+@media (prefers-reduced-motion: no-preference) {
+  img.img-fade-pending {
+    opacity: 0 !important;
+  }
+  img.img-fade-in {
+    animation: img-editorial-fade 560ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+}
+@keyframes img-editorial-fade {
+  from { opacity: 0; }
+}
+
+/* Article cards: a slow, quiet settle on hover. At most a 2px lift and a
+   soft shadow, with the arrow gliding a little. */
+.editorial-card {
+  transition-property: transform, box-shadow, border-color, background-color;
+  transition-duration: 480ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.editorial-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -18px rgba(12, 20, 39, 0.45);
+}
+.dark .editorial-card:hover {
+  box-shadow: 0 10px 24px -16px rgba(0, 0, 0, 0.7);
+}
+.editorial-card svg {
+  transition: transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Mobile navigation panel: stays in the page and opens and closes with a
+   calm height and opacity change. */
+.mobile-menu {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 320ms ease,
+    visibility 0s linear 420ms;
+}
+.mobile-menu.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition:
+    grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 320ms ease,
+    visibility 0s linear 0s;
+}
+.mobile-menu-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+@media (min-width: 768px) {
+  .mobile-menu {
+    display: none;
+  }
+}
+
+/* Quiet confirmation messages on the newsletter and letterbox forms. */
+@media (prefers-reduced-motion: no-preference) {
+  .editorial-appear {
+    animation: editorial-appear 480ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+}
+@keyframes editorial-appear {
+  from { opacity: 0; transform: translateY(4px); }
+}
+
+/* Respect reduced motion: no transitions or animations, everything appears
+   at once in its final state. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+  .editorial-card:hover {
+    transform: none;
+  }
+}

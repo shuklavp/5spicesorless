@@ -3,6 +3,7 @@ import DeskPage from '../components/DeskPage.jsx';
 import Navbar from '../components/Navbar.jsx';
 import SeoHead from '../components/SeoHead.astro';
 import '../index.css';
+import ImageFade from '../components/ImageFade.astro';
 ---
 
 <!doctype html>
@@ -23,5 +24,6 @@ import '../index.css';
     <main id="main">
       <DeskPage client:load category="food" />
     </main>
+    <ImageFade />
   </body>
 </html>

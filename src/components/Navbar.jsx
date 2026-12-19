@@ -135,6 +135,8 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle Navigation Menu"
+            aria-expanded={mobileMenuOpen}
+            aria-controls="mobile-menu"
             className="md:hidden p-2.5 rounded-full border border-canvas-border dark:border-canvas-darkBorder text-ink-800 dark:text-stone-200 hover:border-berry-500 bg-canvas-subtle dark:bg-canvas-darkCard transition-colors"
           >
             {mobileMenuOpen ? <X className="w-5 h-5 text-berry-700" /> : <Menu className="w-5 h-5" />}
@@ -143,8 +145,16 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
       </div>
 
       {/* Mobile Menu Dropdown Panel */}
-      {mobileMenuOpen && (
-        <div className="md:hidden border-t border-canvas-border dark:border-canvas-darkBorder bg-white/98 dark:bg-canvas-dark/98 backdrop-blur-lg px-6 py-6 shadow-xl animate-fadeIn">
+      {/* Kept in the page so it can open and close smoothly. When closed it is
+          hidden from view, keyboard focus and screen readers. */}
+      <div
+        id="mobile-menu"
+        className={'mobile-menu md:hidden bg-white/98 dark:bg-canvas-dark/98 backdrop-blur-lg ' + (mobileMenuOpen ? 'is-open shadow-xl' : '')}
+        aria-hidden={!mobileMenuOpen}
+        inert={!mobileMenuOpen ? '' : undefined}
+      >
+        <div className="mobile-menu-inner">
+        <div className="border-t border-canvas-border dark:border-canvas-darkBorder px-6 py-6">
           <nav className="flex flex-col space-y-3">
             {navItems.map((item) => {
               const active = getIsActive(item);
@@ -182,7 +192,8 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
             })}
           </nav>
         </div>
-      )}
+        </div>
+      </div>
     </header>
   );
 }
