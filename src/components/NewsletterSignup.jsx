@@ -59,7 +59,7 @@ export default function NewsletterSignup({ id = 'newsletter', className = '' }) 
         </div>
 
         {status === 'done' ? (
-          <div role="status" className="flex items-start gap-3 text-sm text-ink-800 dark:text-ink-100">
+          <div role="status" className="editorial-appear flex items-start gap-3 text-sm text-ink-800 dark:text-ink-100">
             <Check className="w-5 h-5 mt-0.5 shrink-0 text-[#146B53] dark:text-[#6FD3B3]" aria-hidden="true" />
             <p>Thank you. You are on the list, and the next note will arrive on a Sunday.</p>
           </div>

@@ -1,0 +1,69 @@
+---
+// Gentle fade-in for photographs and sketches as they load.
+// Progressive enhancement only: the HTML and CSS leave every image at its normal
+// opacity, so images stay visible if JavaScript is off or fails. This script only
+// hides images that have not finished loading yet, then fades them in on load
+// (or on error, or after a safety timeout). It does nothing when the visitor
+// prefers reduced motion.
+---
+<script is:inline>
+  (function () {
+    try {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var PENDING = 'img-fade-pending';
+      var IN = 'img-fade-in';
+
+      function reveal(img) {
+        if (!img.classList.contains(PENDING)) return;
+        img.classList.remove(PENDING);
+        img.classList.add(IN);
+        var clear = function () {
+          img.classList.remove(IN);
+          img.removeEventListener('animationend', clear);
+        };
+        img.addEventListener('animationend', clear);
+        // Safety net in case the animation never reports its end.
+        setTimeout(clear, 1500);
+      }
+
+      function watch(img) {
+        if (img.dataset.fadeWatched) return;
+        img.dataset.fadeWatched = '1';
+        // Cached, already loaded or broken images are left exactly as they are.
+        if (img.complete) return;
+        img.classList.add(PENDING);
+        img.addEventListener('load', function () { reveal(img); }, { once: true });
+        img.addEventListener('error', function () { reveal(img); }, { once: true });
+        // Safety fallback so a stalled image never stays hidden.
+        setTimeout(function () { reveal(img); }, 4000);
+        // It may have finished between the check above and the listeners.
+        if (img.complete) reveal(img);
+      }
+
+      function scan(root) {
+        if (!root) return;
+        if (root.tagName === 'IMG') watch(root);
+        if (root.querySelectorAll) {
+          var list = root.querySelectorAll('img');
+          for (var i = 0; i < list.length; i++) watch(list[i]);
+        }
+      }
+
+      scan(document);
+
+      // Images added later, for example by React islands or the story filter.
+      if (window.MutationObserver) {
+        new MutationObserver(function (records) {
+          for (var i = 0; i < records.length; i++) {
+            var added = records[i].addedNodes;
+            for (var j = 0; j < added.length; j++) {
+              if (added[j].nodeType === 1) scan(added[j]);
+            }
+          }
+        }).observe(document.documentElement, { childList: true, subtree: true });
+      }
+    } catch (e) {
+      // Never let the fade interfere with showing the page.
+    }
+  })();
+</script>
