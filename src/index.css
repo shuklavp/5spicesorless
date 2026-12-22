@@ -181,6 +181,48 @@
   box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.6);
 }
 
+/* Inline links inside story prose: a subtle berry underline that strengthens on hover. */
+.story-prose a {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(212, 24, 108, 0.45);
+  transition: text-decoration-color 0.2s ease, color 0.2s ease;
+}
+
+.story-prose a:hover {
+  color: #D4186C;
+  text-decoration-color: #D4186C;
+}
+
+.dark .story-prose a {
+  text-decoration-color: rgba(233, 59, 134, 0.55);
+}
+
+.dark .story-prose a:hover {
+  color: #E93B86;
+  text-decoration-color: #E93B86;
+}
+
+/* Punchline highlight: a key line in the berry accent, used sparingly (2 or 3 per story).
+   Wrap the line in <span class="punchline">...</span>; add .punchline-italic for bold italics. */
+.story-prose .punchline,
+.story-prose .story-accent {
+  color: #D4186C;
+  font-weight: 500;
+}
+
+.story-prose .punchline-italic {
+  font-style: italic;
+  font-weight: 600;
+}
+
+.dark .story-prose .punchline,
+.dark .story-prose .story-accent {
+  color: #E93B86;
+}
+
 /* Keyboard focus: a visible two-tone ring that works on light and dark sections. */
 :where(a, button, summary, [role='button'], [tabindex]):focus-visible {
   outline: 2px solid #C2185B;

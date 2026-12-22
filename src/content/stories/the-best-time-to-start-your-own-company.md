@@ -94,6 +94,8 @@ There is an alluring trap in early enterprise romance. Far too many founders fal
 
 They treat early inefficiency like a badge of honour.
 
+I have written more about this in [Why Most Startups Should Stop Being a Startup and Behave Like Organisations](/stories/stop-being-a-startup/).
+
 The founders who survive and build enterprises that endure do something radically different. They begin with raw, unapologetic energy, but they quickly stop treating their business like a cute university project. They treat it with commercial dignity and rigorous fiscal discipline from day one.
 
 They do not waste hours on performative operations. They do not draft thirty-page distribution contracts when a clean Purchase Order solves the client's problem. They do not track twenty vanity metrics on an analytics dashboard when three cash-flow lines tell the unvarnished truth. And they never wait for macroeconomic conditions to turn favourable before picking up the telephone.

@@ -22,6 +22,7 @@ export const OG_IMAGES = {
   'teak-tables-above-mayfair': 'Blue ink sketch of readers at long tables in a library lined with bookshelves.',
   'the-art-of-the-blank-page': 'Blue ink sketch of people around a meeting-room table, one man listening with a notebook beside him.',
   'the-best-time-to-start-your-own-company': 'Blue ink sketch of two hands holding a purchase order.',
+  'stop-being-a-startup': 'Blue ink sketch of a long document checklist beside a stack of ring binders, a tied folder, a board folder and a pen.',
 };
 
 export function absoluteUrl(pathOrUrl, site) {

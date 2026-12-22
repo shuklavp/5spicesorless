@@ -269,6 +269,24 @@
       }
     ]
   },
+  "/illustrations/bean-bags-on-the-floor.png": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/optimized/bean-bags-on-the-floor.c030e9ce.480w.webp"
+      },
+      {
+        "w": 800,
+        "src": "/optimized/bean-bags-on-the-floor.c030e9ce.800w.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/optimized/bean-bags-on-the-floor.c030e9ce.1280w.webp"
+      }
+    ]
+  },
   "/illustrations/british-library-lucknow.png": {
     "width": 1376,
     "height": 768,
@@ -320,6 +338,24 @@
       {
         "w": 1400,
         "src": "/optimized/confidant-study-dark.49907313.1400w.webp"
+      }
+    ]
+  },
+  "/illustrations/due-diligence-checklist.png": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/optimized/due-diligence-checklist.e2738c50.480w.webp"
+      },
+      {
+        "w": 800,
+        "src": "/optimized/due-diligence-checklist.e2738c50.800w.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/optimized/due-diligence-checklist.e2738c50.1280w.webp"
       }
     ]
   },
