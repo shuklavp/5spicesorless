@@ -294,7 +294,7 @@ export default function AboutPage({ onNavigate }) {
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl lg:text-[32px] font-bold leading-snug text-white">
               &quot;When you are told you may never speak or write again, all the trivial anxieties of ambition evaporate. Surviving well is not about proving anything, it is about paying attention to what remains.&quot;
             </blockquote>
-            <p className="text-xs sm:text-sm text-sky-200/80 font-light leading-relaxed">
+            <p className="text-[15px] sm:text-base text-sky-200/80 font-light leading-relaxed">
               From assembling computers in a Lucknow bedroom to surviving a ten-hour craniotomy: life is measured by the clarity of your days, not the volume of your calendar.
             </p>
           </div>

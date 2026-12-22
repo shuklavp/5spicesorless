@@ -155,7 +155,7 @@ export default function CoreLevers() {
                 <div className="border-t border-slate-800/80 my-3.5" />
 
                 {/* Direct Executive Translation */}
-                <p className="text-xs sm:text-[13.5px] text-slate-200 leading-relaxed font-serif">
+                <p className="text-[15px] sm:text-base text-slate-200 leading-relaxed font-serif">
                   {lever.enterprise}
                 </p>
               </div>

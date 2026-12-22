@@ -64,7 +64,7 @@ export default function StoryPage({ slug, onNavigate }) {
 
         {/* Article Meta Header */}
         <div className="space-y-4 mb-10">
-          <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
+          <div className="flex flex-wrap items-center gap-3 text-xs font-mono tabular-nums">
             <span className="text-berry-700 dark:text-berry-300 bg-berry-50 dark:bg-canvas-darkCard px-3 py-1 rounded-full border border-berry-200 dark:border-canvas-darkBorder font-bold uppercase text-[11px]">
               {essay.category}
             </span>
@@ -166,7 +166,7 @@ export default function StoryPage({ slug, onNavigate }) {
                 </div>
                 <ul className="space-y-2.5">
                   {essay.takeaways.map((point, idx) => (
-                    <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-ink-800 dark:text-ink-100 font-medium">
+                    <li key={idx} className="flex items-start gap-3 text-[15px] sm:text-base text-ink-800 dark:text-ink-100 font-medium">
                       <span className="text-berry-700 dark:text-berry-400 font-bold mt-0.5">•</span>
                       <span className="leading-relaxed">{point}</span>
                     </li>
@@ -456,7 +456,7 @@ export default function StoryPage({ slug, onNavigate }) {
             <div className="font-serif text-xl font-bold text-ink-900 dark:text-white">
               Written by Vivek Shukla
             </div>
-            <p className="text-xs sm:text-sm text-ink-600 dark:text-ink-300 font-light leading-relaxed">
+            <p className="text-[15px] sm:text-base text-ink-600 dark:text-ink-300 font-light leading-relaxed">
               Advisor, operator, and storyteller with Lucknow roots. Decades of building category-creating enterprises and navigating life with patience taught him the quiet power of simplification.
             </p>
             <div className="pt-2 flex items-center justify-center sm:justify-start gap-4">
