@@ -19,7 +19,7 @@ Every company was once a startup. Yes, even Google and Apple.
 
 There are a few types of startups, and the easiest way to put them in a bucket is to look at the stage of their life: a concept or an idea, some product, early traction, with employees or without, bootstrapped or funded by an angel, a seed round, a Series A and so on. Yet they all walk the same road towards becoming something lasting. A few friends catch a spark, form a team and decide to work towards it. While they are building the idea and chasing customers, they incorporate the company and decide their ownership percentages. Often one of them takes on the paperwork. Very soon, they are a company.
 
-The world loves to call them a startup.
+<span class="punchline punchline-italic">The world loves to call them a startup.</span>
 
 It calls them a startup because the bigger companies, and society at large, see them as little kids who are just playing with toys. But in my view, a startup exists only until the company is incorporated.
 
@@ -51,7 +51,7 @@ The first checklist of documents was perhaps seven pages long, and I returned it
 
 Their lawyers later told me that we had closed quicker than they had seen before, as the average time between the term sheet and the money in the bank was anywhere between nine and twelve months. We did it in five.
 
-Why? Because we were organised.
+<span class="punchline">Why? Because we were organised.</span>
 
 I had received, and listened to, a lot of guidance from my former bosses and friends. Not everyone is lucky.
 
