@@ -72,7 +72,7 @@ export default function FoodDeskPage() {
               className="group rounded-3xl p-7 bg-white dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-berry-600 dark:hover:border-berry-500 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col justify-between"
             >
               <div>
-                <div className="flex items-center justify-between text-xs font-mono tracking-wider mb-4">
+                <div className="flex items-center justify-between text-xs font-mono tracking-wider mb-4 tabular-nums">
                   <span className="text-ink-500 dark:text-ink-300 font-medium">{story.date}</span>
                   <div className="flex items-center gap-1.5 text-berry-700 dark:text-berry-400 font-semibold">
                     <Clock className="w-3.5 h-3.5" />
@@ -84,7 +84,7 @@ export default function FoodDeskPage() {
                   {story.title}
                 </h3>
 
-                <p className="text-xs sm:text-sm text-ink-600 dark:text-ink-300 font-light leading-relaxed line-clamp-3 mb-6">
+                <p className="text-[15px] sm:text-base text-ink-600 dark:text-ink-300 font-light leading-relaxed line-clamp-3 mb-6">
                   {story.subtitle || story.summary}
                 </p>
               </div>
@@ -112,7 +112,7 @@ export default function FoodDeskPage() {
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl font-bold leading-snug text-white">
               &quot;In Lucknow cooking, the nose delivers judgement before the spoon ever reaches the tongue. Good food does not need thirty spices, it needs honest aroma, deliberate heat, and respect for the pot.&quot;
             </blockquote>
-            <p className="text-xs sm:text-sm text-amber-200/80 font-light leading-relaxed">
+            <p className="text-[15px] sm:text-base text-amber-200/80 font-light leading-relaxed">
               Five spices or fewer: clearing executive fatigue, cooking for pure joy, and the lost art of patient simmering.
             </p>
           </div>

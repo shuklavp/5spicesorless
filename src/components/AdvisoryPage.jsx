@@ -275,7 +275,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
                       >
                         {pillar.badge}
                       </span>
-                      <span className="font-mono text-xs font-bold text-muted-400">
+                      <span className="font-mono text-xs font-bold text-muted-400 tabular-nums">
                         {pillar.number}
                       </span>
                     </div>
@@ -292,7 +292,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
                     </div>
 
                     {/* Summary */}
-                    <p className="text-sm text-[#475569] dark:text-[#CBD5E1] leading-relaxed">
+                    <p className="text-[15px] text-[#475569] dark:text-[#CBD5E1] leading-relaxed">
                       {pillar.summary}
                     </p>
                   </div>
@@ -323,7 +323,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
             <h2 className="font-serif text-2xl md:text-4xl font-bold mb-4">
               When Founders Reach Out
             </h2>
-            <p className="text-sm md:text-base text-gray-300 leading-relaxed">
+            <p className="text-[15px] md:text-base text-gray-300 leading-relaxed">
               Most advisory conversations do not start in calm weather. They begin when a specific operational bottleneck threatens execution speed or personal clarity.
             </p>
           </div>
@@ -335,13 +335,13 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
                 key={b.num}
                 className="p-7 rounded-2xl bg-[#111C35]/70 border border-[#1E293B] hover:border-gray-600 transition-colors"
               >
-                <span className="text-xs font-mono text-[#38BDF8] block mb-2 font-bold">
+                <span className="text-xs font-mono text-[#38BDF8] block mb-2 font-bold tabular-nums">
                   {b.num}
                 </span>
                 <h3 className="font-serif text-lg font-bold text-white mb-2">
                   {b.title}
                 </h3>
-                <p className="text-sm text-gray-300 leading-relaxed">
+                <p className="text-[15px] text-gray-300 leading-relaxed">
                   {b.description}
                 </p>
               </div>
@@ -372,7 +372,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
             <h2 className="font-serif text-2xl md:text-4xl font-bold mb-4">
               We will not be a good fit if...
             </h2>
-            <p className="text-sm md:text-base text-white leading-relaxed">
+            <p className="text-[15px] md:text-base text-white leading-relaxed">
               Advisory only works when both sides share the same wavelength. I cap my advisory work to two or three founders at a time so I can be genuinely helpful. To protect both our calendars, here is where my approach will not work:
             </p>
           </div>
@@ -386,7 +386,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
                 <h3 className="font-serif text-lg font-bold mb-3 leading-snug">
                   Pitch Deck Decorators &amp; Buzzword Polishers
                 </h3>
-                <p className="text-xs md:text-sm text-[#475569] dark:text-[#CBD5E1] leading-relaxed font-light">
+                <p className="text-[15px] md:text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed font-light">
                   If you need an agency to produce glossy 60-slide presentations filled with consulting jargon to appease outsiders, traditional firms are built for that. I work with builders who prefer simple truths, clear unit economics, and one-page decision memos.
                 </p>
               </div>
@@ -400,7 +400,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
                 <h3 className="font-serif text-lg font-bold mb-3 leading-snug">
                   Meeting-First Cultures Equating Motion With Progress
                 </h3>
-                <p className="text-xs md:text-sm text-[#475569] dark:text-[#CBD5E1] leading-relaxed font-light">
+                <p className="text-[15px] md:text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed font-light">
                   If your leadership culture thrives on eight hours of back-to-back calendar syncs, endless committee sign-offs, and administrative noise, my philosophy will frustrate you. My approach is built on removing meetings so your team can do focused, uninterrupted work.
                 </p>
               </div>
@@ -414,7 +414,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
                 <h3 className="font-serif text-lg font-bold mb-3 leading-snug">
                   Leaders Looking for an Agreeable Echo Chamber
                 </h3>
-                <p className="text-xs md:text-sm text-[#475569] dark:text-[#CBD5E1] leading-relaxed font-light">
+                <p className="text-[15px] md:text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed font-light">
                   I bring warm quiet courtesy (tehzeeb) and zero ego into every conversation, but I will never tell you what you want to hear just to keep you comfortable. If you are not open to hearing an unvarnished operator assessment of where things are stalling, we will waste each other’s time.
                 </p>
               </div>
@@ -432,7 +432,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-ink-950 dark:text-white mb-3">
                 Start an Honest Conversation
               </h2>
-              <p className="text-sm text-[#475569] dark:text-[#94A3B8] leading-relaxed">
+              <p className="text-[15px] text-[#475569] dark:text-[#94A3B8] leading-relaxed">
                 Tell me briefly about where your company stands, which collaboration mode fits best, and where you are feeling friction.
               </p>
             </div>
@@ -443,7 +443,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
                 <h3 className="font-serif text-xl font-bold text-ink-950 dark:text-white mb-2">
                   Your note has been received in confidence.
                 </h3>
-                <p className="text-sm text-[#334155] dark:text-[#CBD5E1] leading-relaxed">
+                <p className="text-[15px] text-[#334155] dark:text-[#CBD5E1] leading-relaxed">
                   Thank you for reaching out. I review all incoming enquiries personally and will reply within 48 hours to schedule a confidential preliminary conversation.
                 </p>
               </div>
@@ -593,7 +593,7 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl font-bold leading-snug text-white">
               &quot;In boardroom storms and founder bottlenecks, the greatest asset is not a clever slide deck. It is an experienced, calm voice that refuses to panic.&quot;
             </blockquote>
-            <p className="text-xs sm:text-sm text-rose-200/80 font-light leading-relaxed">
+            <p className="text-[15px] sm:text-base text-rose-200/80 font-light leading-relaxed">
               A Ben to your Jules: confidential founder counsel, zero corporate theatre, and the quiet courage to make bold moves with steady backing.
             </p>
           </div>

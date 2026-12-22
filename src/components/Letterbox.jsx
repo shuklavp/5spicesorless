@@ -221,7 +221,7 @@ export default function Letterbox() {
                             {cat.label}
                           </span>
                         </div>
-                        <p className="text-[11px] text-ink-600 dark:text-ink-300 font-light leading-snug">
+                        <p className="text-sm text-ink-600 dark:text-ink-300 font-light leading-snug">
                           {cat.description}
                         </p>
                       </button>

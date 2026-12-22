@@ -5,9 +5,20 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    /* Use only the real font files: no faux bold or faux italic. */
+    font-synthesis: none;
+  }
   body {
     font-family: 'Fraunces', 'Playfair Display', Georgia, serif !important;
     font-optical-sizing: auto;
+  }
+  /* Even line lengths in headings, no single-word last lines in paragraphs. */
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
   }
 }
 
@@ -151,6 +162,7 @@
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   display: flex;
   align-items: center;
   justify-content: center;
