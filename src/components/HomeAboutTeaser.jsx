@@ -16,13 +16,6 @@ export default function HomeAboutTeaser() {
             }}
           />
 
-          {/* Section Kicker Header */}
-          <div className="relative z-10 flex items-center gap-2 mb-6">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#C2185B] dark:text-[#F06292] font-bold">
-              THE MAN BEHIND THE DESKS · VIVEK SHUKLA
-            </span>
-          </div>
-
           {/* Left-Aligned Quote & Bio */}
           <div className="space-y-6 text-left relative z-10 max-w-3xl">
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-snug">

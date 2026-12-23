@@ -93,13 +93,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
             <span>Back to Advisory Overview</span>
           </a>
 
-          {/* Kicker badge */}
-          <div className="flex items-center gap-2.5 mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#E11D74] animate-pulse" />
-            <span className="font-mono text-xs tracking-widest uppercase text-white/70">
-              Hands-on Leadership • Pillar 01
-            </span>
-          </div>
 
           {/* Headline */}
           <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.05]">
@@ -130,9 +123,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
           
           {/* Left Column: Context */}
           <div className="md:col-span-6">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#B85028] block mb-3 font-semibold">
-              01 / The Context
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
               Why scale breaks execution speed.
             </h2>
@@ -148,9 +138,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
 
           {/* Right Column: Philosophy */}
           <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] md:pl-12">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#B85028] block mb-3 font-semibold">
-              02 / The Philosophy In Practice
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
               Subtraction over addition.
             </h2>
@@ -174,9 +161,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
         <div className="max-w-5xl mx-auto">
           
           <div className="mb-14">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#B85028] block mb-2 font-semibold">
-              03 / Tangible Deliverables
-            </span>
             <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111]">
               What we build and cleanse together.
             </h2>
@@ -189,9 +173,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
             
             {/* Memo 01 */}
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#E11D74] tracking-widest block mb-2">
-                DELIVERABLE 01
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 The Communication Audit
               </h3>
@@ -202,9 +183,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
 
             {/* Memo 02 */}
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#E11D74] tracking-widest block mb-2">
-                DELIVERABLE 02
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Single-Page Decision Memos
               </h3>
@@ -215,9 +193,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
 
             {/* Memo 03 */}
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#E11D74] tracking-widest block mb-2">
-                DELIVERABLE 03
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Unit Economics & Delivery Alignment
               </h3>
@@ -228,9 +203,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
 
             {/* Memo 04 */}
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#E11D74] tracking-widest block mb-2">
-                DELIVERABLE 04
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Inflection Point Triage & Sync
               </h3>
@@ -249,9 +221,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
       {/* ========================================================================= */}
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="mb-12">
-          <span className="font-mono text-xs uppercase tracking-widest text-[#B85028] block mb-2 font-semibold">
-            04 / Collaboration Fit
-          </span>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
             Is this the right fit for your stage?
           </h2>
@@ -329,9 +298,6 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
         <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#EAE5DF] shadow-md relative overflow-hidden">
           
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#B85028] block mb-2 font-semibold">
-              Confidential Preliminary Review
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
               Inquire Regarding A Working Partner
             </h2>

@@ -90,12 +90,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
             <span>Back to Advisory Overview</span>
           </a>
 
-          <div className="flex items-center gap-2.5 mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#5B3DF5] animate-pulse" />
-            <span className="font-mono text-xs tracking-widest uppercase text-white/70">
-              Building New Ideas • Pillar 02
-            </span>
-          </div>
 
           <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.05]">
             Testing New <span className="italic font-normal font-serif text-[#818CF8]">Ground</span>.
@@ -120,9 +114,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 items-start">
           <div className="md:col-span-6">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#5B3DF5] block mb-3 font-semibold">
-              01 / The Real Cost of Assumptions
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
               The pitch deck versus customer ground truth.
             </h2>
@@ -137,9 +128,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
           </div>
 
           <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] md:pl-12">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#5B3DF5] block mb-3 font-semibold">
-              02 / The Operating Philosophy
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
               Battle-tested operator scrutiny.
             </h2>
@@ -159,9 +147,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
       <section className="w-full bg-white py-20 px-6 md:px-12 lg:px-16 border-y border-[#EAE5DF]">
         <div className="max-w-5xl mx-auto">
           <div className="mb-14">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#5B3DF5] block mb-2 font-semibold">
-              03 / Tangible Deliverables
-            </span>
             <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111]">
               What we validate and architect together.
             </h2>
@@ -172,9 +157,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#5B3DF5] tracking-widest block mb-2">
-                DELIVERABLE 01
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Customer Problem Validation
               </h3>
@@ -184,9 +166,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
             </div>
 
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#5B3DF5] tracking-widest block mb-2">
-                DELIVERABLE 02
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Category Creation Stress-Testing
               </h3>
@@ -196,9 +175,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
             </div>
 
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#5B3DF5] tracking-widest block mb-2">
-                DELIVERABLE 03
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Lean Operating Architecture
               </h3>
@@ -208,9 +184,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
             </div>
 
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#5B3DF5] tracking-widest block mb-2">
-                DELIVERABLE 04
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Frank Committee Reports
               </h3>
@@ -225,9 +198,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
       {/* 5. FIT MATRIX */}
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="mb-12">
-          <span className="font-mono text-xs uppercase tracking-widest text-[#5B3DF5] block mb-2 font-semibold">
-            04 / Studio & Fund Fit
-          </span>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
             Where this collaboration generates high return.
           </h2>
@@ -298,9 +268,6 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
       <section id="inquiry" className="py-20 px-6 md:px-12 lg:px-16 max-w-4xl mx-auto">
         <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#EAE5DF] shadow-md relative overflow-hidden">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#5B3DF5] block mb-2 font-semibold">
-              Start An Honest Conversation
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
               Explore an EIR or Studio Collaboration
             </h2>

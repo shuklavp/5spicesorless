@@ -1,6 +1,6 @@
 // src/components/AboutPage.jsx
 import React from 'react';
-import { ArrowLeft, ArrowUpRight, Compass, Feather, Flame, Linkedin, Sparkles, Utensils } from 'lucide-react';
+import { ArrowUpRight, Flame, Linkedin } from 'lucide-react';
 import Img from './Img.jsx';
 
 export default function AboutPage({ onNavigate }) {
@@ -10,15 +10,6 @@ export default function AboutPage({ onNavigate }) {
         
         
 
-        {/* Section Kicker */}
-        <div className="flex items-center gap-3 mb-8">
-          <Feather className="w-4 h-4 text-berry-700" />
-          <span className="text-xs font-mono tracking-widestEditorial uppercase text-ink-700 dark:text-ink-200 font-bold">
-            ABOUT · THE PHILOSOPHY & THE MEMOIR
-          </span>
-          <div className="h-px bg-canvas-border dark:bg-canvas-darkBorder flex-1 ml-2" />
-        </div>
-
                 {/* The Genesis of Five Spices or Less Feature Block */}
         <div className="rounded-3xl p-8 sm:p-12 lg:p-16 bg-[#120D0A] border-2 border-[#38261A] shadow-2xl relative overflow-hidden mb-16 transition-colors duration-300">
           
@@ -26,12 +17,7 @@ export default function AboutPage({ onNavigate }) {
           <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-amber-600/10 rounded-full blur-[160px] pointer-events-none" />
 
           {/* Block Header */}
-          <div className="relative z-10 max-w-4xl mb-12 space-y-4">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-950/80 border border-amber-800/80 text-amber-200 text-xs font-mono font-bold uppercase tracking-wider">
-              <Utensils className="w-3.5 h-3.5 text-amber-400" />
-              <span>THE GENESIS OF FIVE SPICES OR LESS</span>
-            </div>
-
+          <div className="relative z-10 max-w-4xl mb-12">
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-white leading-[1.2] tracking-tight">
               &ldquo;Startups become confusing because they refuse to stop doing everything. If a dish can be extraordinary with five spices, an enterprise can be built on five core truths.&rdquo;
             </h2>
@@ -78,9 +64,6 @@ export default function AboutPage({ onNavigate }) {
           <div className="max-w-3xl space-y-6">
             {/* Header */}
             <div>
-              <span className="text-xs font-mono font-bold uppercase tracking-widest text-berry-700 dark:text-berry-400 block mb-2">
-                OPERATIONAL PRINCIPLES
-              </span>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#0C1427] dark:text-white">
                 Five Operational Ground Truths for Work &amp; Life
               </h2>
@@ -259,13 +242,7 @@ export default function AboutPage({ onNavigate }) {
             </div>
 
             {/* The Mission Today Callout */}
-            <div className="p-7 rounded-3xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder space-y-4">
-              <div className="flex items-center gap-2">
-                
-                <span className="text-xs font-mono uppercase tracking-widest text-berry-700 dark:text-berry-400 font-bold">
-                  The Mission Today
-                </span>
-              </div>
+            <div className="p-7 rounded-3xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder">
               <blockquote className="font-serif not-italic text-base sm:text-lg text-ink-900 dark:text-white font-medium leading-relaxed">
                 "I write because survival taught me to pay attention, and I advise because I know how lonely the founder's chair can get. No buzzwords, no posturing, and no desire to be bucketed. Just warm Lakhnawi tea, hard-won operational judgement, and steady counsel when things get noisy."
               </blockquote>
@@ -287,10 +264,6 @@ export default function AboutPage({ onNavigate }) {
         {/* Authentic About Page Footer Callout Banner */}
         <div className="mt-20 w-full p-8 sm:p-12 lg:p-14 rounded-3xl bg-[#0B1524] border border-[#162742] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="relative z-10 max-w-xl space-y-5">
-            <div className="flex items-center gap-2 text-xs font-mono tracking-widest font-bold text-sky-400 uppercase">
-              
-              <span>ON SURVIVAL &amp; SINCERITY</span>
-            </div>
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl lg:text-[32px] font-bold leading-snug text-white">
               &quot;When you are told you may never speak or write again, all the trivial anxieties of ambition evaporate. Surviving well is not about proving anything, it is about paying attention to what remains.&quot;
             </blockquote>

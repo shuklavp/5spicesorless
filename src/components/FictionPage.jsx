@@ -39,12 +39,6 @@ export default function FictionPage({ onNavigate, isDark }) {
           </div>
 
           <div className="relative z-20 max-w-xl p-8 sm:p-12 md:p-16 space-y-4">
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-mono uppercase tracking-widest text-[#736B63] font-bold">
-                FICTION & ORIGINAL NARRATIVES
-              </span>
-            </div>
-            
             <h1 className="font-serif text-5xl md:text-6xl font-bold text-[#1A1A1A] tracking-tight leading-[1.05]">
               Fiction.
             </h1>
@@ -58,10 +52,7 @@ export default function FictionPage({ onNavigate, isDark }) {
         {/* FEATURED STORY TEASER */}
         <div className="max-w-3xl mx-auto space-y-10">
           
-          <div className="border-b border-[#EAE5DF] pb-4 flex items-center justify-between">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#B85028] font-bold">
-              Upcoming Story Teaser
-            </span>
+          <div className="border-b border-[#EAE5DF] pb-4 flex items-center justify-end">
             <span className="font-mono text-xs text-[#736B63] flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5" /> 2 min read
             </span>
