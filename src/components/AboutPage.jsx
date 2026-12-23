@@ -49,9 +49,9 @@ export default function AboutPage({ onNavigate }) {
             <div className="lg:col-span-6 flex justify-center lg:justify-end select-none lg:-mr-8 xl:-mr-14">
               <div className="w-full max-w-xl sm:max-w-2xl lg:max-w-none">
                 <Img eager sizes="(min-width: 1024px) 50vw, 100vw"
-                  src="/genesis-kitchen.png"
+                  src="/genesis-kitchen-dark.png"
                   alt="Conversations in the kitchen over five spices"
-                  className="w-full h-auto object-contain invert brightness-95 opacity-90 contrast-110 drop-shadow-2xl scale-105 sm:scale-110 lg:scale-125 origin-center lg:origin-right"
+                  className="w-full h-auto object-contain opacity-95 scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right"
                 />
               </div>
             </div>
@@ -148,7 +148,15 @@ export default function AboutPage({ onNavigate }) {
                   onError={(e) => {
                     e.currentTarget.style.display = 'none';
                   }}
-                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="absolute inset-0 w-full h-full object-cover dark:hidden transition-transform duration-500 group-hover:scale-105"
+                />
+                <Img sizes="(min-width: 1024px) 480px, 90vw"
+                  src="/profile-sketch-dark.png"
+                  alt="Vivek Shukla"
+                  onError={(e) => {
+                    e.currentTarget.style.display = 'none';
+                  }}
+                  className="absolute inset-0 w-full h-full object-cover hidden dark:block transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
 

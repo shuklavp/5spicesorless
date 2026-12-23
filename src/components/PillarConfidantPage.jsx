@@ -78,7 +78,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
             src="/illustrations/confidant-study-dark.png"
             onError={(e) => { e.currentTarget.src = '/work-sketch.jpeg'; }}
             alt=""
-            className="h-full w-auto max-w-none object-contain object-right-bottom filter contrast-125 brightness-110 opacity-80 lg:opacity-90"
+            className="h-full w-auto max-w-none object-contain object-right-bottom opacity-85 lg:opacity-95"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#180A0C] via-[#180A0C]/80 via-40% to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#180A0C] via-transparent to-[#180A0C]/50" />

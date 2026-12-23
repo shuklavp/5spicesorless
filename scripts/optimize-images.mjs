@@ -37,6 +37,13 @@ function referencedPaths() {
     }
   };
   scan(path.join(root, 'src'));
+  // Also include sibling *-dark.png files for markdown/story illustrations when present in public/
+  for (const rel of [...found]) {
+    if (rel.endsWith('.png') && !rel.endsWith('-dark.png')) {
+      const darkRel = rel.replace(/\.png$/, '-dark.png');
+      if (fs.existsSync(path.join(publicDir, darkRel.slice(1)))) found.add(darkRel);
+    }
+  }
   return found;
 }
 const referenced = referencedPaths();

@@ -77,9 +77,9 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
         {/* Full-width container with uncropped artwork pinned right and seamless gradient */}
         <div className="absolute inset-0 pointer-events-none flex justify-end overflow-hidden">
           <Img eager sizes="1400px"
-            src="/work-sketch.jpeg"
+            src="/illustrations/operator-study-dark.png"
             alt=""
-            className="h-full w-auto max-w-none object-contain object-right-bottom filter contrast-110 brightness-90 opacity-40 lg:opacity-55"
+            className="h-full w-auto max-w-none object-contain object-right-bottom opacity-85 lg:opacity-95"
           />
           {/* Multi-layered soft vignette to dissolve harsh edges completely */}
           <div className="absolute inset-0 bg-gradient-to-r from-[#09111D] via-[#09111D]/85 via-50% to-transparent" />

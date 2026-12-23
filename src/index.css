@@ -174,23 +174,15 @@
   border-color: #A3124C;
 }
 
-/* Image plates inside markdown body */
+/* Image plates inside markdown body: borderless transparent sketches in both modes */
 .story-prose img {
-  border-radius: 1.5rem;
   margin: 2.5rem auto;
   max-height: 460px;
   object-fit: contain;
-  border: 1px solid #E2E8F0;
-  background-color: #F8FAFC;
-  padding: 1rem;
-}
-
-.dark .story-prose img {
-  /* Dark mode: the original royal-blue sketch sits on a cream "paper" card,
-     like a printed illustration set into the page. No inverted artwork. */
-  border-color: #DDD3BE;
-  background-color: #F6F1E7;
-  box-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.6);
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  box-shadow: none;
 }
 
 /* Inline links inside story prose: a subtle berry underline that strengthens on hover. */

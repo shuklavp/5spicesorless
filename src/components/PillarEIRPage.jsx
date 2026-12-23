@@ -78,7 +78,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
             src="/illustrations/eir-blueprint-dark.png"
             onError={(e) => { e.currentTarget.src = "/work-sketch.jpeg"; }}
             alt=""
-            className="h-full w-auto max-w-none object-contain object-right-bottom filter contrast-125 brightness-110 opacity-80 lg:opacity-90"
+            className="h-full w-auto max-w-none object-contain object-right-bottom opacity-85 lg:opacity-95"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#090E1D] via-[#090E1D]/80 via-40% to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#090E1D] via-transparent to-[#090E1D]/50" />
