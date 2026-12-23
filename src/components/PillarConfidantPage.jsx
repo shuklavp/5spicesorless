@@ -96,7 +96,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
           </h1>
 
           <p className="font-serif text-xl sm:text-2xl text-white/80 max-w-2xl leading-relaxed mb-10">
-            A calm, ego-free veteran in your corner when the founder seat gets noisy and the stakes are high.
+            A calm veteran with no ego, in your corner when the founder seat gets noisy and the stakes are high.
           </p>
 
           <div className="bg-[#240F12]/85 backdrop-blur-md border-l-2 border-[#E11D74] p-6 max-w-2xl rounded-r-xl shadow-lg">
@@ -119,24 +119,24 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
             </h2>
             <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
               <p>
-                When stakes are high, high-agency founders face an impossible bind. You cannot voice your deepest doubts, co-founder frictions, or acute fatigue to your board without risking their confidence. You cannot voice them to your employees without triggering panic.
+                When the stakes are high, driven founders face an impossible bind. You cannot voice your deepest doubts, co-founder troubles or plain exhaustion to your board without risking their confidence. You cannot voice them to your employees without triggering panic.
               </p>
               <p>
-                Most executive coaches bring rigid corporate frameworks, and most advisors offer superficial cheerleading or demand equity for introductions. You do not need someone giving you more tasks. You need a trusted confidant: someone who has navigated venture backing, executive pressure, and near-fatal crises, who can listen without judgement and offer quiet, unvarnished perspective.
+                Most executive coaches bring rigid corporate frameworks, and most advisors offer superficial cheerleading or demand equity for introductions. You do not need someone giving you more tasks. You need a trusted confidant: someone who has been through venture backing, executive pressure and near-fatal crises, who can listen without judgement and tell you honestly what they see.
               </p>
             </div>
           </div>
 
           <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] md:pl-12">
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
-              Quiet presence and unvarnished truth.
+              Calm company, and the plain truth.
             </h2>
             <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
               <p>
                 Like Robert De Niro in The Intern, this is the gift of a calm veteran in your corner. Someone who has raised institutional venture capital, survived being pronounced clinically dead, weathered boardroom storms, and exited with honour.
               </p>
               <p>
-                I have zero personal ambition to run your business, zero equity clawbacks, and zero tolerance for corporate posturing. We hold private, unhurried conversations grounded in quiet courtesy and practical wisdom. My role is to protect your sanity, help you separate temporary noise from real existential hazards, and give you the psychological safety to make bold, decisive choices.
+                I have no ambition to run your business, I am not after equity, and I have no time for corporate posturing. We talk privately and without hurry, courteously and practically. My role is to look after your peace of mind, help you tell a passing worry from a real danger, and give you room to make bold, clear decisions.
               </p>
             </div>
           </div>
@@ -151,7 +151,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
               How the advisory line operates.
             </h2>
             <p className="font-serif text-xl text-[#55524E] mt-3 max-w-2xl">
-              An unhurried, discreet advisory relationship structured for real emotional clarity.
+              A discreet advisory relationship, at an unhurried pace.
             </p>
           </div>
 
@@ -179,7 +179,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                 Crisis Calibration & Perspective
               </h3>
               <p className="font-serif text-base text-[#44403C] leading-relaxed">
-                When unexpected storms hit: key customer churn, investor friction, or cash bottlenecks, we restore perspective to help you separate acute noise from genuine structural threats.
+                When unexpected storms hit, such as a key customer leaving, investor trouble or a cash squeeze, we step back and work out what is a passing scare and what is a real threat.
               </p>
             </div>
 
@@ -221,7 +221,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
               <li className="flex items-start gap-3">
                 <Check className="w-5 h-5 text-emerald-600 mt-0.5 shrink-0" />
                 <span className="font-serif text-base text-[#2B2927]">
-                  Leaders navigating complex board politics, co-founder strain, or fatigue.
+                  Leaders dealing with difficult board politics, co-founder strain, or fatigue.
                 </span>
               </li>
               <li className="flex items-start gap-3">
@@ -272,7 +272,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
               Start a Quiet Conversation
             </h2>
             <p className="font-serif text-base text-[#55524E] mt-3">
-              If you are carrying heavy founder decisions and need an unhurried, confidential sounding board, send a short note. All notes remain strictly between us.
+              If you are carrying heavy founder decisions and need a confidential sounding board, send a short note. All notes remain strictly between us.
             </p>
           </div>
 

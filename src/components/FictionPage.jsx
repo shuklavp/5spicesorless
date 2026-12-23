@@ -46,7 +46,7 @@ export default function FictionPage({ onNavigate, isDark }) {
             </h1>
             
             <p className="font-serif text-base sm:text-lg text-[#33302B] dark:text-ink-300 dark:text-ink-300 leading-relaxed pt-2">
-              Imaginative landscapes, chance encounters, and quiet narratives told in unhurried prose. Here we step away from boardrooms and recipes to explore subtle friction, memory, and human connection.
+              Short stories about chance encounters and ordinary moments, told slowly. Here we step away from boardrooms and recipes, towards memory and how people connect.
             </p>
           </div>
         </div>
@@ -107,7 +107,7 @@ export default function FictionPage({ onNavigate, isDark }) {
               &quot;We write not to impress strangers, but to document hard-won lessons while we still have memory. The truest words are always those written after the applause has died down.&quot;
             </blockquote>
             <p className="text-[15px] sm:text-base text-purple-200/80 font-light leading-relaxed">
-              Field notes from thirty years of enterprise, survival, culinary physics, and roadside observations.
+              Field notes from thirty years of building companies, survival, cooking, and roadside observations.
             </p>
           </div>
           <div className="w-56 sm:w-72 shrink-0 flex items-center justify-center">

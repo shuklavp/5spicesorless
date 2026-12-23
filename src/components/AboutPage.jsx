@@ -17,7 +17,7 @@ export default function AboutPage({ onNavigate }) {
           {/* Block Header */}
           <div className="relative z-10 max-w-4xl mb-12">
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#0F172A] leading-[1.2] tracking-tight">
-              &ldquo;Startups become confusing because they refuse to stop doing everything. If a dish can be extraordinary with five spices, an enterprise can be built on five core truths.&rdquo;
+              &ldquo;Startups become confusing because they refuse to stop doing everything. A dish can be very good with five spices. A company can be built on a few plain truths too.&rdquo;
             </h2>
           </div>
 
@@ -27,19 +27,16 @@ export default function AboutPage({ onNavigate }) {
             {/* Left Column: Narrative */}
             <div className="lg:col-span-6 space-y-5 text-sm sm:text-base lg:text-lg text-[#273449] font-normal leading-relaxed">
               <p>
-                The idea behind Five Spices or Less was born over a stove during my days running SmarterHomes. A guest was over in the kitchen, and I was cooking black pepper chicken in a simple curry base using pure desi ghee.
+                During my SmarterHomes years, I invited a retired Indian Army Colonel over for dinner. I cooked black pepper chicken in pure desi ghee. The whole curry used just five spices: freshly crushed black pepper, salt, a pinch of turmeric, black cardamom, and whole star anise. Nothing else.
               </p>
               <p>
-                The dish called for exactly five spices: freshly crushed black pepper, salt, a pinch of turmeric, black cardamom, and whole star anise.
+                It tasted really good, and you could tell every spice apart. While I was cooking, I got curious and asked the Colonel how the army works operationally. He told me that a <em>paltan</em> (a unit) actually runs on simple, to-the-point communication, making sure nothing gets dropped, a routine process, and a feedback loop. I didn't expect that. I'd assumed the armed forces were full of complexity.
               </p>
               <p>
-                The curry turned out rich, with each element holding its ground without crowding the pot. As we sat by the flame, our conversation drifted to enterprise.
+                I told the Colonel early-stage companies mostly mess up because founders never stop adding things. The office gets crowded, the numbers get messy, and twenty small distractions eat up the week. What works is closer to that curry: five spices, or even fewer.
               </p>
               <p>
-                I remarked that early-stage ventures almost always lose their way because founders never learn how to stop adding. They clutter their offices, they clutter their operational metrics, and they get trapped in twenty trivial distractions.
-              </p>
-              <p>
-                That evening, the phrase stuck in my mind: Five Spices or Less. A quiet thought on cooking with fewer ingredients, and offering grounded advisory to founders who want to strip away the noise. I booked the domain that night on an impulse, let it simmer for years, and am now finally penning down the lessons.
+                As the evening progressed, the thought of Five Spices or Less as a guiding principle stayed with me. Later that night, I booked the domain on an impulse, got busy running and growing SmarterHomes, and left it sitting for years. I'm only now getting round to writing it all down.
               </p>
             </div>
 
@@ -48,7 +45,7 @@ export default function AboutPage({ onNavigate }) {
               <div className="w-full max-w-xl sm:max-w-2xl lg:max-w-none">
                 <Img eager sizes="(min-width: 1024px) 50vw, 100vw"
                   src="/genesis-kitchen-charcoal.png"
-                  alt="Conversations in the kitchen over five spices"
+                  alt="Minimalist charcoal sketch of two men talking in a kitchen beside a steaming kadhai and five spice bowls"
                   className="w-full h-auto object-contain scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right"
                 />
               </div>
@@ -63,7 +60,7 @@ export default function AboutPage({ onNavigate }) {
             {/* Header */}
             <div>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#0C1427] dark:text-white">
-                Five Operational Ground Truths for Work &amp; Life
+                Five Simple Rules for Work and Life
               </h2>
             </div>
 
@@ -73,35 +70,35 @@ export default function AboutPage({ onNavigate }) {
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">The Foundation:</strong>{' '}
-                  Unhurried patience with first principles. Whether building an enterprise or nurturing a relationship, when you get the basics right without cutting corners, the rest holds naturally.
+                  Patience with the basics. Whether you are building a company or looking after a relationship, get the basics right without cutting corners, and the rest holds.
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">Ground Truth:</strong>{' '}
-                  Knowing when to stop. Facing unvarnished reality early, and resisting the urge to over-tinker, over-process, or micromanage people into quiet frustration.
+                  Knowing when to stop. Face what is really happening early, and resist the urge to over-tinker, over-process, or micromanage people until they quietly resent it.
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">Cohesion:</strong>{' '}
-                  The quiet discipline of alignment. Consistent, transparent communication that softens friction, forgives human slips, and keeps partners bound together during rough weather.
+                  Talking to each other plainly and consistently. It softens disagreements, forgives human slips, and keeps partners together in rough weather.
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">Calculated Risk:</strong>{' '}
-                  Decisive courage when the stakes are real. Playing not to lose is the quietest route to failure, both in enterprise strategy and in personal life.
+                  Courage when the stakes are real. Playing not to lose is the quietest route to failure, in business and in personal life.
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">Restraint:</strong>{' '}
-                  Knowing when your part is finished. Stepping back with dignity, protecting your team, and choosing reputation, character, and honour over ego at every finish line.
+                  Knowing when your part is finished. Step back with dignity, protect your team, and put reputation, character and honour over ego at every finish line.
                 </span>
               </li>
             </ul>
@@ -266,7 +263,7 @@ export default function AboutPage({ onNavigate }) {
               &quot;When you are told you may never speak or write again, all the trivial anxieties of ambition evaporate. Surviving well is not about proving anything, it is about paying attention to what remains.&quot;
             </blockquote>
             <p className="text-[15px] sm:text-base text-sky-200/80 font-light leading-relaxed">
-              From assembling computers in a Lucknow bedroom to surviving a ten-hour craniotomy: life is measured by the clarity of your days, not the volume of your calendar.
+              From assembling computers in a Lucknow bedroom to surviving a ten-hour craniotomy: what counts is how you spend your days, not how full your calendar is.
             </p>
           </div>
           <div className="w-full md:w-[380px] lg:w-[420px] shrink-0 flex items-center justify-center p-2">

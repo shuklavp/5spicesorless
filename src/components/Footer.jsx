@@ -27,7 +27,7 @@ export default function Footer() {
             />
           </a>
           <p className="text-xs sm:text-sm text-slate-400 font-light max-w-sm leading-relaxed">
-            Observations on enterprise building, Awadhi kitchens, and living with patience. Published by Vivek Shukla from Kuala Lumpur.
+            Observations on building companies, Awadhi kitchens, and living with patience. Published by Vivek Shukla from Kuala Lumpur.
           </p>
           <div className="text-[11px] font-mono text-slate-400 pt-2 flex items-center gap-3">
             <span>© {new Date().getFullYear()} 5 Spices or Less. All rights reserved.</span>

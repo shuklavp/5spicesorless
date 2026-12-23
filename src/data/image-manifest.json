@@ -216,20 +216,20 @@
     ]
   },
   "/genesis-kitchen-charcoal.png": {
-    "width": 1376,
-    "height": 768,
+    "width": 1280,
+    "height": 720,
     "variants": [
       {
         "w": 480,
-        "src": "/optimized/genesis-kitchen-charcoal.70b1a264.480w.webp"
+        "src": "/optimized/genesis-kitchen-charcoal.2140271a.480w.webp"
       },
       {
         "w": 800,
-        "src": "/optimized/genesis-kitchen-charcoal.70b1a264.800w.webp"
+        "src": "/optimized/genesis-kitchen-charcoal.2140271a.800w.webp"
       },
       {
-        "w": 1376,
-        "src": "/optimized/genesis-kitchen-charcoal.70b1a264.1376w.webp"
+        "w": 1280,
+        "src": "/optimized/genesis-kitchen-charcoal.2140271a.1280w.webp"
       }
     ]
   },

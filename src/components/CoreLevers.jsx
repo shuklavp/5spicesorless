@@ -5,35 +5,35 @@ const levers = [
     num: "01",
     title: "The Foundations",
     grounding: "Patience with the base.",
-    enterprise: "Endurance is built in unglamorous unit economics and cash discipline, long before vanity metrics enter the room.",
+    enterprise: "A company lasts because of dull things: unit economics and cash discipline, long before anyone worries about vanity metrics.",
     kicker: "DISCIPLINE"
   },
   {
     num: "02",
     title: "Ground Truth",
     grounding: "Tasting without illusions.",
-    enterprise: "Unvarnished reality over comforting spreadsheets. In boardrooms and co-founder partnerships, plain truth builds unbreakable trust.",
+    enterprise: "Look at what is really happening, not the comforting spreadsheet. In boardrooms and between co-founders, plain truth builds trust.",
     kicker: "CANDOR"
   },
   {
     num: "03",
     title: "Cohesion",
     grounding: "The silent binder.",
-    enterprise: "Keeping mission, incentives, and execution cadence tightly aligned so teams move with speed and zero political friction.",
+    enterprise: "Keep the mission, the incentives and the day-to-day work pointing the same way, so teams move quickly without office politics.",
     kicker: "ALIGNMENT"
   },
   {
     num: "04",
     title: "Calculated Risk",
     grounding: "High flame with purpose.",
-    enterprise: "Playing not to lose guarantees slow attrition. Category leadership demands decisive, asymmetric bets when conviction matures.",
+    enterprise: "Playing not to lose is a slow way to fade. When you are sure, make the bold bet.",
     kicker: "CONVICTION"
   },
   {
     num: "05",
     title: "Restraint",
     grounding: "Discipline of the stop.",
-    enterprise: "Knowing when the work is resolved, resisting feature bloat, and having the courage to leave the core value uncrowded.",
+    enterprise: "Know when the work is done. Resist adding features, and leave the core of the product uncrowded.",
     kicker: "FOCUS"
   }
 ];
@@ -112,7 +112,7 @@ export default function CoreLevers() {
           </h2>
 
           <p className="mt-4 text-base sm:text-lg text-slate-200 font-serif leading-relaxed">
-            Five simple rules are enough to run any venture, and few enough that nothing gets lost. When you clear away the noise, what truly matters becomes obvious.
+            Five simple rules are enough to run any company. When you stop chasing everything, what matters becomes obvious.
           </p>
         </div>
 

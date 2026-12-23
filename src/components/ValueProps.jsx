@@ -10,11 +10,11 @@ const DESKS = [
     kicker: 'LIFE',
     title: 'Life, Relationships, & Perspective',
     summary:
-      'Life has a quiet way of teaching us through observation, patience, and warmth. I do not write to give romantic advice or pretend to be wise. I write about what growing up in a not-so-big city of Lucknow, learning the nuances of communication and tehzeeb, raising a daughter, and building things from scratch have taught me about becoming a kinder human being. Simple reflections on patience, fatherhood, and keeping your dignity intact.',
+      'Life teaches us through observation, patience and warmth, usually without much fuss. I do not write to give romantic advice or pretend to be wise. I write about what growing up in a not-so-big city of Lucknow, learning the nuances of communication and tehzeeb, raising a daughter, and building things from scratch have taught me about becoming a kinder human being. Simple reflections on patience, fatherhood, and keeping your dignity intact.',
     expectations: [
       'Why everyone should fall in love at least once in their lifetime',
-      'The quiet wisdom of long devotion and arranged partnerships',
-      'Perspective over panic: un-complicating everyday human life',
+      'Long devotion and arranged partnerships',
+      'Keeping everyday life uncomplicated',
     ],
     cadence: 'EVERY TWO WEEKS',
     cta: 'The Life Desk',
@@ -38,8 +38,8 @@ const DESKS = [
       'In Lucknow, where I come from, the nose makes the final judgement before the tongue ever gets a turn. Good food does not need thirty jars of spices. It needs good aroma, deliberate heat, and simple steps. I cook purely for the joy of it, using five spices or fewer. Every fortnight, I share one simple, comforting recipe that anyone can master.',
     expectations: [
       'One foolproof, tested recipe every fortnight',
-      'Mastering the 5-spice alchemy from Cumin to Aromatics',
-      'How deliberate cooking clears and calms a cluttered executive mind',
+      'Getting the five spices right, from cumin to the aromatics',
+      'How cooking something simple can settle a busy mind',
     ],
     cadence: 'FORTNIGHTLY RECIPE',
     cta: 'The Food Desk',
@@ -60,9 +60,9 @@ const DESKS = [
     kicker: 'WORK',
     title: 'Career, Startups & Boardrooms',
     summary:
-      'Thirty years of enterprise building ventures, nurturing teams, and learning what truly endures. From assembling computers in my Lucknow bedroom to navigating boardroom conversations, scaling hardware startups, and managing clean exits, I have seen what works and what is pure theatre. I share a weekly note on career navigation, practical leadership, and cutting through operational noise.',
+      'Thirty years of building companies, looking after teams, and learning what lasts. I started by putting computers together in my Lucknow bedroom. Since then I have sat through boardroom conversations, scaled hardware startups, and managed clean exits. I have seen what works and what is pure theatre. I share a weekly note on careers, practical leadership, and the work that actually matters.',
     expectations: [
-      'How to navigate organisational politics and accelerate career growth',
+      'Dealing with office politics and growing your career',
       'Building from zero: customer acquisition, hiring, and unit economics',
       'Investor relations, board dynamics, and the discipline of clean exits',
     ],
@@ -112,7 +112,7 @@ export default function ValueProps({ onNavigate }) {
               <span className="text-[#B85028] dark:text-[#E8895F] underline decoration-[#B85028]/60 dark:decoration-[#E8895F]/60 decoration-[1.5px] underline-offset-4 font-medium">
                 thirty years
               </span>{" "}
-              of loving, cooking, building companies, and surviving. I write to separate what truly matters from everyday noise, in the hope that these notes make your{" "}
+              of loving, cooking, building companies, and surviving. I write to sort out what truly matters, in the hope that these notes make your{" "}
               <span className="text-[#B85028] dark:text-[#E8895F] underline decoration-[#B85028]/60 dark:decoration-[#E8895F]/60 decoration-[1.5px] underline-offset-4 font-medium">
                 life
               </span>
