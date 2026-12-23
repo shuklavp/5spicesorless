@@ -88,7 +88,7 @@ Looking back, running a young company like an organisation comes down to a few q
 
 The heart can stay young, curious and full of energy. The paperwork, the people and the promises simply need a steady hand.
 
-I am putting together a free one-page starter checklist for founders. It is the starting point of my paid Founder Resource Kit. Use it, customise it, and if it helps, just send me a thanks note. And if you would like to work through it together, just schedule a call.
+I have put together [a free one-page starter checklist for founders](/checklist/). It is the starting point of my paid Founder Resource Kit. Use it, customise it, and if it helps, just send me a thanks note. And if you would like to work through it together, just schedule a call.
 
 > **Connected Note**
 >

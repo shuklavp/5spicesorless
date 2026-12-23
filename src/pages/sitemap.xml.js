@@ -15,6 +15,7 @@ const STATIC_PATHS = [
   '/food',
   '/work',
   '/terms',
+  '/checklist',
 ];
 
 export function GET({ site }) {
