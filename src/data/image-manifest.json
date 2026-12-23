@@ -683,6 +683,20 @@
       }
     ]
   },
+  "/illustrations/working-partner-table-dark.png": {
+    "width": 939,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/optimized/working-partner-table-dark.8f6d37e4.480w.webp"
+      },
+      {
+        "w": 939,
+        "src": "/optimized/working-partner-table-dark.8f6d37e4.939w.webp"
+      }
+    ]
+  },
   "/life-sketch-blue.png": {
     "width": 1200,
     "height": 896,
@@ -774,16 +788,16 @@
     ]
   },
   "/profile-sketch-charcoal.png": {
-    "width": 928,
+    "width": 864,
     "height": 1152,
     "variants": [
       {
         "w": 480,
-        "src": "/optimized/profile-sketch-charcoal.d498c243.480w.webp"
+        "src": "/optimized/profile-sketch-charcoal.bdbe73d7.480w.webp"
       },
       {
-        "w": 928,
-        "src": "/optimized/profile-sketch-charcoal.d498c243.928w.webp"
+        "w": 864,
+        "src": "/optimized/profile-sketch-charcoal.bdbe73d7.864w.webp"
       }
     ]
   },
