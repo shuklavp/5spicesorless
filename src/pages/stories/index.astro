@@ -36,20 +36,20 @@ categories.push({ key: 'fiction', label: 'Fiction' });
       </div>
 
       {/* Fiction spotlight */}
-      <section id="fiction" data-fiction-spotlight aria-labelledby="fiction-spotlight-title" class="relative mb-14 rounded-3xl bg-[#F7F4F0] border border-[#E3DEC3] shadow-lg overflow-hidden">
+      <section id="fiction" data-fiction-spotlight aria-labelledby="fiction-spotlight-title" class="relative mb-14 rounded-3xl bg-[#F7F4F0] dark:bg-canvas-darkCard border border-[#E3DEC3] dark:border-canvas-darkBorder shadow-lg overflow-hidden transition-colors duration-300">
         <div class="grid md:grid-cols-12 items-center">
           <div class="md:col-span-7 p-8 sm:p-12 space-y-4 order-2 md:order-1">
             <div class="flex flex-wrap items-center gap-3">
-              <span class="text-xs font-mono uppercase tracking-widest font-bold text-[#A3434A]">Fiction</span>
-              <span class="text-xs font-mono uppercase tracking-widest font-bold text-[#8A3A12] bg-white px-3 py-1 rounded-full border border-[#E3DEC3]">Coming soon</span>
+              <span class="text-xs font-mono uppercase tracking-widest font-bold text-[#A3434A] dark:text-berry-400">Fiction</span>
+              <span class="text-xs font-mono uppercase tracking-widest font-bold text-[#8A3A12] dark:text-amber-300 bg-white dark:bg-canvas-dark px-3 py-1 rounded-full border border-[#E3DEC3] dark:border-canvas-darkBorder">Coming soon</span>
             </div>
-            <h2 id="fiction-spotlight-title" class="font-serif text-3xl sm:text-4xl font-bold text-[#111111] leading-tight">
-              <a href="/stories/fiction/" class="hover:text-[#A3434A] transition-colors after:absolute after:inset-0 after:content-[''] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C2185B]">Complete Silence Across the Bridge</a>
+            <h2 id="fiction-spotlight-title" class="font-serif text-3xl sm:text-4xl font-bold text-[#111111] dark:text-white leading-tight">
+              <a href="/stories/fiction/" class="hover:text-[#A3434A] dark:hover:text-berry-400 transition-colors after:absolute after:inset-0 after:content-[''] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C2185B]">Complete Silence Across the Bridge</a>
             </h2>
-            <p class="font-serif italic text-lg text-[#55524E] border-l-2 border-[#BC5259] pl-4 py-1 max-w-xl">
+            <p class="font-serif italic text-lg text-[#55524E] dark:text-ink-300 border-l-2 border-[#BC5259] dark:border-berry-500 pl-4 py-1 max-w-xl">
               On an impulsive question, kilometres of quiet pavement, and how two strangers found their rhythm.
             </p>
-            <p class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest font-bold text-[#A3434A]">
+            <p class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest font-bold text-[#A3434A] dark:text-berry-400">
               <span>Read the teaser</span>
               <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
             </p>
@@ -59,7 +59,13 @@ categories.push({ key: 'fiction', label: 'Fiction' });
               sizes="(min-width: 768px) 40vw, 100vw"
               src="/illustrations/fiction-scooter-bridge.png"
               alt=""
-              class="w-full h-56 md:h-full md:min-h-[320px] object-cover object-center"
+              className="w-full h-56 md:h-full md:min-h-[320px] object-cover object-center dark:hidden"
+            />
+            <Img
+              sizes="(min-width: 768px) 40vw, 100vw"
+              src="/illustrations/fiction-scooter-bridge-dark.png"
+              alt=""
+              className="w-full h-56 md:h-full md:min-h-[320px] object-cover object-center hidden dark:block"
             />
           </div>
         </div>

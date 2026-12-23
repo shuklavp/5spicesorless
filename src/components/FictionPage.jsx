@@ -8,42 +8,44 @@ export default function FictionPage({ onNavigate, isDark }) {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#1A1A1A] font-serif pt-32 pb-24 px-6 md:px-12 selection:bg-[#BC5259]/20 selection:text-[#111111]">
+    <div className="min-h-screen bg-[#FAF8F5] dark:bg-canvas-dark text-[#1A1A1A] dark:text-white transition-colors duration-300 font-serif pt-32 pb-24 px-6 md:px-12 selection:bg-[#BC5259]/20 selection:text-[#111111] dark:text-white">
       <div className="max-w-6xl mx-auto">
         
         {/* Back Navigation */}
         <div className="mb-8 animate-fadeIn">
           <a
             href="/stories/"
-            className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[#736B63] hover:text-[#111111] transition-colors cursor-pointer group"
+            className="inline-flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[#736B63] dark:text-ink-300 hover:text-[#111111] dark:text-white dark:hover:text-white transition-colors cursor-pointer group"
           >
             <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
             <span>BACK TO ALL STORIES</span>
           </a>
         </div>
 
-        {/* HERO BANNER: Warm off-white canvas with Royal Blue scooter bridge sketch */}
-        <div className="relative rounded-3xl bg-[#F7F4F0] border border-[#E3DEC3] shadow-lg overflow-hidden min-h-[380px] md:min-h-[440px] flex items-center mb-16 animate-fadeIn">
+        {/* HERO BANNER: Warm off-white canvas in light mode, dark card with silver-slate engraving in dark mode */}
+        <div className="relative rounded-3xl bg-[#F7F4F0] dark:bg-canvas-darkCard border border-[#E3DEC3] dark:border-canvas-darkBorder shadow-lg overflow-hidden min-h-[380px] md:min-h-[440px] flex items-center mb-16 animate-fadeIn transition-colors duration-300">
           <div className="absolute inset-0 pointer-events-none flex justify-end overflow-hidden">
             <Img eager sizes="1400px"
               src="/illustrations/fiction-scooter-bridge.png"
-              onError={(e) => {
-                e.currentTarget.src = '/life-sketch.jpeg';
-              }}
-              alt="Young girl and boy riding a scooter over a bridge (royal blue sketch on light canvas)"
-              className="h-full w-auto max-w-none object-contain object-right-bottom filter contrast-110 brightness-100 opacity-90 lg:opacity-100"
+              alt="Young girl and boy riding a scooter over a bridge"
+              className="h-full w-auto max-w-none object-contain object-right-bottom opacity-95 lg:opacity-100 dark:hidden"
+            />
+            <Img eager sizes="1400px"
+              src="/illustrations/fiction-scooter-bridge-dark.png"
+              alt="Young girl and boy riding a scooter over a bridge"
+              className="h-full w-auto max-w-none object-contain object-right-bottom opacity-90 lg:opacity-95 hidden dark:block"
             />
             {/* Soft vignette to ensure crisp text readability */}
-            <div className="absolute inset-0 bg-gradient-to-r from-[#F7F4F0] via-[#F7F4F0]/85 via-45% to-transparent" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#F7F4F0]/30 via-transparent to-[#F7F4F0]/10" />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#F7F4F0] via-[#F7F4F0]/80 via-40% to-transparent dark:from-[#0F1829] dark:via-[#0F1829]/80 dark:to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#F7F4F0]/25 via-transparent to-[#F7F4F0]/10 dark:from-[#0F1829]/30 dark:via-transparent dark:to-[#0F1829]/10" />
           </div>
 
           <div className="relative z-20 max-w-xl p-8 sm:p-12 md:p-16 space-y-4">
-            <h1 className="font-serif text-5xl md:text-6xl font-bold text-[#1A1A1A] tracking-tight leading-[1.05]">
+            <h1 className="font-serif text-5xl md:text-6xl font-bold text-[#1A1A1A] dark:text-white tracking-tight leading-[1.05]">
               Fiction.
             </h1>
             
-            <p className="font-serif text-base sm:text-lg text-[#33302B] leading-relaxed pt-2">
+            <p className="font-serif text-base sm:text-lg text-[#33302B] dark:text-ink-300 dark:text-ink-300 leading-relaxed pt-2">
               Imaginative landscapes, chance encounters, and quiet narratives told in unhurried prose. Here we step away from boardrooms and recipes to explore subtle friction, memory, and human connection.
             </p>
           </div>
@@ -52,18 +54,18 @@ export default function FictionPage({ onNavigate, isDark }) {
         {/* FEATURED STORY TEASER */}
         <div className="max-w-3xl mx-auto space-y-10">
           
-          <div className="border-b border-[#EAE5DF] pb-4 flex items-center justify-end">
-            <span className="font-mono text-xs text-[#736B63] flex items-center gap-1.5">
+          <div className="border-b border-[#EAE5DF] dark:border-canvas-darkBorder pb-4 flex items-center justify-end">
+            <span className="font-mono text-xs text-[#736B63] dark:text-ink-400 flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5" /> 2 min read
             </span>
           </div>
 
           <article className="space-y-6">
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#111111] leading-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#111111] dark:text-white leading-tight">
               Complete Silence Across the Bridge
             </h2>
 
-            <div className="font-serif italic text-lg text-[#55524E] border-l-2 border-[#BC5259] pl-4 py-1">
+            <div className="font-serif italic text-lg text-[#55524E] dark:text-ink-300 border-l-2 border-[#BC5259] pl-4 py-1">
               On an impulsive question, kilometres of quiet pavement, and how two strangers found their rhythm.
             </div>
 

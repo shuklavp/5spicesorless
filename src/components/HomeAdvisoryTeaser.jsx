@@ -8,43 +8,43 @@ const PILLARS = [
     pillarNum: "WORKING PARTNER",
     titlePrefix: "A Working",
     titleHighlight: "Partner.",
-    highlightColor: "text-emerald-400",
+    highlightColor: "text-emerald-300",
     description: "Cutting away unnecessary meetings and slide decks to help your team focus on the actual work. Practical, day-to-day guidance that turns plans into steady progress without extra executive overhead.",
-    cardBg: "bg-[#09111D]",
-    cardBorder: "border-[#1E293B]",
-    gradientFrom: "#09111D",
-    buttonBg: "bg-[#146B53] hover:bg-[#0E523F] text-white shadow-emerald-900/30",
-    activeTabClass: "bg-emerald-950/90 border-emerald-400 text-emerald-200",
-    image: "/work-sketch.jpeg",
-    imageAlt: "Working Partner Study Desk"
+    cardBg: "bg-[#0E3A2F] dark:bg-[#0A2D24]",
+    cardBorder: "border-[#1E604F] dark:border-[#194E40]",
+    accentGlow: "bg-emerald-400/15",
+    buttonBg: "bg-white hover:bg-emerald-50 text-[#0E3A2F]",
+    activeTabClass: "bg-white border-white text-[#0E3A2F]",
+    image: "/illustrations/working-partner-table-dark.png",
+    imageAlt: "Two wooden chairs pulled up beside a clear worktable with an open notebook and two mugs"
   },
   {
     pillarNum: "TESTING GROUND",
     titlePrefix: "Testing New",
     titleHighlight: "Ground.",
-    highlightColor: "text-sky-400",
+    highlightColor: "text-sky-300",
     description: "Testing early business ideas and talking directly to customers before you commit major funds. We make sure the foundation is solid before your team spends months building the wrong thing.",
-    cardBg: "bg-[#0B132B]",
-    cardBorder: "border-[#1C2C4E]",
-    gradientFrom: "#0B132B",
-    buttonBg: "bg-sky-600 hover:bg-sky-700 text-white shadow-sky-900/30",
-    activeTabClass: "bg-sky-950/90 border-sky-400 text-sky-200",
+    cardBg: "bg-[#122B5E] dark:bg-[#0D214A]",
+    cardBorder: "border-[#254D96] dark:border-[#1D3E7A]",
+    accentGlow: "bg-sky-400/15",
+    buttonBg: "bg-white hover:bg-sky-50 text-[#122B5E]",
+    activeTabClass: "bg-white border-white text-[#122B5E]",
     image: "/illustrations/eir-blueprint-dark.png",
-    imageAlt: "Blueprint Linework"
+    imageAlt: "Architectural Blueprint Linework"
   },
   {
     pillarNum: "FOUNDER COUNSEL",
     titlePrefix: "A Ben to Your",
     titleHighlight: "Jules.",
-    highlightColor: "text-rose-400",
+    highlightColor: "text-rose-300",
     description: "Like Robert De Niro in The Intern, a calm, experienced friend in your corner. Honest, private conversations when you need a clear head to talk through difficult decisions with zero politics.",
-    cardBg: "bg-[#140B10]",
-    cardBorder: "border-[#3D202B]",
-    gradientFrom: "#140B10",
-    buttonBg: "bg-berry-600 hover:bg-berry-700 text-white shadow-berry-900/30",
-    activeTabClass: "bg-rose-950/90 border-rose-400 text-rose-200",
+    cardBg: "bg-[#4A152C] dark:bg-[#3A1023]",
+    cardBorder: "border-[#78264A] dark:border-[#611E3B]",
+    accentGlow: "bg-rose-400/15",
+    buttonBg: "bg-white hover:bg-rose-50 text-[#4A152C]",
+    activeTabClass: "bg-white border-white text-[#4A152C]",
     image: "/illustrations/confidant-study-dark.png",
-    imageAlt: "Armchair Linework"
+    imageAlt: "Quiet Study Armchairs"
   }
 ];
 
@@ -63,61 +63,79 @@ export default function HomeAdvisoryTeaser() {
   return (
     <section className="py-20 px-6 md:px-12 bg-white dark:bg-canvas-dark border-t border-canvas-border dark:border-canvas-darkBorder transition-colors duration-300">
       <div className="max-w-6xl mx-auto">
-        <div 
-          className={`relative rounded-3xl ${active.cardBg} border-2 ${active.cardBorder} shadow-2xl overflow-hidden p-8 sm:p-14 text-white min-h-[460px] flex flex-col justify-between transition-colors duration-700`}
+        <div
+          className={`relative rounded-3xl ${active.cardBg} border-2 ${active.cardBorder} shadow-2xl overflow-hidden p-8 sm:p-12 lg:p-14 text-white min-h-[460px] flex flex-col justify-between transition-colors duration-700`}
         >
-          
-          {/* Background Illustration with soft atmospheric blend */}
-          <div className="absolute inset-0 pointer-events-none overflow-hidden">
-            <Img sizes="1400px"
-              key={active.pillarNum}
-              src={active.image}
-              alt=""
-              className="absolute right-0 top-0 h-full w-auto max-w-none object-cover object-right-top opacity-30 filter grayscale contrast-125 brightness-110 transition-opacity duration-700"
-              onError={(e) => { e.currentTarget.src = '/illustrations/confidant-study-dark.png'; }}
-            />
-            <div 
-              className="absolute inset-0 transition-all duration-700"
-              style={{
-                background: `linear-gradient(to right, ${active.gradientFrom} 0%, ${active.gradientFrom}F0 42%, ${active.gradientFrom}66 75%, transparent 100%)`
-              }}
-            />
-            <div 
-              className="absolute inset-0 transition-all duration-700"
-              style={{
-                background: `linear-gradient(to top, ${active.gradientFrom} 0%, transparent 50%, ${active.gradientFrom}66 100%)`
-              }}
-            />
-          </div>
+          {/* Subtle Ambient Radial Light Behind Artwork */}
+          <div
+            aria-hidden="true"
+            className={`pointer-events-none absolute -right-24 -top-24 w-[460px] h-[460px] rounded-full blur-[120px] transition-colors duration-700 ${active.accentGlow}`}
+          />
 
-          {/* Top & Middle Content */}
-          <div className="relative z-10 max-w-xl space-y-5">
-            <h2 className="font-serif text-3xl sm:text-5xl font-black text-white leading-[1.12]">
-              {active.titlePrefix}
-              <br />
-              <span className={`${active.highlightColor} italic`}>
-                {active.titleHighlight}
-              </span>
-            </h2>
+          {/* Main 2-Column Editorial Layout: all 3 slides stacked in one grid cell so the card
+              always takes the height of the tallest slide (no jump when slides change) */}
+          <div className="relative z-10 grid my-auto">
+            {PILLARS.map((p, idx) => {
+              const isActive = idx === activeIndex;
+              return (
+                <div
+                  key={p.pillarNum}
+                  aria-hidden={!isActive}
+                  {...(!isActive ? { inert: '' } : {})}
+                  className={`col-start-1 row-start-1 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center transition-opacity duration-500 ${
+                    isActive ? 'opacity-100' : 'opacity-0 invisible pointer-events-none'
+                  }`}
+                >
+                  <div className="lg:col-span-6 space-y-5">
+                    <h2 className="font-serif text-3xl sm:text-5xl font-black text-white leading-[1.1]">
+                      {p.titlePrefix}
+                      <br />
+                      <span className={`${p.highlightColor} italic`}>
+                        {p.titleHighlight}
+                      </span>
+                    </h2>
 
-            <p className="text-base sm:text-lg text-slate-200 font-serif leading-relaxed">
-              {active.description}
-            </p>
+                    <p className="text-base sm:text-lg text-white/90 font-serif leading-relaxed max-w-lg">
+                      {p.description}
+                    </p>
+                  </div>
+
+                  <div className="lg:col-span-6 flex items-center justify-center lg:justify-end select-none">
+                    <div
+                      className="w-full max-w-lg lg:max-w-none flex items-center justify-center"
+                      style={{
+                        WebkitMaskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.85) 12%, black 26%, black 100%)',
+                        maskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.85) 12%, black 26%, black 100%)',
+                      }}
+                    >
+                      <Img
+                        sizes="(min-width: 1024px) 560px, 90vw"
+                        eager
+                        src={p.image}
+                        alt={isActive ? p.imageAlt : ''}
+                        className="w-full h-auto max-h-[300px] sm:max-h-[330px] object-contain opacity-95"
+                      />
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
           </div>
 
           {/* Bottom Control Bar */}
-          <div className="relative z-10 pt-6 mt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
-            
+          <div className="relative z-10 pt-6 mt-8 border-t border-white/15 flex flex-wrap items-center justify-between gap-4">
             {/* Left: Navigation Tabs */}
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               {PILLARS.map((p, idx) => (
                 <button
                   key={p.pillarNum}
+                  type="button"
                   onClick={() => setActiveIndex(idx)}
+                  aria-pressed={activeIndex === idx}
                   className={`px-4 py-2 rounded-full border text-xs font-mono uppercase tracking-wider font-semibold transition-all cursor-pointer ${
                     activeIndex === idx
                       ? `${p.activeTabClass} shadow-md`
-                      : 'bg-black/30 border-white/10 text-stone-400 hover:border-white/30 hover:text-stone-200'
+                      : 'bg-white/10 border-white/25 text-white/85 hover:bg-white/20 hover:text-white'
                   }`}
                 >
                   {p.pillarNum}
@@ -125,7 +143,7 @@ export default function HomeAdvisoryTeaser() {
               ))}
             </div>
 
-            {/* Right: Softened CTA & Controls */}
+            {/* Right: CTA & Controls */}
             <div className="flex items-center gap-3">
               <a
                 href="/advisory"
@@ -137,24 +155,24 @@ export default function HomeAdvisoryTeaser() {
 
               <div className="flex items-center gap-1.5 ml-1">
                 <button
+                  type="button"
                   onClick={() => setActiveIndex((prev) => (prev === 0 ? PILLARS.length - 1 : prev - 1))}
-                  className="p-2 rounded-full bg-black/40 border border-white/15 hover:border-white/40 text-stone-300 transition-colors cursor-pointer"
+                  className="p-2 rounded-full bg-white/10 border border-white/25 hover:bg-white/20 text-white transition-colors cursor-pointer"
                   aria-label="Previous Slide"
                 >
                   <ChevronLeft className="w-4 h-4" />
                 </button>
                 <button
+                  type="button"
                   onClick={() => setActiveIndex((prev) => (prev + 1) % PILLARS.length)}
-                  className="p-2 rounded-full bg-black/40 border border-white/15 hover:border-white/40 text-stone-300 transition-colors cursor-pointer"
+                  className="p-2 rounded-full bg-white/10 border border-white/25 hover:bg-white/20 text-white transition-colors cursor-pointer"
                   aria-label="Next Slide"
                 >
                   <ChevronRight className="w-4 h-4" />
                 </button>
               </div>
             </div>
-
           </div>
-
         </div>
       </div>
     </section>

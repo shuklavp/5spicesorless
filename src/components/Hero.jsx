@@ -42,7 +42,12 @@ export default function Hero() {
               <Img priority sizes="(min-width: 1024px) 440px, 90vw"
                 src="/sketches/house-sketch.png"
                 alt=""
-                className="w-full h-full object-contain select-none mix-blend-multiply dark:invert dark:mix-blend-screen transition-all duration-300"
+                className="w-full h-full object-contain select-none dark:hidden transition-all duration-300"
+              />
+              <Img priority sizes="(min-width: 1024px) 440px, 90vw"
+                src="/sketches/house-sketch-dark.png"
+                alt=""
+                className="w-full h-full object-contain select-none hidden dark:block transition-all duration-300"
               />
             </div>
           </div>

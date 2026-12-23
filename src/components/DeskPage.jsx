@@ -11,6 +11,7 @@ const DESK_CONFIG = {
     lead: 'Food is the quiet centre of gravity in our lives. It is never just about what is on the stove; it is the conversation that begins at breakfast, wanders through lunch, and lingers long past dinner.',
     narrative: 'You will find no culinary dogma or polished food styling here. Cooking is not a competition. It is a handful of honest ingredients, steady heat, and the patience to let things simmer. We talk about the rhythm of eating, roadside eateries, childhood memories, and how sitting down together turns strangers into friends. Your version of a dish will look different from mine, and it is better that way.',
     sketchImage: '/food-sketch-blue.png',
+    sketchImageDark: '/food-sketch-dark.png',
     themes: [
       { label: 'THE DAILY RELAY', note: 'How the day revolves around breakfast, lunch, tea, and dinner.' },
       { label: 'INGREDIENTS & FIRE', note: 'Focusing on the raw elements and the cooking journey rather than the final plate.' },
@@ -27,6 +28,7 @@ const DESK_CONFIG = {
     lead: 'Most of what matters in life arrives without an announcement. Perspective is gathered in quiet corners, through honest mistakes, and in the patience of ordinary days.',
     narrative: 'We spend our early years rushing toward arbitrary milestones, convinced that clarity lies just beyond the next turn. But genuine understanding accumulates slowly: across an old library table, during a quiet walk, or in the generosity of people who never asked for credit. This desk is an archive of simple observations on human bonds, fatherhood, the courage to accept help, and learning to leave enough room on your calendar for life to actually happen.',
     sketchImage: '/life-sketch-blue.png',
+    sketchImageDark: '/life-sketch-dark.png',
     themes: [
       { label: 'UNSPOKEN LESSONS', note: 'Everyday observations on patience, character, and self-restraint.' },
       { label: 'FAMILY & ROOTS', note: 'Stories of parents, teachers, and the friends who shaped our trajectory.' },
@@ -43,6 +45,7 @@ const DESK_CONFIG = {
     lead: 'Execution does not require complicated machinery. Real enterprise is built on customer ground truth, fiscal dignity, and direct human trust.',
     narrative: 'Somewhere between fifteen and sixty people, most growing ventures begin to confuse activity with progress. Calendars fill with alignment meetings, contracts swell with defensive clauses, and teams spend more time discussing process than serving customers. This desk is dedicated to operational simplicity: notes on commercial momentum, hiring for grit, founder dilemmas, and knowing when to throw out the thirty-page contract and ship against a simple purchase order.',
     sketchImage: '/work-sketch-blue.png',
+    sketchImageDark: '/work-sketch-dark.png',
     themes: [
       { label: 'COMMERCIAL REALITY', note: 'Customer discovery, unit margins, and clean contracts over slide decks.' },
       { label: 'COORDINATION FRICTION', note: 'Removing the meeting culture and administrative theatre that slows teams down.' },
@@ -58,7 +61,8 @@ const DESK_CONFIG = {
     headingColor: 'text-[#1A1A1A] dark:text-white',
     lead: 'The complete collection of essays and field notes across Food, Life, and Work.',
     narrative: 'Explore every published piece in full, filtered by topic or keyword search.',
-    sketchImage: '/fiction-scooter-bridge.jpg',
+    sketchImage: '/illustrations/fiction-scooter-bridge.png',
+    sketchImageDark: '/illustrations/fiction-scooter-bridge-dark.png',
     themes: [
       { label: 'FOOD', note: 'Kitchen rituals and culinary memories.' },
       { label: 'LIFE', note: 'Observations on patience and perspective.' },
@@ -128,7 +132,12 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
             <Img sizes="50vw" 
               src={config.sketchImage} 
               alt=""
-              className="w-full h-auto max-h-[450px] object-contain object-right opacity-90 transition-opacity duration-300"
+              className="w-full h-auto max-h-[450px] object-contain object-right opacity-95 dark:hidden transition-opacity duration-300"
+            />
+            <Img sizes="50vw" 
+              src={config.sketchImageDark} 
+              alt=""
+              className="w-full h-auto max-h-[450px] object-contain object-right opacity-95 hidden dark:block transition-opacity duration-300"
             />
           </div>
 
