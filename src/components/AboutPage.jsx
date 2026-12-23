@@ -120,9 +120,9 @@ export default function AboutPage({ onNavigate }) {
           
           {/* Left Column: Portrait Frame & Quick Markers */}
           <div className="lg:col-span-5 space-y-4">
-            <div className="relative rounded-3xl overflow-hidden bg-[#E6ECF2] dark:bg-[#DDE5ED] border border-[#CBD6E2] dark:border-[#C3CFDC] shadow-lg p-4 group">
+            <div className="relative rounded-3xl overflow-hidden bg-canvas-subtle border-2 border-canvas-border shadow-xl p-4 group">
               {/* Image / Sketch Container */}
-              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-[#E6ECF2] dark:bg-[#DDE5ED] flex items-center justify-center">
+              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-white flex items-center justify-center border border-canvas-border">
                 {portraitError ? (
                   <div className="text-center p-8 space-y-4">
                     <div className="w-20 h-20 mx-auto rounded-2xl bg-berry-50 border border-berry-200 flex items-center justify-center text-berry-700 shadow-sm">

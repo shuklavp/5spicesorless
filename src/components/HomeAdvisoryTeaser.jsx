@@ -72,39 +72,54 @@ export default function HomeAdvisoryTeaser() {
             className={`pointer-events-none absolute -right-24 -top-24 w-[460px] h-[460px] rounded-full blur-[120px] transition-colors duration-700 ${active.accentGlow}`}
           />
 
-          {/* Main 2-Column Editorial Layout: Crisp Copy Left, Clearly Visible Engraving Right */}
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center my-auto">
-            <div className="lg:col-span-6 space-y-5">
-              <h2 className="font-serif text-3xl sm:text-5xl font-black text-white leading-[1.1]">
-                {active.titlePrefix}
-                <br />
-                <span className={`${active.highlightColor} italic`}>
-                  {active.titleHighlight}
-                </span>
-              </h2>
+          {/* Main 2-Column Editorial Layout: all 3 slides stacked in one grid cell so the card
+              always takes the height of the tallest slide (no jump when slides change) */}
+          <div className="relative z-10 grid my-auto">
+            {PILLARS.map((p, idx) => {
+              const isActive = idx === activeIndex;
+              return (
+                <div
+                  key={p.pillarNum}
+                  aria-hidden={!isActive}
+                  {...(!isActive ? { inert: '' } : {})}
+                  className={`col-start-1 row-start-1 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center transition-opacity duration-500 ${
+                    isActive ? 'opacity-100' : 'opacity-0 invisible pointer-events-none'
+                  }`}
+                >
+                  <div className="lg:col-span-6 space-y-5">
+                    <h2 className="font-serif text-3xl sm:text-5xl font-black text-white leading-[1.1]">
+                      {p.titlePrefix}
+                      <br />
+                      <span className={`${p.highlightColor} italic`}>
+                        {p.titleHighlight}
+                      </span>
+                    </h2>
 
-              <p className="text-base sm:text-lg text-white/90 font-serif leading-relaxed max-w-lg">
-                {active.description}
-              </p>
-            </div>
+                    <p className="text-base sm:text-lg text-white/90 font-serif leading-relaxed max-w-lg">
+                      {p.description}
+                    </p>
+                  </div>
 
-            <div className="lg:col-span-6 flex items-center justify-center lg:justify-end select-none">
-              <div
-                className="w-full max-w-lg lg:max-w-none flex items-center justify-center"
-                style={{
-                  WebkitMaskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.85) 12%, black 26%, black 100%)',
-                  maskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.85) 12%, black 26%, black 100%)',
-                }}
-              >
-                <Img
-                  sizes="(min-width: 1024px) 560px, 90vw"
-                  key={active.pillarNum}
-                  src={active.image}
-                  alt={active.imageAlt}
-                  className="w-full h-auto max-h-[300px] sm:max-h-[330px] object-contain opacity-95 transition-opacity duration-500"
-                />
-              </div>
-            </div>
+                  <div className="lg:col-span-6 flex items-center justify-center lg:justify-end select-none">
+                    <div
+                      className="w-full max-w-lg lg:max-w-none flex items-center justify-center"
+                      style={{
+                        WebkitMaskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.85) 12%, black 26%, black 100%)',
+                        maskImage: 'linear-gradient(to right, transparent 0%, rgba(0,0,0,0.85) 12%, black 26%, black 100%)',
+                      }}
+                    >
+                      <Img
+                        sizes="(min-width: 1024px) 560px, 90vw"
+                        eager
+                        src={p.image}
+                        alt={isActive ? p.imageAlt : ''}
+                        className="w-full h-auto max-h-[300px] sm:max-h-[330px] object-contain opacity-95"
+                      />
+                    </div>
+                  </div>
+                </div>
+              );
+            })}
           </div>
 
           {/* Bottom Control Bar */}
