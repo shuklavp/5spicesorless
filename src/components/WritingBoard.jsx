@@ -55,11 +55,11 @@ export default function WritingBoard() {
               <a
                 key={essay.id || essay.slug}
                 href={storyUrl}
-                className="group rounded-3xl p-7 bg-white dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-berry-600 dark:hover:border-berry-500 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl flex flex-col justify-between"
+                className="group rounded-3xl p-7 bg-white dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-berry-600 dark:hover:border-berry-500 editorial-card flex flex-col justify-between"
               >
                 <div>
                   {/* Top Metadata: Date & Read Time */}
-                  <div className="flex items-center justify-between text-xs font-mono tracking-wider mb-4">
+                  <div className="flex items-center justify-between text-xs font-mono tracking-wider mb-4 tabular-nums">
                     <span className="text-ink-500 dark:text-ink-300 font-medium">{essay.date}</span>
                     <div className="flex items-center gap-1.5 text-berry-700 dark:text-berry-400 font-semibold">
                       <Clock className="w-3.5 h-3.5" />
@@ -73,7 +73,7 @@ export default function WritingBoard() {
                   </h3>
 
                   {/* Summary / Excerpt */}
-                  <p className="text-xs sm:text-sm text-ink-600 dark:text-ink-300 font-light leading-relaxed line-clamp-3 mb-6">
+                  <p className="text-[15px] sm:text-base text-ink-600 dark:text-ink-300 font-light leading-relaxed line-clamp-3 mb-6">
                     {essay.subtitle || essay.summary}
                   </p>
                 </div>

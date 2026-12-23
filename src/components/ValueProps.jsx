@@ -112,7 +112,7 @@ export default function ValueProps({ onNavigate }) {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center mb-16 md:mb-20">
           <div className="lg:col-span-5">
             <h2 className="font-serif text-5xl sm:text-6xl md:text-7xl leading-[0.98] tracking-tight text-[#111111] dark:text-white">
-              What You <span className="italic font-normal font-serif text-[#E11D74]">Will</span>
+              What You <span className="italic font-normal font-serif text-[#D4186C] dark:text-berry-500">Will</span>
               <br />
               Find Here.
             </h2>
@@ -170,7 +170,7 @@ export default function ValueProps({ onNavigate }) {
                 <div className="relative z-10">
                   {/* Top Bar: Badge & Icon */}
                   <div className="flex items-center justify-between mb-6">
-                    <span className={`font-mono text-[11px] font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider ${item.badgeStyle}`}>
+                    <span className={`font-mono text-[11px] font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider tabular-nums ${item.badgeStyle}`}>
                       {item.badge}
                     </span>
                     <Icon className="w-5 h-5 opacity-60 text-white" />
@@ -182,7 +182,7 @@ export default function ValueProps({ onNavigate }) {
                   </h3>
 
                   {/* Summary Narrative */}
-                  <p className={`text-xs sm:text-sm font-light leading-relaxed mb-6 ${item.bodyColor}`}>
+                  <p className={`text-[15px] sm:text-base font-light leading-relaxed mb-6 ${item.bodyColor}`}>
                     {item.summary}
                   </p>
 
@@ -192,7 +192,7 @@ export default function ValueProps({ onNavigate }) {
                       WHAT TO EXPECT:
                     </div>
                     {item.expectations.map((exp, i) => (
-                      <div key={i} className="flex items-start gap-2.5 text-xs text-white/90 font-normal">
+                      <div key={i} className="flex items-start gap-2.5 text-sm text-white/90 font-normal">
                         <span className={`${item.bulletColor} font-bold shrink-0 mt-0.5`}>•</span>
                         <span className="leading-relaxed">{exp}</span>
                       </div>

@@ -113,7 +113,7 @@ export default function FictionPage({ onNavigate, isDark }) {
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl font-bold leading-snug text-white">
               &quot;We write not to impress strangers, but to document hard-won lessons while we still have memory. The truest words are always those written after the applause has died down.&quot;
             </blockquote>
-            <p className="text-xs sm:text-sm text-purple-200/80 font-light leading-relaxed">
+            <p className="text-[15px] sm:text-base text-purple-200/80 font-light leading-relaxed">
               Field notes from thirty years of enterprise, survival, culinary physics, and roadside observations.
             </p>
           </div>

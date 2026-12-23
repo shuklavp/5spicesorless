@@ -156,7 +156,7 @@ export default function Letterbox() {
         <div className="relative rounded-3xl p-6 sm:p-10 bg-white/95 dark:bg-canvas-darkCard/95 backdrop-blur-lg border-2 border-canvas-border dark:border-canvas-darkBorder shadow-2xl">
           
           {submitted ? (
-            <div className="text-center py-12 px-4 space-y-5">
+            <div className="editorial-appear text-center py-12 px-4 space-y-5">
               <div className="w-20 h-20 rounded-full bg-berry-50 dark:bg-canvas-dark border border-berry-200 dark:border-berry-800 flex items-center justify-center text-berry-700 dark:text-berry-400 mx-auto shadow-sm">
                 <Check className="w-10 h-10" />
               </div>
@@ -221,7 +221,7 @@ export default function Letterbox() {
                             {cat.label}
                           </span>
                         </div>
-                        <p className="text-[11px] text-ink-600 dark:text-ink-300 font-light leading-snug">
+                        <p className="text-sm text-ink-600 dark:text-ink-300 font-light leading-snug">
                           {cat.description}
                         </p>
                       </button>

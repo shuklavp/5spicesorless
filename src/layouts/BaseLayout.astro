@@ -2,6 +2,7 @@
 import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
 import SeoHead from '../components/SeoHead.astro';
+import ImageFade from '../components/ImageFade.astro';
 import '../index.css';
 import '../styles/fonts-fraunces.css';
 
@@ -71,5 +72,6 @@ const currentPath = Astro.url.pathname;
 
     <!-- Privacy-friendly, Cookieless Analytics (Cloudflare Beacon) -->
     <!-- When deploying, insert your token or keep as a clean zero-cookie script -->
+    <ImageFade />
   </body>
 </html>

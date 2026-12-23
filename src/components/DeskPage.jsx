@@ -169,7 +169,7 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
                 <span className="text-xs font-mono uppercase tracking-wider text-[#0C1427] dark:text-white font-bold block">
                   {theme.label}
                 </span>
-                <p className="font-serif text-xs sm:text-sm text-slate-600 dark:text-slate-400 font-light leading-relaxed">
+                <p className="font-serif text-[15px] sm:text-base text-slate-600 dark:text-slate-400 font-light leading-relaxed">
                   {theme.note}
                 </p>
               </div>
@@ -213,10 +213,10 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }
                 }}
-                className="p-7 rounded-2xl bg-white dark:bg-[#0F1829] border border-slate-200 dark:border-slate-800 hover:border-[#DE2573]/60 transition-all flex flex-col justify-between group shadow-sm hover:shadow-md cursor-pointer"
+                className="p-7 rounded-2xl bg-white dark:bg-[#0F1829] border border-slate-200 dark:border-slate-800 hover:border-[#DE2573]/60 editorial-card flex flex-col justify-between group shadow-sm hover:shadow-md cursor-pointer"
               >
                 <div className="space-y-3">
-                  <div className="flex items-center justify-between text-xs font-mono">
+                  <div className="flex items-center justify-between text-xs font-mono tabular-nums">
                     <span className="px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wider text-[11px] bg-pink-50 dark:bg-pink-950/40 text-pink-700 dark:text-pink-300">
                       {story.category || story.desk}
                     </span>
@@ -230,12 +230,12 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
                     {story.title}
                   </h3>
 
-                  <p className="font-serif text-xs sm:text-sm text-slate-600 dark:text-slate-300 line-clamp-3 leading-relaxed font-light">
+                  <p className="font-serif text-[15px] sm:text-base text-slate-600 dark:text-slate-300 line-clamp-3 leading-relaxed font-light">
                     {story.subtitle || story.summary || story.leadQuote}
                   </p>
                 </div>
 
-                <div className="pt-5 mt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-mono">
+                <div className="pt-5 mt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-mono tabular-nums">
                   <span className="text-slate-500 dark:text-slate-400">{story.date || 'October 2026'}</span>
                   <span className="inline-flex items-center gap-1 font-bold text-[#0C1427] dark:text-white group-hover:text-[#DE2573] uppercase tracking-wider">
                     Read Story
@@ -256,7 +256,7 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl font-bold text-white leading-snug">
               {config.footerQuote}
             </blockquote>
-            <p className="font-serif text-xs sm:text-sm text-slate-300 font-light leading-relaxed">
+            <p className="font-serif text-[15px] sm:text-base text-slate-300 font-light leading-relaxed">
               {config.footerSubtext}
             </p>
           </div>
