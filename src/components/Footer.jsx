@@ -56,6 +56,7 @@ export default function Footer() {
             <li><a href="/#newsletter" className="hover:text-[#DE2573] transition-colors">Newsletter</a></li>
             <li><a href="/#letterbox" className="hover:text-[#DE2573] transition-colors">The Letterbox</a></li>
             <li><a href="/advisory" className="hover:text-[#DE2573] transition-colors">Advisory</a></li>
+            <li><a href="/resources" className="hover:text-[#DE2573] transition-colors">Resources</a></li>
             <li><a href="/about" className="hover:text-[#DE2573] transition-colors">About</a></li>
             <li><a href="/terms" className="hover:text-[#DE2573] transition-colors">Colophon & Terms</a></li>
           </ul>

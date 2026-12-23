@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ArrowRight, Download } from 'lucide-react';
+
+const badgeBase =
+  'inline-flex items-center rounded-full px-3 py-1 text-[11px] font-mono uppercase tracking-widest font-bold border';
+const freeBadge = `${badgeBase} text-[#0E523F] dark:text-[#6FD3B3] bg-[#E6F4EF] dark:bg-[#0F211B] border-[#B7DFD1] dark:border-[#1F3A31]`;
+const paidBadge = `${badgeBase} text-[#A3124C] dark:text-[#E93B86] bg-berry-50 dark:bg-berry-950/50 border-berry-200 dark:border-berry-800/80`;
+const cardBase =
+  'editorial-card rounded-3xl border border-canvas-border dark:border-canvas-darkBorder bg-white dark:bg-canvas-darkCard p-7 sm:p-9 shadow-sm flex flex-col';
+const primaryCta =
+  'inline-flex items-center justify-center gap-2 rounded-full bg-ink-900 hover:bg-ink-800 dark:bg-stone-100 dark:text-ink-950 dark:hover:bg-white text-white px-6 py-3 text-xs font-mono uppercase tracking-widest font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-berry-600';
+const secondaryCta =
+  'inline-flex items-center justify-center gap-2 rounded-full border border-ink-900 dark:border-stone-100 text-ink-900 dark:text-white hover:bg-ink-900 hover:text-white dark:hover:bg-stone-100 dark:hover:text-ink-950 px-6 py-3 text-xs font-mono uppercase tracking-widest font-bold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-berry-600';
+const textLink =
+  'underline decoration-berry-600/50 underline-offset-4 hover:text-[#D4186C] dark:hover:text-[#E93B86]';
+
+const paidToolkits = [
+  {
+    title: 'Founder Resource Kit',
+    body: 'Practical templates and operating checklists for early-stage founders setting up governance, MIS, hiring discipline and board readiness.',
+    cta: 'Enquire about the kit',
+  },
+  {
+    title: 'Market Entry & Channel Toolkit',
+    body: 'Playbooks and partner-selection frameworks for founders expanding across India, Southeast Asia and the Middle East.',
+    cta: 'Enquire about the toolkit',
+  },
+];
+---
+
+<BaseLayout
+  title="Resources for Founders | 5 Spices or Less"
+  description="Practical tools for founders built from operating experience: the free Founder Starter Checklist, plus paid operating toolkits for governance, hiring and market entry."
+  canonicalUrl="https://5spicesorless.com/resources/"
+>
+  <article class="pt-32 pb-24 px-6 md:px-12 max-w-5xl mx-auto">
+    <header class="mb-14 pb-8 border-b border-sand-200 dark:border-ink-800">
+      <h1 class="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-ink-900 dark:text-white leading-tight">
+        Resources
+      </h1>
+      <p class="font-serif text-[17px] sm:text-lg text-ink-700 dark:text-stone-300 mt-4 leading-relaxed max-w-2xl">
+        Practical tools built from years of operating experience. The free starter sheets are meant to be shared freely, and they sit alongside paid operating toolkits for founders who want to go further.
+      </p>
+    </header>
+
+    <section aria-labelledby="free-heading" class="mb-16">
+      <h2 id="free-heading" class="font-serif text-2xl sm:text-3xl font-bold text-ink-950 dark:text-white leading-snug mb-6">
+        Free starter resource
+      </h2>
+      <div class={`${cardBase} bg-canvas-subtle dark:bg-canvas-darkCard`}>
+        <div class="flex flex-wrap items-center gap-3 mb-4">
+          <span class={freeBadge}>Free</span>
+          <span class="font-mono text-xs uppercase tracking-widest text-ink-600 dark:text-ink-300">One-page PDF</span>
+        </div>
+        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink-950 dark:text-white leading-snug mb-3">
+          <a href="/checklist/" class="hover:text-[#D4186C] dark:hover:text-[#E93B86] transition-colors">The Founder Starter Checklist</a>
+        </h3>
+        <p class="text-[15px] sm:text-base text-ink-700 dark:text-stone-300 leading-relaxed max-w-2xl mb-7">
+          A one-page checklist for founders moving a young company from early hustle to a real organisation. It covers ownership, the books, hiring, board readiness and keeping one tidy company folder. It is free, needs no sign-up, and is yours to use, adapt and pass on.
+        </p>
+        <div class="flex flex-col sm:flex-row sm:items-center gap-4 mt-auto">
+          <a href="/checklist/" class={primaryCta}>
+            Get the checklist
+            <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </a>
+          <a href="/downloads/founder-starter-checklist.pdf" download="Founder-Starter-Checklist-5-Spices-or-Less.pdf" class={`inline-flex items-center gap-2 text-[15px] text-ink-700 dark:text-stone-300 ${textLink}`}>
+            <Download className="w-4 h-4" aria-hidden="true" />
+            Or download the PDF directly
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="paid-heading" class="mb-16">
+      <h2 id="paid-heading" class="font-serif text-2xl sm:text-3xl font-bold text-ink-950 dark:text-white leading-snug mb-3">
+        Paid operating toolkits
+      </h2>
+      <p class="text-[15px] sm:text-base text-ink-700 dark:text-stone-300 leading-relaxed max-w-2xl mb-6">
+        These toolkits are paid. To enquire or to ask about early access, send a short note through the Advisory page.
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {paidToolkits.map((kit) => (
+          <div class={cardBase}>
+            <span class={`${paidBadge} self-start mb-4`}>Paid toolkit</span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-ink-950 dark:text-white leading-snug mb-3">
+              {kit.title}
+            </h3>
+            <p class="text-[15px] sm:text-base text-ink-700 dark:text-stone-300 leading-relaxed mb-7">
+              {kit.body}
+            </p>
+            <a href="/advisory/#enquiry" class={`${secondaryCta} self-start mt-auto`}>
+              {kit.cta}
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </a>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <p class="font-serif text-[17px] sm:text-lg text-ink-700 dark:text-stone-300 leading-relaxed max-w-2xl">
+      If you would rather work through any of these together,{' '}
+      <a href="/advisory/#enquiry" class={textLink}>schedule a call through the Advisory page</a>.
+    </p>
+  </article>
+</BaseLayout>

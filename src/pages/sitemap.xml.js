@@ -16,6 +16,7 @@ const STATIC_PATHS = [
   '/work',
   '/terms',
   '/checklist',
+  '/resources',
 ];
 
 export function GET({ site }) {
