@@ -101,7 +101,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
 
           <div className="bg-[#0E152B]/85 backdrop-blur-md border-l-2 border-[#818CF8] p-6 max-w-2xl rounded-r-xl shadow-lg">
             <p className="font-serif italic text-lg text-white/90 leading-relaxed">
-              &ldquo;The most expensive mistake in venture building is scaling an idea before validating the underlying customer pain.&rdquo;
+              &ldquo;The most expensive mistake in venture building is scaling an idea before checking whether customers really have the problem.&rdquo;
             </p>
           </div>
         </div>
@@ -115,28 +115,28 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 items-start">
           <div className="md:col-span-6">
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
-              The pitch deck versus customer ground truth.
+              The pitch deck versus what customers actually do.
             </h2>
             <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
               <p>
                 In early venture building, slide decks can make almost any business model appear compelling. Spreadsheets calculate addressable markets in the billions, and prototypes look dazzling in pitch meetings. But once institutional capital is committed, companies often discover that polite enthusiasm does not translate into willingness to pay.
               </p>
               <p>
-                Founders frequently burn precious runway building complex delivery systems before validating basic ground truths: unit margins, distribution friction, and real-world compliance. By the time the flaw is discovered, the venture is too heavy to pivot cleanly.
+                Founders frequently burn precious runway building complex delivery systems before checking the basics: unit margins, how hard the product is to distribute, and real-world compliance. By the time the flaw is discovered, the venture is too heavy to pivot cleanly.
               </p>
             </div>
           </div>
 
           <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] md:pl-12">
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
-              Battle-tested operator scrutiny.
+              An operator's hard look.
             </h2>
             <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
               <p>
-                Having created an entirely new utility sub-metering category in India, unlocked institutional funding from Macquarie, and navigated difficult supply chains and regulatory frameworks, I partner with venture studios and funds to pressure-test concepts before scale capital is deployed.
+                I created a new utility sub-metering category in India, raised institutional funding from Macquarie, and dealt with difficult supply chains and regulations. Now I work with venture studios and funds to test ideas before serious money goes in.
               </p>
               <p>
-                We do not rely on theoretical frameworks. We conduct field validation, test customer unit economics, inspect real operational dependencies, and build lean execution architectures. This ensures every dollar deployed is grounded in verified customer reality.
+                We do not rely on theory. We talk to customers in the field, test unit economics, look at what the operation really depends on, and plan a lean way to run it. That way the money follows what customers have actually shown.
               </p>
             </div>
           </div>
@@ -148,10 +148,10 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
         <div className="max-w-5xl mx-auto">
           <div className="mb-14">
             <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111]">
-              What we validate and architect together.
+              What we test together.
             </h2>
             <p className="font-serif text-xl text-[#55524E] mt-3 max-w-2xl">
-              Concrete de-risking frameworks installed before writing institutional cheques.
+              Practical checks to run before writing institutional cheques.
             </p>
           </div>
 
@@ -199,7 +199,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="mb-12">
           <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
-            Where this collaboration generates high return.
+            Who this suits.
           </h2>
         </div>
 
@@ -272,7 +272,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
               Explore an EIR or Studio Collaboration
             </h2>
             <p className="font-serif text-base text-[#55524E] mt-3">
-              If your studio or fund is preparing to incubate a venture or stress-test an existing thesis, let us discuss how a structured EIR engagement can protect capital and accelerate ground truth.
+              If your studio or fund is preparing to incubate a venture or stress-test an existing thesis, let us discuss how working together can protect capital and get to the truth about customers sooner.
             </p>
           </div>
 

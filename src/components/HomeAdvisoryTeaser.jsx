@@ -37,7 +37,7 @@ const PILLARS = [
     titlePrefix: "A Ben to Your",
     titleHighlight: "Jules.",
     highlightColor: "text-rose-300",
-    description: "Like Robert De Niro in The Intern, a calm, experienced friend in your corner. Honest, private conversations when you need a clear head to talk through difficult decisions with zero politics.",
+    description: "Like Robert De Niro in The Intern, a calm, experienced friend in your corner. Honest, private conversations when you need a clear head to talk through difficult decisions, with no politics.",
     cardBg: "bg-[#4A152C] dark:bg-[#3A1023]",
     cardBorder: "border-[#78264A] dark:border-[#611E3B]",
     accentGlow: "bg-rose-400/15",

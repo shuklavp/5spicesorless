@@ -14,7 +14,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-6 text-lg sm:text-xl text-ink-800 dark:text-slate-200 font-serif leading-relaxed max-w-xl">
-              Most things in life, work, and cooking do not fail for a lack of effort. They fail because they gather clutter. When you remove what does not matter, clarity, speed, and flavour take care of themselves.
+              Most things in life, work and cooking do not fail for lack of effort. They fail because clutter builds up. Take out what does not matter, and the rest gets easier.
             </p>
 
             <div className="mt-8 sm:mt-10 flex flex-wrap gap-4 items-center">

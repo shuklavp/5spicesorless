@@ -9,7 +9,7 @@ const CATEGORIES = [
     id: 'life',
     label: 'LIFE',
     icon: Heart,
-    description: 'Personal growth, human relationships, fatherhood, and finding quiet perspective.',
+    description: 'Family, fatherhood, friendships, and making sense of things.',
   },
   {
     id: 'food',
@@ -21,7 +21,7 @@ const CATEGORIES = [
     id: 'work',
     label: 'WORK',
     icon: Briefcase,
-    description: 'Career crossroads, navigating politics, early startups, fundraising, and boardroom reality.',
+    description: 'Career crossroads, office politics, early startups, fundraising, and what really happens in boardrooms.',
   },
 ];
 
@@ -143,7 +143,7 @@ export default function Letterbox() {
           </h2>
 
           <p className="text-sm sm:text-base text-ink-800 dark:text-ink-200 font-medium leading-relaxed bg-white/75 dark:bg-canvas-dark/75 backdrop-blur-sm rounded-2xl py-3 px-5 inline-block shadow-sm">
-            Whether you are grappling with personal perspective, trying to rescue a dish with five spices, or untangling a messy founder bottleneck: write in. One letter answered each Sunday.
+            Whether something at home is weighing on you, a dish needs rescuing with five spices, or your company is stuck on a messy problem: write in. One letter answered each Sunday.
           </p>
         </div>
 
@@ -287,7 +287,7 @@ export default function Letterbox() {
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-canvas-border dark:border-canvas-darkBorder">
                 <div className="flex items-center gap-2 text-xs font-mono text-ink-500 dark:text-ink-300">
                   <ShieldCheck className="w-4 h-4 text-berry-700 dark:text-berry-400" />
-                  <span>No spam · Answered with quiet care</span>
+                  <span>No spam. Every letter is read with care.</span>
                 </div>
 
                 <button

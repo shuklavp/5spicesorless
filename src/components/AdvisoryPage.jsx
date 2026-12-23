@@ -29,10 +29,10 @@ const ADVISORY_PILLARS = [
     id: 'confidant',
     number: '03',
     title: 'A Ben to Your Jules',
-    focus: 'Quiet perspective when things get loud',
+    focus: 'Someone to talk to when things get loud',
     path: '/advisory/ben-to-jules',
     color: '#A3434A',
-    summary: "A founder's seat is quiet and often lonely. When stakes are high, you need a calm, experienced friend in your corner: someone to help you separate daily noise from real structural hazards with quiet courtesy and unvarnished judgement.",
+    summary: "The founder's seat is often a lonely one. When the stakes are high, you need a calm, experienced friend in your corner, someone who can tell an everyday worry from a real danger and say so honestly and courteously.",
     icon: HeartHandshake,
   },
 ];
@@ -55,17 +55,17 @@ const BOTTLENECKS = [
   {
     num: '02',
     title: 'Co-founder & Executive Friction',
-    description: 'Differences in pace, vision, or execution simmer quietly beneath the surface. We bring calm, neutral quiet courtesy to realign leadership without personal drama.',
+    description: 'Differences in pace, vision or how things get done build up slowly. I help the leadership team sort them out calmly, without drama.',
   },
   {
     num: '03',
     title: 'The Boardroom Crossroads',
-    description: 'Navigating investor expectations, preparing for institutional capital, or restructuring unit economics requires seasoned, unvarnished discipline rather than optimistic spin.',
+    description: 'Handling investor expectations, preparing for institutional capital or fixing unit economics takes experience and plain honesty, not optimistic spin.',
   },
   {
     num: '04',
     title: 'The Fog of Noise',
-    description: 'When sudden challenges hit: key customer churn, technical pivots, or cash stress, we provide the steady perspective to separate temporary hiccups from real structural threats.',
+    description: 'When something sudden hits, such as a key customer leaving, a technical pivot or cash stress, a steady outside view helps you tell a passing hiccup from a real threat.',
   },
 ];
 
@@ -163,7 +163,7 @@ export default function AdvisoryPage({ onNavigate }) {
 
               <div className="space-y-4 text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed">
                 <p>
-                  Most advice arrives as polished decks and borrowed frameworks. Mine comes from thirty years inside operating businesses, from a bootstrapped start to an orderly exit. I work with a small number of founders to cut away what slows them down.
+                  Most advice arrives as polished decks and borrowed theories. Mine comes from thirty years inside operating businesses, from a bootstrapped start to an orderly exit. I work with a small number of founders to cut away what slows them down.
                 </p>
                 <p>
                   Progress comes from removing things, not adding them. There are three ways to work together, each kept deliberately lean.
@@ -172,7 +172,7 @@ export default function AdvisoryPage({ onNavigate }) {
 
               <div className="pt-2 flex flex-wrap gap-4">
                 <a href="#collaboration-modes" className="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full text-white text-xs font-mono uppercase tracking-widest font-bold bg-[#146B53] hover:bg-[#0E523F] transition-all shadow-md">
-                  Start a Quiet Conversation
+                  Start a Conversation
                   <ArrowRight className="w-3.5 h-3.5" />
                 </a>
               </div>
@@ -298,7 +298,7 @@ export default function AdvisoryPage({ onNavigate }) {
               When Founders Reach Out
             </h2>
             <p className="text-[15px] md:text-base text-gray-300 leading-relaxed">
-              Most advisory conversations do not start in calm weather. They begin when a specific operational bottleneck threatens execution speed or personal clarity.
+              Most advisory conversations do not start in calm weather. They start when one specific problem begins to slow the company down, or wear the founder out.
             </p>
           </div>
 
@@ -344,7 +344,7 @@ export default function AdvisoryPage({ onNavigate }) {
               We will not be a good fit if...
             </h2>
             <p className="text-[15px] md:text-base text-white leading-relaxed">
-              Advisory only works when both sides share the same wavelength. I cap my advisory work to two or three founders at a time so I can be genuinely helpful. To protect both our calendars, here is where my approach will not work:
+              Advisory only works when both sides want the same kind of help. I cap my advisory work at two or three founders at a time so I can be genuinely helpful. To protect both our calendars, here is where my approach will not work:
             </p>
           </div>
 
@@ -386,7 +386,7 @@ export default function AdvisoryPage({ onNavigate }) {
                   Leaders Looking for an Agreeable Echo Chamber
                 </h3>
                 <p className="text-[15px] md:text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed font-light">
-                  I bring warm quiet courtesy (tehzeeb) and zero ego into every conversation, but I will never tell you what you want to hear just to keep you comfortable. If you are not open to hearing an unvarnished operator assessment of where things are stalling, we will waste each other’s time.
+                  I bring warm courtesy (tehzeeb) and no ego into every conversation, but I will never tell you what you want to hear just to keep you comfortable. If you are not open to an honest operator's view of where things are stalling, we will waste each other’s time.
                 </p>
               </div>
             </div>
@@ -426,7 +426,7 @@ export default function AdvisoryPage({ onNavigate }) {
                 Start an Honest Conversation
               </h2>
               <p className="text-[15px] text-[#475569] dark:text-[#94A3B8] leading-relaxed">
-                Tell me briefly about where your company stands, which collaboration mode fits best, and where you are feeling friction.
+                Tell me briefly where your company stands, which way of working together suits you, and what is getting in the way.
               </p>
             </div>
 
@@ -553,7 +553,7 @@ export default function AdvisoryPage({ onNavigate }) {
                     required
                     value={formData.bottleneck}
                     onChange={(e) => setFormData({ ...formData, bottleneck: e.target.value })}
-                    placeholder="Briefly describe the operational friction, organizational challenge, or decision you are navigating right now."
+                    placeholder="Briefly describe the problem, organisational challenge, or decision you are dealing with right now."
                     className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white placeholder-gray-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                   />
                 </div>
@@ -584,10 +584,10 @@ export default function AdvisoryPage({ onNavigate }) {
               <span>ON OPERATIONAL PERSPECTIVE</span>
             </div>
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl font-bold leading-snug text-white">
-              &quot;In boardroom storms and founder bottlenecks, the greatest asset is not a clever slide deck. It is an experienced, calm voice that refuses to panic.&quot;
+              &quot;In boardroom storms and founder bottlenecks, what helps most is not a clever slide deck. It is an experienced, calm voice that refuses to panic.&quot;
             </blockquote>
             <p className="text-[15px] sm:text-base text-rose-200/80 font-light leading-relaxed">
-              A Ben to your Jules: confidential founder counsel, zero corporate theatre, and the quiet courage to make bold moves with steady backing.
+              A Ben to your Jules: confidential founder counsel, no corporate theatre, and steady backing when you need to make a bold move.
             </p>
           </div>
           <div className="w-56 sm:w-72 shrink-0 flex items-center justify-center">

@@ -20,7 +20,7 @@ export default function WritingBoard() {
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
           <div>
             <h2 className="font-serif text-3xl sm:text-5xl font-bold text-ink-900 dark:text-white max-w-xl">
-              Life lessons, culinary observations, founder craft &amp; fiction.
+              Life lessons, notes from the kitchen, founder lessons and fiction.
             </h2>
           </div>
 

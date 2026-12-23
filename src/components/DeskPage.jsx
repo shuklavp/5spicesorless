@@ -18,41 +18,41 @@ const DESK_CONFIG = {
       { label: 'FOOD & MEMORY', note: 'Eateries, roadside stalls, and the people we shared them with.' }
     ],
     footerQuote: '"In Lucknow cooking, the nose delivers judgement before the spoon ever reaches the tongue. Good food does not need thirty spices, it needs honest aroma, deliberate heat, and respect for the pot."',
-    footerSubtext: 'Five spices or fewer: clearing executive fatigue, cooking for pure joy, and the lost art of patient simmering.',
+    footerSubtext: 'Five spices or fewer: cooking for pure joy, and taking the time to let things cook properly.',
     footerImage: '/footer/footer-kadai-spices.png',
     footerBg: 'bg-[#1C120C] border-[#382318]'
   },
   life: {
     title: 'Quiet Perspective\n& Common Sense',
     headingColor: 'text-[#1B4332] dark:text-emerald-400',
-    lead: 'Most of what matters in life arrives without an announcement. Perspective is gathered in quiet corners, through honest mistakes, and in the patience of ordinary days.',
-    narrative: 'We spend our early years rushing toward arbitrary milestones, convinced that clarity lies just beyond the next turn. But genuine understanding accumulates slowly: across an old library table, during a quiet walk, or in the generosity of people who never asked for credit. This desk is an archive of simple observations on human bonds, fatherhood, the courage to accept help, and learning to leave enough room on your calendar for life to actually happen.',
+    lead: 'Most of what matters in life arrives without an announcement. Perspective comes from honest mistakes and the patience of ordinary days.',
+    narrative: 'We spend our early years rushing towards arbitrary milestones, convinced that clarity lies just beyond the next turn. But genuine understanding accumulates slowly: across an old library table, during a quiet walk, or in the generosity of people who never asked for credit. This desk is an archive of simple observations on human bonds, fatherhood, the courage to accept help, and learning to leave enough room on your calendar for life to actually happen.',
     sketchImage: '/life-sketch-blue.png',
     sketchImageDark: '/life-sketch-dark.png',
     themes: [
       { label: 'UNSPOKEN LESSONS', note: 'Everyday observations on patience, character, and self-restraint.' },
       { label: 'FAMILY & ROOTS', note: 'Stories of parents, teachers, and the friends who shaped our trajectory.' },
-      { label: 'LIVING WITH SPACE', note: 'The quiet discipline of stripping away unnecessary social and mental noise.' }
+      { label: 'LIVING WITH SPACE', note: 'Leaving out the social and mental clutter we do not need.' }
     ],
     footerQuote: '"Life does not ask you to be extraordinary every morning. It asks you to be kind, to keep your dignity intact, and to learn how to stand up without blaming the road."',
-    footerSubtext: 'Reflections on fatherhood, long devotion, second chances, and the quiet patience required to uncomplicate everyday human living.',
+    footerSubtext: 'Reflections on fatherhood, long devotion, second chances, and the patience it takes to keep everyday life simple.',
     footerImage: '/footer/footer-cairn-stones.png',
     footerBg: 'bg-[#091A12] border-[#183827]'
   },
   work: {
     title: 'The Ground &\nThe Craft',
     headingColor: 'text-[#0E1E38] dark:text-sky-400',
-    lead: 'Execution does not require complicated machinery. Real enterprise is built on customer ground truth, fiscal dignity, and direct human trust.',
+    lead: 'Execution does not need complicated machinery. A real company is built on knowing what customers actually want, respecting the money, and trusting people directly.',
     narrative: 'Somewhere between fifteen and sixty people, most growing ventures begin to confuse activity with progress. Calendars fill with alignment meetings, contracts swell with defensive clauses, and teams spend more time discussing process than serving customers. This desk is dedicated to operational simplicity: notes on commercial momentum, hiring for grit, founder dilemmas, and knowing when to throw out the thirty-page contract and ship against a simple purchase order.',
     sketchImage: '/work-sketch-blue.png',
     sketchImageDark: '/work-sketch-dark.png',
     themes: [
       { label: 'COMMERCIAL REALITY', note: 'Customer discovery, unit margins, and clean contracts over slide decks.' },
       { label: 'COORDINATION FRICTION', note: 'Removing the meeting culture and administrative theatre that slows teams down.' },
-      { label: 'THE FOUNDER SEAT', note: 'Discreet perspective for navigating boardrooms, co-founders, and hard trade-offs.' }
+      { label: 'THE FOUNDER SEAT', note: 'Discreet perspective on boardrooms, co-founders and hard trade-offs.' }
     ],
     footerQuote: '"A business plan with twenty priorities has none. True governance is not a 50-page presentation, it is keeping faith with those who trusted you with their people and capital."',
-    footerSubtext: 'Thirty years of enterprise craft: category creation, clean exits, hiring for character, and stripping away bureaucratic clutter.',
+    footerSubtext: 'Thirty years of building companies: creating a category, clean exits, hiring for character, and clearing out bureaucratic clutter.',
     footerImage: '/footer/footer-drafting-tools.png',
     footerBg: 'bg-[#0A1224] border-[#182644]'
   },
@@ -69,7 +69,7 @@ const DESK_CONFIG = {
       { label: 'WORK', note: 'Venture building and operational clarity.' }
     ],
     footerQuote: '"We write not to impress strangers, but to document hard-won lessons while we still have memory. The truest words are always those written after the applause has died down."',
-    footerSubtext: 'Field notes from thirty years of enterprise, survival, culinary physics, and roadside observations.',
+    footerSubtext: 'Field notes from thirty years of building companies, survival, cooking, and roadside observations.',
     footerImage: '/footer/footer-typewriter.png',
     footerBg: 'bg-[#140F22] border-[#2E1D4A]'
   }

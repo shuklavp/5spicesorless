@@ -107,7 +107,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
           {/* Tactical Pull Quote Card */}
           <div className="bg-[#0B1320]/80 backdrop-blur-md border-l-2 border-[#E11D74] p-6 max-w-2xl rounded-r-xl shadow-lg">
             <p className="font-serif italic text-lg text-white/90 leading-relaxed">
-              &ldquo;Companies rarely stall because they run out of ambition. They stall because coordination friction eats their execution speed.&rdquo;
+              &ldquo;Companies rarely stall because they run out of ambition. They stall because keeping everyone in step eats up the time meant for the work.&rdquo;
             </p>
           </div>
         </div>
@@ -128,10 +128,10 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
             </h2>
             <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
               <p>
-                Between 15 and 60 people, the informal communication that carried your seed stage quietly disintegrates. In its place creeps administrative sludge: weekly syncs that should be single-page memos, status updates designed to impress rather than inform, and founders spending forty hours a week mediating cross-functional friction rather than building product.
+                Between 15 and 60 people, the informal way of talking that worked at seed stage stops working. In its place comes paperwork and meetings: weekly syncs that could have been single-page memos, status updates designed to impress rather than inform, and founders spending forty hours a week getting teams to agree rather than building product.
               </p>
               <p>
-                The team works harder, evenings run later, yet delivery cycles drag. Founders often react by hiring middle managers or adding coordination tools, which unintentionally multiplies the noise. What was once agile and direct becomes a maze of departmental alignment.
+                The team works harder, evenings run later, yet delivery still drags. Founders often react by hiring middle managers or adding coordination tools, which only adds to the noise. What was once quick and direct becomes a maze of departments checking with each other.
               </p>
             </div>
           </div>
@@ -143,10 +143,10 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
             </h2>
             <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
               <p>
-                Having built an enterprise with 160+ people across four regional offices and guided it to an orderly exit, I know that real operational leverage comes from subtraction, not addition.
+                Having built a company with 160+ people across four regional offices and guided it to an orderly exit, I know that real progress comes from subtraction, not addition.
               </p>
               <p>
-                As an embedded fractional operator, I do not deliver theoretical slide presentations or leave you with binders of advice. I work directly inside your executive cadence for 3 to 6 months to strip away operational clutter. We establish clear ownership, replace slide decks with crisp, written decision memos, and re-centre every functional team around clean unit economics and customer delivery.
+                As an embedded fractional operator, I do not deliver theoretical slide presentations or leave you with binders of advice. For 3 to 6 months I work inside your leadership's weekly routine and clear out the clutter. We set clear ownership, replace slide decks with short written decision memos, and bring every team back to clean unit economics and customer delivery.
               </p>
             </div>
           </div>
@@ -162,10 +162,10 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
           
           <div className="mb-14">
             <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111]">
-              What we build and cleanse together.
+              What we fix together.
             </h2>
             <p className="font-serif text-xl text-[#55524E] mt-3 max-w-2xl">
-              Concrete operational infrastructure installed directly into your company rhythm.
+              Practical changes that become part of how your company works.
             </p>
           </div>
 
@@ -177,7 +177,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                 The Communication Audit
               </h3>
               <p className="font-serif text-base text-[#44403C] leading-relaxed">
-                A forensic review of recurring syncs, messaging channels, and roadmaps. We systematically eliminate redundant meetings, typically freeing 30 to 40 percent of executive and engineering bandwidth within the first 30 days.
+                A close look at recurring syncs, messaging channels and roadmaps. We systematically eliminate redundant meetings, typically freeing 30 to 40 percent of executive and engineering bandwidth within the first 30 days.
               </p>
             </div>
 
@@ -207,7 +207,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                 Inflection Point Triage & Sync
               </h3>
               <p className="font-serif text-base text-[#44403C] leading-relaxed">
-                Hands-on guidance through high-friction operational moments: cross-functional silos, key leadership hires, or reorganisations, anchored by a weekly operating review.
+                Hands-on help through difficult moments: cross-functional silos, key leadership hires, or reorganisations, anchored by a weekly operating review.
               </p>
             </div>
 
@@ -252,7 +252,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
               <li className="flex items-start gap-3">
                 <Check className="w-5 h-5 text-emerald-600 mt-0.5 shrink-0" />
                 <span className="font-serif text-base text-[#2B2927]">
-                  You want direct, unvarnished operational judgement, not corporate cheerleading.
+                  You want direct, honest operational judgement, not corporate cheerleading.
                 </span>
               </li>
             </ul>
@@ -302,7 +302,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
               Inquire Regarding A Working Partner
             </h2>
             <p className="font-serif text-base text-[#55524E] mt-3">
-              I take on a strictly limited number of operational partnerships each quarter to ensure deep presence. Send a short note about where your company stands and the friction you are experiencing.
+              I take on a strictly limited number of operational partnerships each quarter to ensure deep presence. Send a short note about where your company stands and what is slowing you down.
             </p>
           </div>
 

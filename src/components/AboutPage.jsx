@@ -17,7 +17,7 @@ export default function AboutPage({ onNavigate }) {
           {/* Block Header */}
           <div className="relative z-10 max-w-4xl mb-12">
             <h2 className="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#0F172A] leading-[1.2] tracking-tight">
-              &ldquo;Startups become confusing because they refuse to stop doing everything. If a dish can be extraordinary with five spices, an enterprise can be built on five core truths.&rdquo;
+              &ldquo;Startups become confusing because they refuse to stop doing everything. A dish can be very good with five spices. A company can be built on a few plain truths too.&rdquo;
             </h2>
           </div>
 
@@ -63,7 +63,7 @@ export default function AboutPage({ onNavigate }) {
             {/* Header */}
             <div>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#0C1427] dark:text-white">
-                Five Operational Ground Truths for Work &amp; Life
+                Five Simple Rules for Work and Life
               </h2>
             </div>
 
@@ -73,35 +73,35 @@ export default function AboutPage({ onNavigate }) {
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">The Foundation:</strong>{' '}
-                  Unhurried patience with first principles. Whether building an enterprise or nurturing a relationship, when you get the basics right without cutting corners, the rest holds naturally.
+                  Patience with the basics. Whether you are building a company or looking after a relationship, get the basics right without cutting corners, and the rest holds.
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">Ground Truth:</strong>{' '}
-                  Knowing when to stop. Facing unvarnished reality early, and resisting the urge to over-tinker, over-process, or micromanage people into quiet frustration.
+                  Knowing when to stop. Face what is really happening early, and resist the urge to over-tinker, over-process, or micromanage people until they quietly resent it.
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">Cohesion:</strong>{' '}
-                  The quiet discipline of alignment. Consistent, transparent communication that softens friction, forgives human slips, and keeps partners bound together during rough weather.
+                  Talking to each other plainly and consistently. It softens disagreements, forgives human slips, and keeps partners together in rough weather.
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">Calculated Risk:</strong>{' '}
-                  Decisive courage when the stakes are real. Playing not to lose is the quietest route to failure, both in enterprise strategy and in personal life.
+                  Courage when the stakes are real. Playing not to lose is the quietest route to failure, in business and in personal life.
                 </span>
               </li>
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
                   <strong className="font-semibold text-ink-900 dark:text-white">Restraint:</strong>{' '}
-                  Knowing when your part is finished. Stepping back with dignity, protecting your team, and choosing reputation, character, and honour over ego at every finish line.
+                  Knowing when your part is finished. Step back with dignity, protect your team, and put reputation, character and honour over ego at every finish line.
                 </span>
               </li>
             </ul>
@@ -266,7 +266,7 @@ export default function AboutPage({ onNavigate }) {
               &quot;When you are told you may never speak or write again, all the trivial anxieties of ambition evaporate. Surviving well is not about proving anything, it is about paying attention to what remains.&quot;
             </blockquote>
             <p className="text-[15px] sm:text-base text-sky-200/80 font-light leading-relaxed">
-              From assembling computers in a Lucknow bedroom to surviving a ten-hour craniotomy: life is measured by the clarity of your days, not the volume of your calendar.
+              From assembling computers in a Lucknow bedroom to surviving a ten-hour craniotomy: what counts is how you spend your days, not how full your calendar is.
             </p>
           </div>
           <div className="w-full md:w-[380px] lg:w-[420px] shrink-0 flex items-center justify-center p-2">
