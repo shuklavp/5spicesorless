@@ -46,6 +46,7 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
     { label: "WORK", href: "/work" },
     { label: "STORIES", href: "/stories" },
     { label: "ABOUT", href: "/about" },
+    { label: "RESOURCES", href: "/resources" },
     { label: "ADVISORY", href: "/advisory" },
   ];
 

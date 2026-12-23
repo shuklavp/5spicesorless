@@ -393,6 +393,31 @@ export default function AdvisoryPage({ onNavigate }) {
           </div>
         </section>
 
+        {/* RESOURCES CALLOUT: link to the free checklist and paid toolkits */}
+        <section aria-labelledby="advisory-resources-heading" className="rounded-3xl bg-[#F6F1E7] dark:bg-[#0F211B] border border-[#DDD3BE] dark:border-[#1F3A31] shadow-sm p-8 md:p-12">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+            <div className="max-w-2xl">
+              <h2 id="advisory-resources-heading" className="font-serif text-2xl md:text-3xl font-bold text-ink-950 dark:text-white mb-3 leading-snug">
+                Resources for founders
+              </h2>
+              <p className="text-[15px] md:text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed">
+                The free Founder Starter Checklist and my paid operating toolkits now have a home on the{' '}
+                <a href="/resources/" className="font-medium text-[#A3124C] dark:text-[#E93B86] underline decoration-berry-600/50 underline-offset-4 hover:decoration-current">
+                  Resources page
+                </a>
+                . Start with the checklist, and get in touch if you would like to go further.
+              </p>
+            </div>
+            <a
+              href="/resources/"
+              className="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full text-white text-xs font-mono uppercase tracking-widest font-bold bg-[#146B53] hover:bg-[#0E523F] transition-all shadow-md whitespace-nowrap self-start md:self-auto"
+            >
+              See the resources
+              <ArrowRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
+        </section>
+
         {/* SECTION 5: CONFIDENTIAL INTAKE FORM (With Formspree Sanitisation Fix) */}
         <section id="enquiry" className="bg-white dark:bg-[#0F1829] rounded-3xl p-8 md:p-14 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm">
           <div className="max-w-2xl mx-auto">
