@@ -6,7 +6,6 @@ const DESKS = [
   {
     id: 'life',
     path: '/life',
-    badge: 'FOLIO / 01',
     number: '01',
     kicker: 'LIFE',
     title: 'Life, Relationships, & Perspective',
@@ -22,7 +21,6 @@ const DESKS = [
     cardBg: 'bg-gradient-to-b from-[#0F3822] via-[#0B2A1A] to-[#071D12]',
     border: 'border-[#1E5E3A]/60 hover:border-emerald-400',
     watermarkColor: 'text-emerald-400/15',
-    badgeStyle: 'bg-emerald-950/80 text-emerald-300 border border-emerald-500/30',
     kickerColor: 'text-emerald-400',
     titleColor: 'text-white',
     bodyColor: 'text-emerald-100/80',
@@ -33,7 +31,6 @@ const DESKS = [
   {
     id: 'food',
     path: '/food',
-    badge: 'PANTRY / 02',
     number: '02',
     kicker: 'FOOD',
     title: 'Comfort Food, 5 Spices or Less',
@@ -49,7 +46,6 @@ const DESKS = [
     cardBg: 'bg-gradient-to-b from-[#221611] via-[#170E0A] to-[#0D0705]',
     border: 'border-[#4A2E1F] hover:border-amber-500/80',
     watermarkColor: 'text-amber-500/10',
-    badgeStyle: 'bg-amber-950/70 text-amber-300 border border-amber-600/30 backdrop-blur-sm',
     kickerColor: 'text-amber-400',
     titleColor: 'text-white',
     bodyColor: 'text-amber-100/80',
@@ -60,7 +56,6 @@ const DESKS = [
   {
     id: 'work',
     path: '/work',
-    badge: 'CABINET / 03',
     number: '03',
     kicker: 'WORK',
     title: 'Career, Startups & Boardrooms',
@@ -76,7 +71,6 @@ const DESKS = [
     cardBg: 'bg-gradient-to-b from-[#132238] via-[#0D1829] to-[#070D17]',
     border: 'border-[#223B61]/60 hover:border-cyan-400',
     watermarkColor: 'text-cyan-400/15',
-    badgeStyle: 'bg-cyan-950/80 text-cyan-300 border border-cyan-500/30',
     kickerColor: 'text-cyan-400',
     titleColor: 'text-white',
     bodyColor: 'text-slate-300',
@@ -104,11 +98,6 @@ export default function ValueProps({ onNavigate }) {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="space-y-3">
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-mono tracking-widest uppercase text-berry-700 dark:text-berry-400 font-bold">
-                THE THREE DESKS
-              </span>
-            </div>
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center mb-16 md:mb-20">
           <div className="lg:col-span-5">
             <h2 className="font-serif text-5xl sm:text-6xl md:text-7xl leading-[0.98] tracking-tight text-[#111111] dark:text-white">
@@ -168,11 +157,8 @@ export default function ValueProps({ onNavigate }) {
                 </span>
 
                 <div className="relative z-10">
-                  {/* Top Bar: Badge & Icon */}
-                  <div className="flex items-center justify-between mb-6">
-                    <span className={`font-mono text-[11px] font-bold px-3.5 py-1.5 rounded-full uppercase tracking-wider tabular-nums ${item.badgeStyle}`}>
-                      {item.badge}
-                    </span>
+                  {/* Top Bar: Icon */}
+                  <div className="flex items-center justify-end mb-4">
                     <Icon className="w-5 h-5 opacity-60 text-white" />
                   </div>
 
@@ -188,9 +174,6 @@ export default function ValueProps({ onNavigate }) {
 
                   {/* What to Expect Checklist */}
                   <div className="pt-5 border-t border-white/10 space-y-2.5 mb-8">
-                    <div className="text-[10px] font-mono uppercase tracking-widest text-white/50 font-bold mb-2">
-                      WHAT TO EXPECT:
-                    </div>
                     {item.expectations.map((exp, i) => (
                       <div key={i} className="flex items-start gap-2.5 text-sm text-white/90 font-normal">
                         <span className={`${item.bulletColor} font-bold shrink-0 mt-0.5`}>•</span>

@@ -6,7 +6,6 @@ import Img from './Img.jsx';
 
 const DESK_CONFIG = {
   food: {
-    kicker: 'THE FOOD DESK',
     title: 'The Table &\nThe Gathering',
     headingColor: 'text-[#8C3E14] dark:text-amber-400',
     lead: 'Food is the quiet centre of gravity in our lives. It is never just about what is on the stove; it is the conversation that begins at breakfast, wanders through lunch, and lingers long past dinner.',
@@ -17,14 +16,12 @@ const DESK_CONFIG = {
       { label: 'INGREDIENTS & FIRE', note: 'Focusing on the raw elements and the cooking journey rather than the final plate.' },
       { label: 'FOOD & MEMORY', note: 'Eateries, roadside stalls, and the people we shared them with.' }
     ],
-    footerKicker: 'ON CULINARY RESTRAINT',
     footerQuote: '"In Lucknow cooking, the nose delivers judgement before the spoon ever reaches the tongue. Good food does not need thirty spices, it needs honest aroma, deliberate heat, and respect for the pot."',
     footerSubtext: 'Five spices or fewer: clearing executive fatigue, cooking for pure joy, and the lost art of patient simmering.',
     footerImage: '/footer/footer-kadai-spices.png',
     footerBg: 'bg-[#1C120C] border-[#382318]'
   },
   life: {
-    kicker: 'THE LIFE DESK',
     title: 'Quiet Perspective\n& Common Sense',
     headingColor: 'text-[#1B4332] dark:text-emerald-400',
     lead: 'Most of what matters in life arrives without an announcement. Perspective is gathered in quiet corners, through honest mistakes, and in the patience of ordinary days.',
@@ -35,14 +32,12 @@ const DESK_CONFIG = {
       { label: 'FAMILY & ROOTS', note: 'Stories of parents, teachers, and the friends who shaped our trajectory.' },
       { label: 'LIVING WITH SPACE', note: 'The quiet discipline of stripping away unnecessary social and mental noise.' }
     ],
-    footerKicker: 'ON PATIENCE & HUMAN BONDS',
     footerQuote: '"Life does not ask you to be extraordinary every morning. It asks you to be kind, to keep your dignity intact, and to learn how to stand up without blaming the road."',
     footerSubtext: 'Reflections on fatherhood, long devotion, second chances, and the quiet patience required to uncomplicate everyday human living.',
     footerImage: '/footer/footer-cairn-stones.png',
     footerBg: 'bg-[#091A12] border-[#183827]'
   },
   work: {
-    kicker: 'THE WORK DESK',
     title: 'The Ground &\nThe Craft',
     headingColor: 'text-[#0E1E38] dark:text-sky-400',
     lead: 'Execution does not require complicated machinery. Real enterprise is built on customer ground truth, fiscal dignity, and direct human trust.',
@@ -53,14 +48,12 @@ const DESK_CONFIG = {
       { label: 'COORDINATION FRICTION', note: 'Removing the meeting culture and administrative theatre that slows teams down.' },
       { label: 'THE FOUNDER SEAT', note: 'Discreet perspective for navigating boardrooms, co-founders, and hard trade-offs.' }
     ],
-    footerKicker: 'ON ENTERPRISE & CHARACTER',
     footerQuote: '"A business plan with twenty priorities has none. True governance is not a 50-page presentation, it is keeping faith with those who trusted you with their people and capital."',
     footerSubtext: 'Thirty years of enterprise craft: category creation, clean exits, hiring for character, and stripping away bureaucratic clutter.',
     footerImage: '/footer/footer-drafting-tools.png',
     footerBg: 'bg-[#0A1224] border-[#182644]'
   },
   stories: {
-    kicker: 'THE COMPLETE ARCHIVE',
     title: 'Stories &\nReflections',
     headingColor: 'text-[#1A1A1A] dark:text-white',
     lead: 'The complete collection of essays and field notes across Food, Life, and Work.',
@@ -71,7 +64,6 @@ const DESK_CONFIG = {
       { label: 'LIFE', note: 'Observations on patience and perspective.' },
       { label: 'WORK', note: 'Venture building and operational clarity.' }
     ],
-    footerKicker: 'ON THE STORIES & LETTERS ARCHIVE',
     footerQuote: '"We write not to impress strangers, but to document hard-won lessons while we still have memory. The truest words are always those written after the applause has died down."',
     footerSubtext: 'Field notes from thirty years of enterprise, survival, culinary physics, and roadside observations.',
     footerImage: '/footer/footer-typewriter.png',
@@ -142,10 +134,6 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
 
           {/* Left Text Column: Strictly within 48-52% */}
           <div className="relative z-10 w-full lg:w-[50%] space-y-7">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#C2185B] dark:text-[#F06292] font-bold block">
-              {config.kicker}
-            </span>
-
             <h1 className={`font-serif text-5xl sm:text-6xl font-bold tracking-tight whitespace-pre-line leading-[1.05] ${config.headingColor}`}>
               {config.title}
             </h1>
@@ -250,9 +238,6 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
         {/* Section Footer Banner */}
         <section className={`relative rounded-3xl p-8 sm:p-14 border ${config.footerBg} text-white shadow-xl overflow-hidden flex flex-col md:flex-row items-center justify-between gap-10 mt-16`}>
           <div className="relative z-10 max-w-xl space-y-4">
-            <span className="text-xs font-mono uppercase tracking-widest font-bold text-[#F06292] block">
-              {config.footerKicker}
-            </span>
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl font-bold text-white leading-snug">
               {config.footerQuote}
             </blockquote>

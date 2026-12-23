@@ -90,12 +90,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
             <span>Back to Advisory Overview</span>
           </a>
 
-          <div className="flex items-center gap-2.5 mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#BC5259] animate-pulse" />
-            <span className="font-mono text-xs tracking-widest uppercase text-white/70">
-              Confidential Founder Advisory • Pillar 03
-            </span>
-          </div>
 
           <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.05]">
             A Ben to Your <span className="italic font-normal font-serif text-[#E11D74]">Jules</span>.
@@ -120,9 +114,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 items-start">
           <div className="md:col-span-6">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#A3434A] block mb-3 font-semibold">
-              01 / The Solitude of Leadership
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
               Where can a founder speak freely?
             </h2>
@@ -137,9 +128,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
           </div>
 
           <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] md:pl-12">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#A3434A] block mb-3 font-semibold">
-              02 / The Operating Philosophy
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
               Quiet presence and unvarnished truth.
             </h2>
@@ -159,9 +147,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
       <section className="w-full bg-white py-20 px-6 md:px-12 lg:px-16 border-y border-[#EAE5DF]">
         <div className="max-w-5xl mx-auto">
           <div className="mb-14">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#A3434A] block mb-2 font-semibold">
-              03 / Tangible Deliverables
-            </span>
             <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111]">
               How the advisory line operates.
             </h2>
@@ -172,9 +157,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#A3434A] tracking-widest block mb-2">
-                DELIVERABLE 01
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Fortnightly 1:1 Advisory Sessions
               </h3>
@@ -184,9 +166,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
             </div>
 
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#A3434A] tracking-widest block mb-2">
-                DELIVERABLE 02
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Asynchronous Sounding Board
               </h3>
@@ -196,9 +175,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
             </div>
 
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#A3434A] tracking-widest block mb-2">
-                DELIVERABLE 03
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Crisis Calibration & Perspective
               </h3>
@@ -208,9 +184,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
             </div>
 
             <div className="border-t-2 border-[#111111] pt-6">
-              <span className="font-mono text-xs font-bold text-[#A3434A] tracking-widest block mb-2">
-                DELIVERABLE 04
-              </span>
               <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
                 Strict Cap of 2 to 3 Relationships
               </h3>
@@ -225,9 +198,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
       {/* 5. FIT MATRIX */}
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="mb-12">
-          <span className="font-mono text-xs uppercase tracking-widest text-[#A3434A] block mb-2 font-semibold">
-            04 / Founder Fit
-          </span>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
             Who this is built for.
           </h2>
@@ -298,9 +268,6 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
       <section id="inquiry" className="py-20 px-6 md:px-12 lg:px-16 max-w-4xl mx-auto">
         <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#EAE5DF] shadow-md relative overflow-hidden">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="font-mono text-xs uppercase tracking-widest text-[#A3434A] block mb-2 font-semibold">
-              Start An Honest Conversation
-            </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
               Start a Quiet Conversation
             </h2>

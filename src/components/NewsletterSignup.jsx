@@ -47,9 +47,6 @@ export default function NewsletterSignup({ id = 'newsletter', className = '' }) 
     >
       <div className="max-w-4xl mx-auto rounded-3xl border border-canvas-border dark:border-canvas-darkBorder bg-canvas-subtle dark:bg-canvas-darkCard px-6 py-8 sm:px-10 sm:py-10 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center">
         <div className="space-y-2">
-          <span className="text-xs font-mono uppercase tracking-widest font-semibold text-ink-600 dark:text-ink-300 block">
-            The Newsletter
-          </span>
           <h2 id={`${id}-heading`} className="font-serif text-2xl sm:text-3xl font-bold text-ink-950 dark:text-white leading-snug">
             Get the Sunday note.
           </h2>

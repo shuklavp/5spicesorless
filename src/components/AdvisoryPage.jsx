@@ -1,6 +1,6 @@
 // src/components/AdvisoryPage.jsx
 import React, { useState, useRef, useEffect } from 'react';
-import { ArrowRight, Check, Compass, ShieldCheck, Sparkles, Send, Layers, Building2, HeartHandshake, AlertCircle } from 'lucide-react';
+import { ArrowRight, Check, ShieldCheck, Sparkles, Send, Layers, Building2, HeartHandshake, AlertCircle } from 'lucide-react';
 import Img from './Img.jsx';
 import { FORM_ENDPOINTS } from '../config/forms';
 
@@ -8,36 +8,30 @@ const ADVISORY_PILLARS = [
   {
     id: 'operator',
     number: '01',
-    badge: 'Hands-On Leadership',
     title: 'A Working Partner',
     focus: 'Day-to-day clarity and execution',
     path: '/advisory/fractional-operator',
     color: '#147166',
-    bgPill: '#D8F3EC',
     summary: 'Between 15 and 60 people, teams often get bogged down in status meetings and endless slide decks. I step in directly for 3 to 6 months to cut away the clutter, put simple one-page decisions in place, and keep the team focused on steady progress.',
     icon: Layers,
   },
   {
     id: 'eir',
     number: '02',
-    badge: 'Early Validation',
     title: 'Testing Ground',
     focus: 'Ground truth before capital',
     path: '/advisory/eir',
     color: '#0369A1',
-    bgPill: '#E0F2FE',
     summary: 'The most expensive mistake in business is building before validating whether customers truly care. Having built an IoT venture from scratch with Macquarie backing, I help founders and investment studios test customer demand, margins, and unit economics before committing serious capital.',
     icon: Building2,
   },
   {
     id: 'confidant',
     number: '03',
-    badge: 'Founder Counsel',
     title: 'A Ben to Your Jules',
     focus: 'Quiet perspective when things get loud',
     path: '/advisory/ben-to-jules',
     color: '#A3434A',
-    bgPill: '#FCE4EC',
     summary: "A founder's seat is quiet and often lonely. When stakes are high, you need a calm, experienced friend in your corner: someone to help you separate daily noise from real structural hazards with quiet courtesy and unvarnished judgement.",
     icon: HeartHandshake,
   },
@@ -75,7 +69,7 @@ const BOTTLENECKS = [
   },
 ];
 
-export default function AdvisoryPage({ onNavigate, isDark }) {
+export default function AdvisoryPage({ onNavigate }) {
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
@@ -163,11 +157,6 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* LHS: Operator Narrative & Positioning */}
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FCE4EC] dark:bg-[#BC5259]/20 text-[#A3434A] dark:text-[#E8A0A5] text-xs font-mono tracking-widest uppercase">
-                <Compass className="w-3.5 h-3.5" />
-                Advisory & Operational Partnerships
-              </div>
-
               <h1 className="font-serif text-3xl md:text-5xl font-bold tracking-tight text-ink-950 dark:text-white leading-tight">
                 Direct counsel from someone who has lived the full founder cycle.
               </h1>
@@ -212,9 +201,6 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-end">
             <div className="lg:col-span-7 space-y-5">
-              <span className="text-xs font-mono uppercase tracking-widest text-[#146B53] dark:text-[#6FD3B3] font-semibold block">
-                Who is behind this page
-              </span>
               <h2 id="proof-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight leading-tight">
                 Zero to 40,000 installations. Then I handed it on.
               </h2>
@@ -250,9 +236,6 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
         {/* SECTION 2: THE THREE PILLARS (Compact Cards Linking to Dedicated Standalone Pages) */}
         <section className="space-y-8">
           <div>
-            <span className="text-xs font-mono uppercase tracking-widest text-[#A3434A] dark:text-[#E8A0A5] font-semibold block mb-2">
-              Three Distinct Collaboration Modes
-            </span>
             <h2 className="font-serif text-2xl md:text-4xl font-bold text-ink-950 dark:text-white">
               Choose How We Work Together
             </h2>
@@ -267,14 +250,8 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
                   className="bg-white dark:bg-[#0F1829] rounded-3xl p-8 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow group"
                 >
                   <div className="space-y-5">
-                    {/* Top Row: Badge & Pillar Number */}
-                    <div className="flex items-center justify-between">
-                      <span
-                        className="px-3 py-1 rounded-full text-xs font-mono tracking-widest uppercase font-semibold"
-                        style={{ backgroundColor: isDark ? `${pillar.color}25` : pillar.bgPill, color: pillar.color }}
-                      >
-                        {pillar.badge}
-                      </span>
+                    {/* Top Row: Pillar Number */}
+                    <div className="flex items-center justify-end">
                       <span className="font-mono text-xs font-bold text-muted-400 tabular-nums">
                         {pillar.number}
                       </span>
@@ -317,9 +294,6 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
         {/* SECTION 3: WHEN FOUNDERS PICK UP THE PHONE (Charcoal Grey / Deep Blue Identity) */}
         <section className="bg-[#0C1427] dark:bg-[#060A12] text-white rounded-3xl p-8 md:p-14 border border-[#1E293B] shadow-2xl">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-[#38BDF8] font-semibold block mb-2">
-              Common Inflection Points
-            </span>
             <h2 className="font-serif text-2xl md:text-4xl font-bold mb-4">
               When Founders Reach Out
             </h2>
@@ -366,9 +340,6 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
         {/* SECTION 4: MUTUAL FIT & WORKING STYLE (Terracotta Red Identity #BC5259) */}
         <section className="bg-[#BC5259] dark:bg-[#2A1417] text-white rounded-3xl p-8 md:p-14 shadow-xl">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-mono uppercase tracking-widest text-white font-semibold block mb-2">
-              MUTUAL FIT &amp; WORKING STYLE
-            </span>
             <h2 className="font-serif text-2xl md:text-4xl font-bold mb-4">
               We will not be a good fit if...
             </h2>
@@ -451,9 +422,6 @@ export default function AdvisoryPage({ onNavigate, isDark }) {
         <section id="enquiry" className="bg-white dark:bg-[#0F1829] rounded-3xl p-8 md:p-14 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm">
           <div className="max-w-2xl mx-auto">
             <div className="text-center mb-10">
-              <span className="text-xs font-mono uppercase tracking-widest text-[#A3434A] dark:text-[#E8A0A5] font-semibold block mb-2">
-                Confidential Preliminary Review
-              </span>
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-ink-950 dark:text-white mb-3">
                 Start an Honest Conversation
               </h2>

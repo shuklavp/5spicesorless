@@ -19,11 +19,6 @@ export default function WritingBoard() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
           <div>
-            <div className="flex items-center gap-2 mb-2">
-              <span className="text-xs font-mono tracking-widest uppercase text-berry-700 dark:text-berry-400 font-bold">
-                THE STORIES &amp; LETTERS
-              </span>
-            </div>
             <h2 className="font-serif text-3xl sm:text-5xl font-bold text-ink-900 dark:text-white max-w-xl">
               Life lessons, culinary observations, founder craft &amp; fiction.
             </h2>

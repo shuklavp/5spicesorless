@@ -1,6 +1,6 @@
 // src/components/Letterbox.jsx
 import React, { useState, useEffect } from 'react';
-import { ArrowUpRight, Check, Heart, Mail, Send, ShieldCheck, Utensils, Briefcase, Loader2 } from 'lucide-react';
+import { ArrowUpRight, Check, Heart, Send, ShieldCheck, Utensils, Briefcase, Loader2 } from 'lucide-react';
 import { FORMS_CONFIG, FORM_ENDPOINTS } from '../config/forms';
 import Img from './Img.jsx';
 
@@ -138,11 +138,6 @@ export default function Letterbox() {
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 dark:bg-canvas-darkCard/95 border border-berry-200 dark:border-berry-900 text-berry-700 dark:text-berry-400 text-xs font-mono font-bold uppercase tracking-wider shadow-sm backdrop-blur-sm">
-            <Mail className="w-3.5 h-3.5" />
-            <span>The Letterbox</span>
-          </div>
-
           <h2 className="font-serif text-3xl sm:text-5xl font-black text-ink-900 dark:text-white leading-tight drop-shadow-sm">
             Letters to the Table.
           </h2>

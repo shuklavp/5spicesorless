@@ -3,7 +3,6 @@ import React from 'react';
 const levers = [
   {
     num: "01",
-    tag: "LEVER 01",
     title: "The Foundations",
     grounding: "Patience with the base.",
     enterprise: "Endurance is built in unglamorous unit economics and cash discipline, long before vanity metrics enter the room.",
@@ -11,7 +10,6 @@ const levers = [
   },
   {
     num: "02",
-    tag: "LEVER 02",
     title: "Ground Truth",
     grounding: "Tasting without illusions.",
     enterprise: "Unvarnished reality over comforting spreadsheets. In boardrooms and co-founder partnerships, plain truth builds unbreakable trust.",
@@ -19,7 +17,6 @@ const levers = [
   },
   {
     num: "03",
-    tag: "LEVER 03",
     title: "Cohesion",
     grounding: "The silent binder.",
     enterprise: "Keeping mission, incentives, and execution cadence tightly aligned so teams move with speed and zero political friction.",
@@ -27,7 +24,6 @@ const levers = [
   },
   {
     num: "04",
-    tag: "LEVER 04",
     title: "Calculated Risk",
     grounding: "High flame with purpose.",
     enterprise: "Playing not to lose guarantees slow attrition. Category leadership demands decisive, asymmetric bets when conviction matures.",
@@ -35,7 +31,6 @@ const levers = [
   },
   {
     num: "05",
-    tag: "LEVER 05",
     title: "Restraint",
     grounding: "Discipline of the stop.",
     enterprise: "Knowing when the work is resolved, resisting feature bloat, and having the courage to leave the core value uncrowded.",
@@ -112,11 +107,7 @@ export default function CoreLevers() {
       <div className="relative max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         {/* Section Header */}
         <div className="max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#DE2573]/30 bg-[#DE2573]/10 text-[#F06292] font-mono text-[11px] uppercase tracking-wider font-semibold">
-            Operational Clarity
-          </div>
-
-          <h2 className="mt-4 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight">
             The Five Essentials
           </h2>
 
@@ -133,14 +124,13 @@ export default function CoreLevers() {
               className="flex flex-col justify-between p-5 sm:p-6 rounded-2xl bg-[#0F172A]/90 border border-[#1E293B] hover:border-slate-500/50 hover:bg-[#131D35] transition-all duration-200 group"
             >
               <div>
-                {/* Header Tag & Numeral */}
-                <div className="flex items-center justify-between font-mono text-[11px] text-slate-400 tracking-wider">
-                  <span>{lever.tag}</span>
+                {/* Numeral */}
+                <div className="flex items-center justify-end font-mono text-[11px] text-slate-400 tracking-wider tabular-nums">
                   <span className="text-slate-400 font-semibold">{lever.num}</span>
                 </div>
 
                 {/* Lever Title */}
-                <h3 className="mt-5 font-serif text-xl font-bold text-white group-hover:text-[#DE2573] transition-colors duration-200">
+                <h3 className="mt-3 font-serif text-xl font-bold text-white group-hover:text-[#DE2573] transition-colors duration-200">
                   {lever.title}
                 </h3>
 
