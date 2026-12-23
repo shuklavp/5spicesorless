@@ -14,8 +14,8 @@ const secondaryCta =
   'inline-flex items-center justify-center gap-2 rounded-full border border-ink-900 dark:border-stone-100 text-ink-900 dark:text-white hover:bg-ink-900 hover:text-white dark:hover:bg-stone-100 dark:hover:text-ink-950 px-6 py-3 text-xs font-mono uppercase tracking-widest font-bold whitespace-nowrap transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-berry-600';
 const textLink =
   'underline decoration-berry-600/50 underline-offset-4 hover:text-[#D4186C] dark:hover:text-[#E93B86]';
-// Cream paper plate for the royal-blue ink sketches: the same warm paper in light and dark mode, never inverted.
-const paperPlate = 'bg-[#F6F1E7] border-[#E6DCC6] dark:border-[#DDD3BE]';
+// Crisp white plate for the royal-blue ink sketches: pure white in light and dark mode, never inverted.
+const paperPlate = 'bg-white border-canvas-border dark:border-[#DDD3BE]';
 
 const paidToolkits = [
   {
@@ -56,7 +56,7 @@ const paidToolkits = [
         <figure class={`rounded-3xl border ${paperPlate} p-2 sm:p-3 shadow-[0_18px_40px_-24px_rgba(12,20,39,0.45)] dark:shadow-[0_18px_40px_-18px_rgba(0,0,0,0.75)]`}>
           <img
             src="/images/resources-hero.webp"
-            alt="Royal-blue ink sketch of a founder's desk with a ledger, ring binder, fountain pen, checklist notebook, drafting compass, ruler, spice tin and a steaming teacup"
+            alt="Royal-blue ink sketch of a bright founder's office with an L-shaped desk and two monitors, an ergonomic chair, a visitor chair, a low cabinet and a round meeting table with a small puzzle cube"
             width="1152"
             height="864"
             loading="eager"
@@ -127,7 +127,7 @@ const paidToolkits = [
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
         {paidToolkits.map((kit) => (
           <div class={cardBase}>
-            <div class="bg-[#F6F1E7] border-b border-[#E6DCC6] dark:border-[#DDD3BE]">
+            <div class="bg-white border-b border-canvas-border dark:border-[#DDD3BE]">
               <img
                 src={kit.image}
                 alt={kit.alt}
