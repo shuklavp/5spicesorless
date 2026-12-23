@@ -27,19 +27,16 @@ export default function AboutPage({ onNavigate }) {
             {/* Left Column: Narrative */}
             <div className="lg:col-span-6 space-y-5 text-sm sm:text-base lg:text-lg text-[#273449] font-normal leading-relaxed">
               <p>
-                The idea behind Five Spices or Less was born over a stove during my days running SmarterHomes. A guest was over in the kitchen, and I was cooking black pepper chicken in a simple curry base using pure desi ghee.
+                During my SmarterHomes years, I invited a retired Indian Army Colonel over for dinner. I cooked black pepper chicken in pure desi ghee. The whole curry used just five spices: freshly crushed black pepper, salt, a pinch of turmeric, black cardamom, and whole star anise. Nothing else.
               </p>
               <p>
-                The dish called for exactly five spices: freshly crushed black pepper, salt, a pinch of turmeric, black cardamom, and whole star anise.
+                It tasted really good, and you could tell every spice apart. While I was cooking, I got curious and asked the Colonel how the army works operationally. He told me that a <em>paltan</em> (a unit) actually runs on simple, to-the-point communication, making sure nothing gets dropped, a routine process, and a feedback loop. I didn't expect that. I'd assumed the armed forces were full of complexity.
               </p>
               <p>
-                The curry turned out rich, with each element holding its ground without crowding the pot. As we sat by the flame, our conversation drifted to enterprise.
+                I told the Colonel early-stage companies mostly mess up because founders never stop adding things. The office gets crowded, the numbers get messy, and twenty small distractions eat up the week. What works is closer to that curry: five spices, or even fewer.
               </p>
               <p>
-                I remarked that early-stage ventures almost always lose their way because founders never learn how to stop adding. They clutter their offices, they clutter their operational metrics, and they get trapped in twenty trivial distractions.
-              </p>
-              <p>
-                That evening, the phrase stuck in my mind: Five Spices or Less. A quiet thought on cooking with fewer ingredients, and offering grounded advisory to founders who want to strip away the noise. I booked the domain that night on an impulse, let it simmer for years, and am now finally penning down the lessons.
+                As the evening progressed, the thought of Five Spices or Less as a guiding principle stayed with me. Later that night, I booked the domain on an impulse, got busy running and growing SmarterHomes, and left it sitting for years. I'm only now getting round to writing it all down.
               </p>
             </div>
 
@@ -48,7 +45,7 @@ export default function AboutPage({ onNavigate }) {
               <div className="w-full max-w-xl sm:max-w-2xl lg:max-w-none">
                 <Img eager sizes="(min-width: 1024px) 50vw, 100vw"
                   src="/genesis-kitchen-charcoal.png"
-                  alt="Conversations in the kitchen over five spices"
+                  alt="Minimalist charcoal sketch of two men talking in a kitchen beside a steaming kadhai and five spice bowls"
                   className="w-full h-auto object-contain scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right"
                 />
               </div>
