@@ -15,8 +15,8 @@ const PILLARS = [
     accentGlow: "bg-emerald-400/15",
     buttonBg: "bg-white hover:bg-emerald-50 text-[#0E3A2F]",
     activeTabClass: "bg-white border-white text-[#0E3A2F]",
-    image: "/illustrations/operator-study-dark.png",
-    imageAlt: "Working Partner Study Desk"
+    image: "/illustrations/working-partner-table-dark.png",
+    imageAlt: "Two wooden chairs pulled up beside a clear worktable with an open notebook and two mugs"
   },
   {
     pillarNum: "TESTING GROUND",
