@@ -1,9 +1,10 @@
 // src/components/AboutPage.jsx
-import React from 'react';
+import React, { useState } from 'react';
 import { ArrowUpRight, Flame, Linkedin } from 'lucide-react';
 import Img from './Img.jsx';
 
 export default function AboutPage({ onNavigate }) {
+  const [portraitError, setPortraitError] = useState(false);
   return (
     <div className="min-h-screen pt-32 pb-24 px-6 md:px-12 bg-white dark:bg-canvas-dark relative transition-colors duration-300">
       <div className="max-w-6xl mx-auto">
@@ -11,14 +12,11 @@ export default function AboutPage({ onNavigate }) {
         
 
                 {/* The Genesis of Five Spices or Less Feature Block */}
-        <div className="rounded-3xl p-8 sm:p-12 lg:p-16 bg-[#120D0A] border-2 border-[#38261A] shadow-2xl relative overflow-hidden mb-16 transition-colors duration-300">
+        <div className="rounded-3xl p-8 sm:p-12 lg:p-16 bg-[#E5EBF1] dark:bg-[#DCE4EC] border border-[#CBD6E2] dark:border-[#C3CFDC] shadow-lg relative overflow-hidden mb-16 transition-colors duration-300">
           
-          {/* Subtle Ambient Hearth Warmth */}
-          <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-amber-600/10 rounded-full blur-[160px] pointer-events-none" />
-
           {/* Block Header */}
           <div className="relative z-10 max-w-4xl mb-12">
-            <h2 className="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-white leading-[1.2] tracking-tight">
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#0F172A] leading-[1.2] tracking-tight">
               &ldquo;Startups become confusing because they refuse to stop doing everything. If a dish can be extraordinary with five spices, an enterprise can be built on five core truths.&rdquo;
             </h2>
           </div>
@@ -27,7 +25,7 @@ export default function AboutPage({ onNavigate }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
             
             {/* Left Column: Narrative */}
-            <div className="lg:col-span-6 space-y-5 text-sm sm:text-base lg:text-lg text-slate-300 font-light leading-relaxed">
+            <div className="lg:col-span-6 space-y-5 text-sm sm:text-base lg:text-lg text-[#273449] font-normal leading-relaxed">
               <p>
                 The idea behind Five Spices or Less was born over a stove during my days running SmarterHomes. A guest was over in the kitchen, and I was cooking black pepper chicken in a simple curry base using pure desi ghee.
               </p>
@@ -49,9 +47,9 @@ export default function AboutPage({ onNavigate }) {
             <div className="lg:col-span-6 flex justify-center lg:justify-end select-none lg:-mr-8 xl:-mr-14">
               <div className="w-full max-w-xl sm:max-w-2xl lg:max-w-none">
                 <Img eager sizes="(min-width: 1024px) 50vw, 100vw"
-                  src="/genesis-kitchen-dark.png"
+                  src="/genesis-kitchen-charcoal.png"
                   alt="Conversations in the kitchen over five spices"
-                  className="w-full h-auto object-contain opacity-95 scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right"
+                  className="w-full h-auto object-contain scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right"
                 />
               </div>
             </div>
@@ -122,50 +120,42 @@ export default function AboutPage({ onNavigate }) {
           
           {/* Left Column: Portrait Frame & Quick Markers */}
           <div className="lg:col-span-5 space-y-4">
-            <div className="relative rounded-3xl overflow-hidden bg-canvas-subtle dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder shadow-xl p-4 group">
+            <div className="relative rounded-3xl overflow-hidden bg-[#E6ECF2] dark:bg-[#DDE5ED] border border-[#CBD6E2] dark:border-[#C3CFDC] shadow-lg p-4 group">
               {/* Image / Sketch Container */}
-              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-white dark:bg-canvas-dark flex items-center justify-center border border-canvas-border dark:border-canvas-darkBorder">
-                <div className="text-center p-8 space-y-4">
-                  <div className="w-20 h-20 mx-auto rounded-2xl bg-berry-50 dark:bg-canvas-darkCard border border-berry-200 dark:border-berry-800 flex items-center justify-center text-berry-700 dark:text-berry-400 shadow-sm">
-                    <Flame className="w-10 h-10 animate-pulse" />
-                  </div>
-                  <div className="space-y-1">
-                    <div className="font-serif text-2xl text-ink-900 dark:text-white font-bold">
-                      Vivek Shukla
+              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-[#E6ECF2] dark:bg-[#DDE5ED] flex items-center justify-center">
+                {portraitError ? (
+                  <div className="text-center p-8 space-y-4">
+                    <div className="w-20 h-20 mx-auto rounded-2xl bg-berry-50 border border-berry-200 flex items-center justify-center text-berry-700 shadow-sm">
+                      <Flame className="w-10 h-10 animate-pulse" />
                     </div>
-                    <div className="text-xs font-mono text-berry-700 dark:text-berry-400 font-semibold">
-                      Advisor, Operator, Storyteller
+                    <div className="space-y-1">
+                      <div className="font-serif text-2xl text-[#0F172A] font-bold">
+                        Vivek Shukla
+                      </div>
+                      <div className="text-xs font-mono text-berry-700 font-semibold">
+                        Advisor, Operator, Storyteller
+                      </div>
+                      <p className="text-xs text-[#3B4A60] font-light max-w-xs mx-auto pt-2">
+                        Lucknow roots. Independent thinker, advisor, and storyteller.
+                      </p>
                     </div>
-                    <p className="text-xs text-ink-500 dark:text-ink-300 font-light max-w-xs mx-auto pt-2">
-                      Lucknow roots. Independent thinker, advisor, and storyteller.
-                    </p>
                   </div>
-                </div>
-
-                <Img sizes="(min-width: 1024px) 480px, 90vw"
-                  src="/profile-sketch.png"
-                  alt="Vivek Shukla"
-                  onError={(e) => {
-                    e.currentTarget.style.display = 'none';
-                  }}
-                  className="absolute inset-0 w-full h-full object-cover dark:hidden transition-transform duration-500 group-hover:scale-105"
-                />
-                <Img sizes="(min-width: 1024px) 480px, 90vw"
-                  src="/profile-sketch-dark.png"
-                  alt="Vivek Shukla"
-                  onError={(e) => {
-                    e.currentTarget.style.display = 'none';
-                  }}
-                  className="absolute inset-0 w-full h-full object-cover hidden dark:block transition-transform duration-500 group-hover:scale-105"
-                />
+                ) : (
+                  <Img sizes="(min-width: 1024px) 480px, 90vw"
+                    src="/profile-sketch-charcoal.png"
+                    alt="Vivek Shukla"
+                    onError={() => setPortraitError(true)}
+                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                )}
               </div>
 
               {/* Caption details */}
-              <div className="mt-3.5 flex items-center justify-between text-xs font-mono text-ink-500 dark:text-ink-300 px-2">
-                <span className="font-bold text-ink-900 dark:text-white">
+              <div className="mt-3.5 flex items-center justify-between text-xs font-mono text-[#3B4A60] px-2">
+                <span className="font-bold text-[#0F172A]">
                   Lucknow Roots
                 </span>
-                <span className="text-berry-700 dark:text-berry-400 font-medium">
+                <span className="text-berry-700 font-medium">
                   Advisor &amp; Storyteller
                 </span>
               </div>
