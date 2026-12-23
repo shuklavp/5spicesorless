@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { Clock, ArrowLeft, ArrowUpRight } from 'lucide-react';
-import { ESSAYS_DATA } from '../../data/essays.js';
+import { essaysOldestFirst } from '../../data/essays.js';
 import Img from '../../components/Img.jsx';
 import OptimizedContent from '../../components/OptimizedContent.astro';
 import NewsletterSignup from '../../components/NewsletterSignup.jsx';
@@ -30,7 +30,8 @@ const description = frontmatter?.description || frontmatter?.summary || frontmat
 const category = (frontmatter?.category || 'WORK').toUpperCase();
 
 // Previous and next stories
-const allEssays = ESSAYS_DATA;
+// Reading order (oldest first), independent of the newest-first listings.
+const allEssays = essaysOldestFirst;
 const currentIndex = allEssays.findIndex(e => e.slug === currentSlug);
 const prevEssay = currentIndex > 0 ? allEssays[currentIndex - 1] : allEssays[allEssays.length - 1];
 const nextEssay = currentIndex < allEssays.length - 1 ? allEssays[currentIndex + 1] : allEssays[0];
