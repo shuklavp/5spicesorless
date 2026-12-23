@@ -217,6 +217,22 @@
   text-decoration-color: #E93B86;
 }
 
+/* Emphasised story link: a key call-to-action link in bold site berry with a crisp matching underline.
+   Reusable: <a class="story-link-accent" href="/checklist/">...</a> */
+.story-prose a.story-link-accent,
+.story-prose a.story-link-accent:hover {
+  color: #D4186C;
+  font-weight: 600;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: #D4186C;
+}
+
+.dark .story-prose a.story-link-accent,
+.dark .story-prose a.story-link-accent:hover {
+  color: #E93B86;
+  text-decoration-color: #E93B86;
+}
+
 /* Punchline highlight: a key line in the berry accent, used sparingly (2 or 3 per story).
    Wrap the line in <span class="punchline">...</span>; add .punchline-italic for bold italics. */
 .story-prose .punchline,
