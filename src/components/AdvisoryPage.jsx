@@ -46,29 +46,6 @@ const PROOF_STATS = [
   { value: '160+', label: 'People, across four locations' },
 ];
 
-const BOTTLENECKS = [
-  {
-    num: '01',
-    title: 'The 15 to 60 Person Wall',
-    description: 'Early informal communication stops working. Weekly syncs multiply, decisions drag, and founders spend 40 hours a week mediating internal alignment rather than building product.',
-  },
-  {
-    num: '02',
-    title: 'Co-founder & Executive Friction',
-    description: 'Differences in pace, vision or how things get done build up slowly. I help the leadership team sort them out calmly, without drama.',
-  },
-  {
-    num: '03',
-    title: 'The Boardroom Crossroads',
-    description: 'Handling investor expectations, preparing for institutional capital or fixing unit economics takes experience and plain honesty, not optimistic spin.',
-  },
-  {
-    num: '04',
-    title: 'The Fog of Noise',
-    description: 'When something sudden hits, such as a key customer leaving, a technical pivot or cash stress, a steady outside view helps you tell a passing hiccup from a real threat.',
-  },
-];
-
 export default function AdvisoryPage({ onNavigate }) {
   const [submitted, setSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -88,11 +65,6 @@ export default function AdvisoryPage({ onNavigate }) {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
-
-  const scrollToEnquiry = () => {
-    const el = document.getElementById('enquiry');
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
-  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -288,52 +260,6 @@ export default function AdvisoryPage({ onNavigate }) {
                 </div>
               );
             })}
-          </div>
-        </section>
-
-        {/* SECTION 3: WHEN FOUNDERS PICK UP THE PHONE (Charcoal Grey / Deep Blue Identity) */}
-        <section className="bg-[#0C1427] dark:bg-[#060A12] text-white rounded-3xl p-8 md:p-14 border border-[#1E293B] shadow-2xl">
-          <div className="max-w-3xl mb-12">
-            <h2 className="font-serif text-2xl md:text-4xl font-bold mb-4">
-              When Founders Reach Out
-            </h2>
-            <p className="text-[15px] md:text-base text-gray-300 leading-relaxed">
-              Most advisory conversations do not start in calm weather. They start when one specific problem begins to slow the company down, or wear the founder out.
-            </p>
-          </div>
-
-          {/* Clean Information Blocks (No Repetitive Buttons) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-            {BOTTLENECKS.map((b) => (
-              <div
-                key={b.num}
-                className="p-7 rounded-2xl bg-[#111C35]/70 border border-[#1E293B] hover:border-gray-600 transition-colors"
-              >
-                <span className="text-xs font-mono text-[#38BDF8] block mb-2 font-bold tabular-nums">
-                  {b.num}
-                </span>
-                <h3 className="font-serif text-lg font-bold text-white mb-2">
-                  {b.title}
-                </h3>
-                <p className="text-[15px] text-gray-300 leading-relaxed">
-                  {b.description}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          {/* Single Unified Action Button */}
-          <div className="pt-4 border-t border-[#1E293B] flex flex-col sm:flex-row items-center justify-between gap-6">
-            <p className="text-xs font-mono text-gray-400 uppercase tracking-wider text-center sm:text-left">
-              Facing one of these bottlenecks right now?
-            </p>
-            <button
-              onClick={scrollToEnquiry}
-              className="px-8 py-4 rounded-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-mono text-xs tracking-widest uppercase transition-all shadow-lg shadow-blue-500/20 flex items-center gap-2 group"
-            >
-              Start a Confidential Conversation
-              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-            </button>
           </div>
         </section>
 
