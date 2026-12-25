@@ -16,7 +16,7 @@ export function GET(context) {
 
   return rss({
     title: '5 Spices or Less',
-    description: 'Essays on enterprise building, Awadhi kitchens, and living with patience, by Vivek Shukla.',
+    description: 'Essays on work, food and life, founder advisory, and practical checklists for founders, by Vivek Shukla.',
     site: context.site,
     items,
     customData: '<language>en-gb</language>',

@@ -1,12 +1,12 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import AdvisoryPage from '../../components/AdvisoryPage.jsx';
-import { personNode } from '../../utils/seo.js';
+import { personNode, AREAS_SERVED } from '../../utils/seo.js';
 ---
 
 <BaseLayout
   title="Advisory & Operational Partnerships | 5 Spices or Less"
-  description="Founder advisory from the operator who took SmarterHomes from zero to 40,000+ installations: hands-on partnership, a testing ground, founder counsel."
+  description="Founder advisory from the operator behind SmarterHomes: 45,000+ installations, 165+ people across 4 locations, 30+ partners."
   ogKey="advisory"
   jsonLd={[
     {
@@ -16,6 +16,7 @@ import { personNode } from '../../utils/seo.js';
       url: new URL('/advisory/', Astro.site).href,
       description: 'Hands-on operating partnership, an entrepreneur-in-residence style testing ground, and confidential founder counsel.',
       provider: personNode(Astro.site),
+      areaServed: AREAS_SERVED,
       serviceType: ['Fractional operator', 'Entrepreneur in residence', 'Founder counsel'],
     },
   ]}

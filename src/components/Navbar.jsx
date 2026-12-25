@@ -41,23 +41,28 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
   };
 
   const navItems = [
-    { label: "LIFE", href: "/life" },
-    { label: "FOOD", href: "/food" },
-    { label: "WORK", href: "/work" },
-    { label: "STORIES", href: "/stories" },
-    { label: "ABOUT", href: "/about" },
-    { label: "RESOURCES", href: "/resources" },
-    { label: "ADVISORY", href: "/advisory" },
+    { label: "LIFE", href: "/life/" },
+    { label: "FOOD", href: "/food/" },
+    { label: "WORK", href: "/work/" },
+    { label: "STORIES", href: "/stories/" },
+    { label: "ABOUT", href: "/about/" },
+    { label: "RESOURCES", href: "/resources/" },
+    { label: "ADVISORY", href: "/advisory/" },
   ];
 
   const getIsActive = (item) => {
     if (activeCategory) {
       return item.label.toLowerCase() === activeCategory.toLowerCase();
     }
-    if (item.href === "/" && currentPath === "/") return true;
-    if (item.href !== "/") {
-      if (currentPath === item.href) return true;
-      if (currentPath.startsWith(item.href + "/")) return true;
+    // Compare without trailing slashes, since nav links use "/about/" style
+    // while some pages pass currentPath without the slash ("/life").
+    const stripSlash = (p) => (p.length > 1 && p.endsWith("/") ? p.slice(0, -1) : p);
+    const path = stripSlash(currentPath);
+    const href = stripSlash(item.href);
+    if (href === "/" && path === "/") return true;
+    if (href !== "/") {
+      if (path === href) return true;
+      if (path.startsWith(href + "/")) return true;
     }
     return false;
   };

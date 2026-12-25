@@ -85,7 +85,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
         </div>
 
         <div className="relative max-w-5xl mx-auto z-10">
-          <a href="/advisory" className="inline-flex items-center gap-2 font-mono text-[11px] tracking-widest uppercase text-white/60 hover:text-white transition-colors mb-8 group cursor-pointer">
+          <a href="/advisory/" className="inline-flex items-center gap-2 font-mono text-[11px] tracking-widest uppercase text-white/60 hover:text-white transition-colors mb-8 group cursor-pointer">
             <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" />
             <span>Back to Advisory Overview</span>
           </a>

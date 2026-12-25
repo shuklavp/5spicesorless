@@ -23,12 +23,12 @@ export default function HomeAboutTeaser() {
             </blockquote>
 
             <p className="text-sm sm:text-base text-slate-300 font-light leading-relaxed">
-              From assembling computers in my college bedroom to surviving a craniotomy at 27, relearning speech from scratch, building India&apos;s water sub-metering category across four regional offices, and steering an orderly exit. I write because survival taught me to pay attention, and I advise because I know how lonely the founder&apos;s chair can get.
+              From assembling computers in my college bedroom to surviving a craniotomy at 27, relearning speech from scratch, building India&apos;s water sub-metering category across 4 locations, and steering an orderly exit. I write because survival taught me to pay attention, and I advise because I know how lonely the founder&apos;s chair can get.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-3">
               <a
-                href="/about"
+                href="/about/"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#DE2573] hover:bg-[#c41e63] text-white font-mono text-xs uppercase tracking-wider font-semibold shadow-sm transition-colors"
               >
                 <span>Read Full Memoir &amp; Story</span>

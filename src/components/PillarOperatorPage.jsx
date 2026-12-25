@@ -88,7 +88,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
 
         <div className="relative max-w-5xl mx-auto z-10">
           {/* Back Navigation */}
-          <a href="/advisory" className="inline-flex items-center gap-2 font-mono text-[11px] tracking-widest uppercase text-white/60 hover:text-white transition-colors mb-8 group">
+          <a href="/advisory/" className="inline-flex items-center gap-2 font-mono text-[11px] tracking-widest uppercase text-white/60 hover:text-white transition-colors mb-8 group">
             <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" />
             <span>Back to Advisory Overview</span>
           </a>
@@ -143,7 +143,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
             </h2>
             <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
               <p>
-                Having built a company with 160+ people across four regional offices and guided it to an orderly exit, I know that real progress comes from subtraction, not addition.
+                Having built a company with 165+ people across 4 locations and guided it to an orderly exit, I know that real progress comes from subtraction, not addition.
               </p>
               <p>
                 As an embedded fractional operator, I do not deliver theoretical slide presentations or leave you with binders of advice. For 3 to 6 months I work inside your leadership's weekly routine and clear out the clutter. We set clear ownership, replace slide decks with short written decision memos, and bring every team back to clean unit economics and customer delivery.

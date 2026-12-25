@@ -146,7 +146,7 @@ export default function HomeAdvisoryTeaser() {
             {/* Right: CTA & Controls */}
             <div className="flex items-center gap-3">
               <a
-                href="/advisory"
+                href="/advisory/"
                 className={`inline-flex items-center gap-2 px-7 py-2.5 rounded-full ${active.buttonBg} text-xs font-mono uppercase tracking-widest font-bold transition-all shadow-md hover:scale-[1.02]`}
               >
                 <span>See Advisory Options</span>

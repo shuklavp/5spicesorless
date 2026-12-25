@@ -246,7 +246,7 @@ export default function AboutPage({ onNavigate }) {
             {/* Action CTA Buttons */}
             <div className="pt-2 flex flex-wrap items-center gap-4">
               <a
-                href="/stories"
+                href="/stories/"
                 className="px-6 py-3.5 rounded-full border-2 border-canvas-border dark:border-canvas-darkBorder hover:border-berry-600 text-ink-900 dark:text-white text-xs font-bold font-mono tracking-wider uppercase transition-all inline-flex items-center gap-2"
               >
                 <span>Explore Stories &amp; Lessons</span>

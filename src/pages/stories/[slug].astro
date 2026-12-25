@@ -29,6 +29,11 @@ const title = `${frontmatter?.seoTitle || storyTitle} | 5 Spices or Less`;
 const description = frontmatter?.description || frontmatter?.summary || frontmatter?.subtitle || "Essays on enterprise building and operational simplification.";
 const category = (frontmatter?.category || 'WORK').toUpperCase();
 
+// Work essays close with a calm link to the free checklist, unless the essay
+// already links to it in its own text (so readers never see it twice).
+const storySource = typeof story.rawContent === 'function' ? story.rawContent() : '';
+const showChecklistLink = category === 'WORK' && !storySource.includes('/checklist');
+
 // Previous and next stories
 // Reading order (oldest first), independent of the newest-first listings.
 const allEssays = essaysOldestFirst;
@@ -151,6 +156,13 @@ const shareText = encodeURIComponent(`Thoughts on "${frontmatter?.title}" by @vi
       </div>
       )}
 
+      {/* Closing checklist link for Work essays */}
+      {showChecklistLink && (
+        <p class="story-prose mt-10 mb-2 text-base sm:text-lg font-light leading-relaxed text-ink-700 dark:text-ink-200">
+          If you are building a young company, the free <a href="/checklist/">Founder Starter Checklist</a> sets out the simple habits that help it behave like an organisation from the day it is incorporated.
+        </p>
+      )}
+
       {/* Author Bio Box */}
       <div class="edge-lit-dm p-8 sm:p-10 rounded-3xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder my-8 flex flex-col sm:flex-row items-center gap-6 shadow-sm">
         <div class="w-20 h-20 rounded-2xl overflow-hidden bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder shrink-0 relative">
@@ -165,8 +177,8 @@ const shareText = encodeURIComponent(`Thoughts on "${frontmatter?.title}" by @vi
             Advisor, operator, and storyteller with Lucknow roots. Decades of building category-creating enterprises and navigating life with patience taught him the quiet power of simplification.
           </p>
           <div class="pt-2 flex items-center justify-center sm:justify-start gap-4">
-            <a href="/about" class="text-xs font-mono uppercase tracking-widest font-bold text-berry-700 dark:text-berry-400 hover:underline">Read Full Memoir →</a>
-            <a href="/advisory" class="text-xs font-mono uppercase tracking-widest font-bold text-ink-600 dark:text-ink-300 hover:underline">Talk to Vivek →</a>
+            <a href="/about/" class="text-xs font-mono uppercase tracking-widest font-bold text-berry-700 dark:text-berry-400 hover:underline">Read Full Memoir →</a>
+            <a href="/advisory/" class="text-xs font-mono uppercase tracking-widest font-bold text-ink-600 dark:text-ink-300 hover:underline">Talk to Vivek →</a>
           </div>
         </div>
       </div>
