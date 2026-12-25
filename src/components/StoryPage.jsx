@@ -461,13 +461,13 @@ export default function StoryPage({ slug, onNavigate }) {
             </p>
             <div className="pt-2 flex items-center justify-center sm:justify-start gap-4">
               <button
-                onClick={() => onNavigate('/about')}
+                onClick={() => onNavigate('/about/')}
                 className="text-xs font-mono font-bold text-berry-700 dark:text-berry-400 hover:underline"
               >
                 Read Full Memoir →
               </button>
               <button
-                onClick={() => onNavigate('/advisory')}
+                onClick={() => onNavigate('/advisory/')}
                 className="text-xs font-mono font-bold text-ink-600 dark:text-ink-300 hover:underline"
               >
                 Talk to Vivek →

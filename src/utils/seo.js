@@ -71,6 +71,13 @@ export const SAME_AS = [
   'https://x.com/vivekshukla',
 ];
 
+// Markets Vivek works across, used by the Person and ProfessionalService schema.
+export const AREAS_SERVED = [
+  { '@type': 'Country', name: 'Malaysia' },
+  { '@type': 'Country', name: 'India' },
+  { '@type': 'Country', name: 'United Arab Emirates' },
+];
+
 export function personNode(site) {
   const ids = schemaIds(site);
   return {
@@ -79,6 +86,20 @@ export function personNode(site) {
     name: AUTHOR_NAME,
     url: absoluteUrl('/about/', site),
     jobTitle: 'Advisor, Operator and Storyteller',
+    alumniOf: {
+      '@type': 'CollegeOrUniversity',
+      name: 'École des Ponts Business School',
+    },
+    knowsAbout: [
+      'Founder advisory',
+      'Go-to-market strategy',
+      'Channel and distribution partnerships',
+      'Residential water sub-metering',
+      'Internet of Things (IoT)',
+      'Subscription and metering-as-a-service business models',
+      'Operational simplification',
+    ],
+    areaServed: AREAS_SERVED,
     sameAs: SAME_AS,
   };
 }

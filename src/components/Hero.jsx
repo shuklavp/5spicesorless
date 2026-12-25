@@ -27,7 +27,7 @@ export default function Hero() {
               </a>
 
               <a
-                href="/advisory"
+                href="/advisory/"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-ink-900 dark:border-ink-200 text-ink-900 dark:text-white hover:bg-ink-50 dark:hover:bg-ink-800 font-mono text-xs tracking-wider uppercase font-semibold transition-all duration-200"
               >
                 <span>Advisory for Founders</span>

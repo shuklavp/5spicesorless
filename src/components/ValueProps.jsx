@@ -5,7 +5,7 @@ import { ArrowRight, BookOpen, UtensilsCrossed, Briefcase } from 'lucide-react';
 const DESKS = [
   {
     id: 'life',
-    path: '/life',
+    path: '/life/',
     number: '01',
     kicker: 'LIFE',
     title: 'Life, Relationships, & Perspective',
@@ -30,7 +30,7 @@ const DESKS = [
   },
   {
     id: 'food',
-    path: '/food',
+    path: '/food/',
     number: '02',
     kicker: 'FOOD',
     title: 'Comfort Food, 5 Spices or Less',
@@ -55,7 +55,7 @@ const DESKS = [
   },
   {
     id: 'work',
-    path: '/work',
+    path: '/work/',
     number: '03',
     kicker: 'WORK',
     title: 'Career, Startups & Boardrooms',
