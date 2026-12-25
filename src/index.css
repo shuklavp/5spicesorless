@@ -625,34 +625,115 @@
 .dark .fe-card.is-active { border-color: var(--fe-line); }
 .fe-card:focus-visible { --tw-ring-color: var(--fe-ink); }
 
-/* Framework mark */
-.fe-framework-ring { stroke: #DCE3EE; }
-.dark .fe-framework-ring { stroke: #24324A; }
-.fe-framework-centre { fill: #0F172A; }
-.fe-framework-centre-sub { fill: #475569; }
-.dark .fe-framework-centre { fill: #F8FAFC; }
-.dark .fe-framework-centre-sub { fill: #A8B4C4; }
-.fe-facet {
+/* Framework mark: Interactive Masala Dabba Seal (Direction B) */
+.fe-seal-outer-rim { stroke: #0C1427; }
+.dark .fe-seal-outer-rim { stroke: #94A3B8; }
+.fe-seal-inner-rim { stroke: #CBD5E1; }
+.dark .fe-seal-inner-rim { stroke: rgba(148, 163, 184, 0.34); }
+.fe-seal-bezel-dot { fill: #0C1427; opacity: 0.5; }
+.dark .fe-seal-bezel-dot { fill: #94A3B8; opacity: 0.55; }
+.fe-seal-well { fill: #FAFBFD; }
+.dark .fe-seal-well { fill: #0C1424; }
+.fe-seal-centre-text { fill: #0C1427; }
+.dark .fe-seal-centre-text { fill: #F8FAFC; }
+
+.fe-vessel {
+  cursor: pointer;
+  transition: opacity 200ms ease;
+}
+.fe-vessel-halo {
+  fill: none;
+  stroke: var(--fe-ink);
+  stroke-width: 1.5;
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+.fe-vessel-bg {
+  fill: var(--fe-tint);
+  stroke: var(--fe-ink);
+  stroke-width: 2.8;
+  opacity: 0.88;
+  transition: stroke-width 200ms ease, opacity 200ms ease;
+}
+.fe-vessel-inner {
+  fill: none;
+  stroke: var(--fe-ink);
+  stroke-width: 0.95;
+  opacity: 0.42;
+}
+.fe-vessel-glyph {
+  stroke: var(--fe-ink);
+}
+.fe-vessel-dot {
   fill: var(--fe-ink);
-  stroke: #FFFFFF;
-  stroke-width: 0;
-  opacity: 0.68;
-  transition: opacity 200ms ease, transform 200ms ease;
-  transform-box: view-box;
-  transform-origin: 120px 120px;
 }
-.dark .fe-facet { opacity: 0.62; }
-.fe-facet:hover { opacity: 0.78; }
-.fe-facet.is-active {
+.fe-vessel:hover .fe-vessel-bg {
   opacity: 1;
-  transform: scale(1.045);
+  stroke-width: 3.3;
 }
-.fe-facet:focus-visible {
+.fe-vessel:hover .fe-vessel-halo {
+  opacity: 0.32;
+}
+.fe-vessel.is-active .fe-vessel-bg {
   opacity: 1;
-  stroke: #0F172A;
-  stroke-width: 2;
+  stroke-width: 3.8;
 }
-.dark .fe-facet:focus-visible { stroke: #F8FAFC; }
+.fe-vessel.is-active .fe-vessel-halo {
+  opacity: 0.55;
+}
+.fe-vessel:focus-visible .fe-vessel-halo {
+  opacity: 0.95;
+  stroke-width: 2.2;
+}
+
+.fe-glyph-dot { fill: var(--fe-ink); }
+
+/* Architectural Distillation framework diagram (Direction C) */
+.fe-dist-grid { stroke: rgba(28, 64, 148, 0.045); }
+.dark .fe-dist-grid { stroke: rgba(148, 163, 184, 0.06); }
+.fe-dist-noise { stroke: #B8C4D4; }
+.dark .fe-dist-noise { stroke: #334155; }
+.fe-dist-noise-node { fill: #FAFBFD; stroke: #B8C4D4; }
+.dark .fe-dist-noise-node { fill: #080D18; stroke: #334155; }
+.fe-dist-kicker { fill: #64748B; }
+.dark .fe-dist-kicker { fill: #94A3B8; }
+.fe-dist-sub { fill: #475569; }
+.dark .fe-dist-sub { fill: #94A3B8; }
+.fe-dist-ink { fill: #0C1427; }
+.dark .fe-dist-ink { fill: #F1F5F9; }
+.fe-dist-card-bg { fill: #FFFFFF; stroke: #D5DEE9; transition: stroke 180ms ease, stroke-width 180ms ease; }
+.dark .fe-dist-card-bg { fill: #0E1729; stroke: #1E2B44; }
+.fe-dist-inner-rule { stroke: #E9EEF5; }
+.dark .fe-dist-inner-rule { stroke: #162136; }
+.fe-dist-tint { fill: var(--fe-tint); }
+.fe-dist-accent { fill: var(--fe-ink); }
+.fe-dist-accent-stroke { stroke: var(--fe-ink); }
+.fe-dist-curve { stroke: var(--fe-ink); opacity: 0.78; transition: opacity 180ms ease, stroke-width 180ms ease; }
+.fe-dist-row:hover .fe-dist-card-bg,
+.fe-dist-row.is-active .fe-dist-card-bg { stroke: var(--fe-ink); stroke-width: 1.6; }
+.fe-dist-row:hover .fe-dist-curve,
+.fe-dist-row.is-active .fe-dist-curve { opacity: 1; stroke-width: 2.6; }
+.fe-dist-row:focus-visible .fe-dist-card-bg { stroke: var(--fe-ink); stroke-width: 2.2; }
+.fe-dist-keystone-ring { fill: #FFFFFF; stroke: #0C1427; }
+.dark .fe-dist-keystone-ring { fill: #0E1729; stroke: #F8FAFC; }
+.fe-dist-keystone-subring { stroke: #CBD5E1; }
+.dark .fe-dist-keystone-subring { stroke: #334155; }
+.fe-dist-socket { fill: var(--fe-ink); stroke: #FFFFFF; }
+.dark .fe-dist-socket { fill: var(--fe-ink); stroke: #0E1729; }
+
+.fe-dist-mobile-row {
+  border-color: #DCE3EE;
+  background-color: #FFFFFF;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+.dark .fe-dist-mobile-row {
+  border-color: #1E2B44;
+  background-color: #0E1729;
+}
+.fe-dist-mobile-row:hover,
+.fe-dist-mobile-row.is-active {
+  border-color: var(--fe-ink);
+}
 
 .fe-legend {
   border-color: #E2E8F0;
@@ -672,7 +753,7 @@
 .fe-legend:focus-visible { --tw-ring-color: var(--fe-ink); }
 
 @media (prefers-reduced-motion: reduce) {
-  .fe-facet { transition: none; }
+  .fe-vessel, .fe-vessel-halo, .fe-vessel-bg, .fe-dist-card-bg, .fe-dist-curve, .fe-dist-mobile-row { transition: none; }
 }
 
 /* Choose How We Work Together: thin border and soft glow in each button colour. */
