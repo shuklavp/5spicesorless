@@ -424,8 +424,8 @@ const FACET_PATHS = [
 function FrameworkMark({ activeIndex, onSelect, size = 'lg' }) {
   const big = size === 'lg';
   return (
-    <div className={'fe-framework relative mx-auto ' + (big ? 'w-[340px] xl:w-[380px]' : 'w-full max-w-[330px]')} data-framework={size}>
-      <svg viewBox="0 0 240 240" className="block h-auto w-full" role="group" aria-label="The Five Essentials framework. Choose an essential.">
+    <div className={'fe-framework relative mx-auto w-full max-w-[300px] sm:max-w-[320px] ' + (big ? 'lg:max-w-none lg:w-[340px] xl:w-[380px]' : '')} data-framework={size}>
+      <svg viewBox="-8 -8 256 256" className="block h-auto w-full mx-auto" role="group" aria-label="The Five Essentials framework. Choose an essential.">
         <circle cx="120" cy="120" r="114" className="fe-framework-ring" fill="none" strokeWidth="1" />
         {FACET_PATHS.map((d, i) => {
           const on = i === activeIndex;
@@ -451,7 +451,7 @@ function FrameworkMark({ activeIndex, onSelect, size = 'lg' }) {
             />
           );
         })}
-        <text x="120" y="126" textAnchor="middle" className="fe-framework-centre" fontFamily='Fraunces, "Playfair Display", Georgia, serif' fontSize="17" fontWeight="700">
+        <text x="120" y="126" textAnchor="middle" className="fe-framework-centre" fontFamily='Fraunces, "Playfair Display", Georgia, serif' fontSize="11" fontWeight="700">
           Simplicity
         </text>
       </svg>
