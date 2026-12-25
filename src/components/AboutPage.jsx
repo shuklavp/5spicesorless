@@ -55,7 +55,7 @@ export default function AboutPage({ onNavigate }) {
         </div>
 
         {/* Five Operational Ground Truths for Work & Life (Positioned between Genesis and Personal Story) */}
-        <div className="rounded-3xl p-8 sm:p-10 lg:p-12 bg-[#FAF8F5] dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder shadow-lg relative mb-16 transition-colors duration-300">
+        <div className="edge-lit-dm rounded-3xl p-8 sm:p-10 lg:p-12 bg-[#FAF8F5] dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder shadow-lg relative mb-16 transition-colors duration-300">
           <div className="max-w-3xl space-y-6">
             {/* Header */}
             <div>
@@ -163,7 +163,7 @@ export default function AboutPage({ onNavigate }) {
               href="https://www.linkedin.com/in/vivekshukla/"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center justify-between p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-cobalt-500 group transition-all"
+              className="edge-lit-dm flex items-center justify-between p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-cobalt-500 group transition-all"
             >
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-xl bg-cobalt-50 dark:bg-cobalt-950/60 border border-cobalt-200 dark:border-cobalt-900 flex items-center justify-center text-cobalt-600 dark:text-cobalt-400">
@@ -186,7 +186,7 @@ export default function AboutPage({ onNavigate }) {
               href="https://x.com/vivekshukla"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center justify-between p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-ink-900 dark:hover:border-white group transition-all"
+              className="edge-lit-dm flex items-center justify-between p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-ink-900 dark:hover:border-white group transition-all"
             >
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700 flex items-center justify-center text-ink-900 dark:text-white">
@@ -237,7 +237,7 @@ export default function AboutPage({ onNavigate }) {
             </div>
 
             {/* The Mission Today Callout */}
-            <div className="p-7 rounded-3xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder">
+            <div className="edge-lit-dm p-7 rounded-3xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder">
               <blockquote className="font-serif not-italic text-base sm:text-lg text-ink-900 dark:text-white font-medium leading-relaxed">
                 "I write because survival taught me to pay attention, and I advise because I know how lonely the founder's chair can get. No buzzwords, no posturing, and no desire to be bucketed. Just warm Lakhnawi tea, hard-won operational judgement, and steady counsel when things get noisy."
               </blockquote>
@@ -257,7 +257,7 @@ export default function AboutPage({ onNavigate }) {
         </div>
         </div>
         {/* Authentic About Page Footer Callout Banner */}
-        <div className="mt-20 w-full p-8 sm:p-12 lg:p-14 rounded-3xl bg-[#0B1524] border border-[#162742] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="edge-lit mt-20 w-full p-8 sm:p-12 lg:p-14 rounded-3xl bg-[#0B1524] border border-[#162742] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="relative z-10 max-w-xl space-y-5">
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl lg:text-[32px] font-bold leading-snug text-white">
               &quot;When you are told you may never speak or write again, all the trivial anxieties of ambition evaporate. Surviving well is not about proving anything, it is about paying attention to what remains.&quot;

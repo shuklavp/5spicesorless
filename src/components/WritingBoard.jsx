@@ -86,7 +86,7 @@ export default function WritingBoard() {
         {/* Read All Stories Button */}
         
         {/* Full Archive Banner from Live Site */}
-        <div className="mt-14 p-8 sm:p-10 rounded-3xl bg-white dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div className="edge-lit-dm mt-14 p-8 sm:p-10 rounded-3xl bg-white dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="space-y-1">
             <h3 className="font-serif text-xl sm:text-2xl font-bold text-ink-900 dark:text-white">
               Looking for earlier essays or specific tags?

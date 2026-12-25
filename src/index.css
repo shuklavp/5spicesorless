@@ -375,3 +375,101 @@
     transform: none;
   }
 }
+
+/* Subtle glass polish ------------------------------------------------------ */
+
+/* Frosted sticky header. The header is solid at the top of the page. Once the
+   page scrolls, it turns into a semi-opaque tinted frost with a constant blur,
+   a 1px hairline underneath and a quiet shadow. Only colour, border colour and
+   shadow change between the two states, so the blur radius is never animated. */
+.site-header {
+  background-color: #FFFFFF;
+  border-bottom-color: #E2E8F0;
+  box-shadow: 0 0 0 0 rgba(12, 20, 39, 0);
+  transition-property: background-color, border-color, box-shadow;
+  transition-duration: 200ms;
+  transition-timing-function: ease;
+}
+.dark .site-header {
+  background-color: #080D18;
+  border-bottom-color: #1E293B;
+}
+.site-header.is-scrolled {
+  background-color: rgba(255, 255, 255, 0.80);
+  border-bottom-color: rgba(15, 23, 42, 0.10);
+  box-shadow: 0 10px 28px -20px rgba(12, 20, 39, 0.40);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+}
+.dark .site-header.is-scrolled {
+  background-color: rgba(8, 13, 24, 0.76);
+  border-bottom-color: rgba(226, 232, 240, 0.12);
+  box-shadow: 0 12px 30px -18px rgba(0, 0, 0, 0.80);
+}
+
+/* Fallback: browsers without backdrop-filter get a solid header. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-header.is-scrolled {
+    background-color: #FFFFFF;
+  }
+  .dark .site-header.is-scrolled {
+    background-color: #080D18;
+  }
+}
+
+/* Fallback: visitors who ask for reduced transparency get a solid header. */
+@media (prefers-reduced-transparency: reduce) {
+  .site-header.is-scrolled {
+    background-color: #FFFFFF;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .dark .site-header.is-scrolled {
+    background-color: #080D18;
+  }
+  .mobile-menu {
+    background-color: #FFFFFF;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .dark .mobile-menu {
+    background-color: #080D18;
+  }
+}
+
+/* Mobile navigation panel: a floating layer, so it gets a stronger outer
+   shadow than fixed cards. */
+.mobile-menu.is-open {
+  box-shadow: 0 28px 56px -20px rgba(12, 20, 39, 0.38), 0 8px 18px -12px rgba(12, 20, 39, 0.22);
+}
+.dark .mobile-menu.is-open {
+  box-shadow: 0 30px 60px -18px rgba(0, 0, 0, 0.85), 0 8px 18px -12px rgba(0, 0, 0, 0.6);
+}
+
+/* Directional 1px edge highlight on dark surfaces: the top and left edges are
+   slightly brighter than the bottom and right, as if lit gently from the top
+   left. Drawn with an overlay so each card keeps its own border and shadow.
+   .edge-lit marks surfaces that are always dark. .edge-lit-dm and
+   .editorial-card pick up the highlight only in dark mode. */
+.edge-lit,
+.dark .edge-lit-dm,
+.dark .editorial-card,
+.dark .mobile-menu {
+  position: relative;
+}
+.edge-lit::after,
+.dark .edge-lit-dm::after,
+.dark .editorial-card::after,
+.dark .mobile-menu::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
+  box-shadow:
+    inset 0 1px 0 rgba(226, 232, 240, 0.26),
+    inset 1px 0 0 rgba(226, 232, 240, 0.16),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.45),
+    inset -1px 0 0 rgba(0, 0, 0, 0.32);
+}

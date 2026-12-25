@@ -64,7 +64,7 @@ export default function HomeAdvisoryTeaser() {
     <section className="py-20 px-6 md:px-12 bg-white dark:bg-canvas-dark border-t border-canvas-border dark:border-canvas-darkBorder transition-colors duration-300">
       <div className="max-w-6xl mx-auto">
         <div
-          className={`relative rounded-3xl ${active.cardBg} border-2 ${active.cardBorder} shadow-2xl overflow-hidden p-8 sm:p-12 lg:p-14 text-white min-h-[460px] flex flex-col justify-between transition-colors duration-700`}
+          className={`edge-lit relative rounded-3xl ${active.cardBg} border-2 ${active.cardBorder} shadow-2xl overflow-hidden p-8 sm:p-12 lg:p-14 text-white min-h-[460px] flex flex-col justify-between transition-colors duration-700`}
         >
           {/* Subtle Ambient Radial Light Behind Artwork */}
           <div

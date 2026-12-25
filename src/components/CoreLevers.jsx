@@ -593,7 +593,7 @@ export default function CoreLevers() {
   return (
     <section
       aria-labelledby="five-essentials-heading"
-      className="relative rounded-3xl bg-[#070D1B] text-white border border-[#18233C] shadow-xl p-6 sm:p-10 lg:p-14 overflow-x-clip"
+      className="edge-lit relative rounded-3xl bg-[#070D1B] text-white border border-[#18233C] shadow-xl p-6 sm:p-10 lg:p-14 overflow-x-clip"
     >
       {/* Section header */}
       <div className="max-w-3xl">
@@ -608,7 +608,7 @@ export default function CoreLevers() {
       {/* Desktop: sticky split-screen */}
       <div className="hidden lg:grid lg:grid-cols-12 gap-10 xl:gap-12 items-start mt-12">
         <div className="lg:col-span-6 lg:sticky lg:top-24" data-sticky-panel="desktop">
-          <div className="bg-[#0B1426] border border-[#1E2E4A] rounded-2xl p-6 xl:p-8">
+          <div className="edge-lit bg-[#0B1426] border border-[#1E2E4A] rounded-2xl p-6 xl:p-8">
             <div className="flex items-center justify-between gap-4">
               <div className="flex items-baseline gap-3 min-w-0">
                 <span className="font-mono text-xs tabular-nums tracking-wider text-slate-400">
@@ -718,7 +718,7 @@ export default function CoreLevers() {
           })}
         </div>
 
-        <div className="mt-4 bg-[#0B1426] border border-[#1E2E4A] rounded-2xl p-5 sm:p-6">
+        <div className="edge-lit mt-4 bg-[#0B1426] border border-[#1E2E4A] rounded-2xl p-5 sm:p-6">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
             <div>
               <span className="font-mono text-xs tabular-nums tracking-wider font-semibold" style={{ color: mobile.accent }}>

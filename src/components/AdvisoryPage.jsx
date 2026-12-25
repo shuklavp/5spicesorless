@@ -129,7 +129,7 @@ export default function AdvisoryPage({ onNavigate }) {
       <div className="pt-36 sm:pt-44 pb-24 max-w-6xl mx-auto px-6 space-y-20">
 
         {/* SECTION 1: HERO & CONTEXT (With RHS Architectural Sketch) */}
-        <section className="bg-white dark:bg-[#0F1829] rounded-3xl p-8 md:p-14 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm" id="collaboration-modes">
+        <section className="edge-lit-dm bg-white dark:bg-[#0F1829] rounded-3xl p-8 md:p-14 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm" id="collaboration-modes">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* LHS: Operator Narrative & Positioning */}
             <div className="lg:col-span-7 space-y-6">
@@ -173,7 +173,7 @@ export default function AdvisoryPage({ onNavigate }) {
         {/* SECTION 1B: SMARTERHOMES PROOF BLOCK (trust signal, sits above the three modes) */}
         <section
           aria-labelledby="proof-heading"
-          className="relative overflow-hidden rounded-3xl bg-[#F6F1E7] dark:bg-[#0F211B] text-ink-950 dark:text-[#ECF4F0] border border-[#DDD3BE] dark:border-[#1F3A31] shadow-sm p-6 sm:p-8 md:p-14"
+          className="edge-lit-dm relative overflow-hidden rounded-3xl bg-[#F6F1E7] dark:bg-[#0F211B] text-ink-950 dark:text-[#ECF4F0] border border-[#DDD3BE] dark:border-[#1F3A31] shadow-sm p-6 sm:p-8 md:p-14"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-end">
             <div className="lg:col-span-7 space-y-5">
@@ -226,7 +226,7 @@ export default function AdvisoryPage({ onNavigate }) {
               return (
                 <div
                   key={pillar.id}
-                  className="bg-white dark:bg-[#0F1829] rounded-3xl p-8 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow group"
+                  className="edge-lit-dm bg-white dark:bg-[#0F1829] rounded-3xl p-8 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow group"
                 >
                   <div className="space-y-5">
                     {/* Top Row: Pillar Number */}
@@ -282,7 +282,7 @@ export default function AdvisoryPage({ onNavigate }) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
+            <div className="edge-lit-dm bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
               <div>
                 <span className="text-[11px] font-mono text-[#A3434A] dark:text-berry-400 font-bold block mb-3 uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#BC5259]/10 dark:bg-berry-950/50 border border-[#BC5259]/20 w-fit">
                   NO SLIDE DECKS
@@ -296,7 +296,7 @@ export default function AdvisoryPage({ onNavigate }) {
               </div>
             </div>
 
-            <div className="bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
+            <div className="edge-lit-dm bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
               <div>
                 <span className="text-[11px] font-mono text-[#A3434A] dark:text-berry-400 font-bold block mb-3 uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#BC5259]/10 dark:bg-berry-950/50 border border-[#BC5259]/20 w-fit">
                   NO MEETING CULTURES
@@ -310,7 +310,7 @@ export default function AdvisoryPage({ onNavigate }) {
               </div>
             </div>
 
-            <div className="bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
+            <div className="edge-lit-dm bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
               <div>
                 <span className="text-[11px] font-mono text-[#A3434A] dark:text-berry-400 font-bold block mb-3 uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#BC5259]/10 dark:bg-berry-950/50 border border-[#BC5259]/20 w-fit">
                   NO YES-MEN
@@ -327,7 +327,7 @@ export default function AdvisoryPage({ onNavigate }) {
         </section>
 
         {/* RESOURCES CALLOUT: link to the free checklist and paid toolkits */}
-        <section aria-labelledby="advisory-resources-heading" className="rounded-3xl bg-[#F6F1E7] dark:bg-[#0F211B] border border-[#DDD3BE] dark:border-[#1F3A31] shadow-sm p-8 md:p-12">
+        <section aria-labelledby="advisory-resources-heading" className="edge-lit-dm rounded-3xl bg-[#F6F1E7] dark:bg-[#0F211B] border border-[#DDD3BE] dark:border-[#1F3A31] shadow-sm p-8 md:p-12">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
             <div className="max-w-2xl">
               <h2 id="advisory-resources-heading" className="font-serif text-2xl md:text-3xl font-bold text-ink-950 dark:text-white mb-3 leading-snug">
@@ -352,7 +352,7 @@ export default function AdvisoryPage({ onNavigate }) {
         </section>
 
         {/* SECTION 5: CONFIDENTIAL INTAKE FORM (With Formspree Sanitisation Fix) */}
-        <section id="enquiry" className="bg-white dark:bg-[#0F1829] rounded-3xl p-8 md:p-14 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm">
+        <section id="enquiry" className="edge-lit-dm bg-white dark:bg-[#0F1829] rounded-3xl p-8 md:p-14 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm">
           <div className="max-w-2xl mx-auto">
             <div className="text-center mb-10">
               <h2 className="font-serif text-3xl md:text-4xl font-bold text-ink-950 dark:text-white mb-3">
@@ -511,7 +511,7 @@ export default function AdvisoryPage({ onNavigate }) {
           </div>
         </section>
         {/* Authentic Advisory Page Footer Callout Banner */}
-        <div className="mt-20 p-8 sm:p-14 rounded-3xl bg-[#180F13] border border-[#3A1E29] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="edge-lit mt-20 p-8 sm:p-14 rounded-3xl bg-[#180F13] border border-[#3A1E29] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="relative z-10 max-w-xl space-y-4">
             <div className="flex items-center gap-2 text-xs font-mono tracking-widest font-bold text-rose-400 uppercase">
               <span>ON OPERATIONAL PERSPECTIVE</span>

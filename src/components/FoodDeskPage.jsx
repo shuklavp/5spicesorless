@@ -18,7 +18,7 @@ export default function FoodDeskPage() {
         </a>
 
         {/* Authentic Food Desk Card: Cast-Iron Charcoal & Copper Glow */}
-        <div className="relative rounded-3xl bg-[#120F0D] border-2 border-[#2F2018] shadow-2xl overflow-hidden min-h-[380px] flex items-center mb-16 transition-colors duration-300">
+        <div className="edge-lit relative rounded-3xl bg-[#120F0D] border-2 border-[#2F2018] shadow-2xl overflow-hidden min-h-[380px] flex items-center mb-16 transition-colors duration-300">
           
           {/* Ambient Warm Hearth Glow */}
           <div className="absolute top-0 right-0 w-[550px] h-[550px] bg-amber-600/15 rounded-full blur-[140px] pointer-events-none" />
@@ -103,7 +103,7 @@ export default function FoodDeskPage() {
     <div className="bg-[#070D1B] border-t border-[#18233C] pt-12 pb-16 px-6 md:px-12">
       <div className="max-w-6xl mx-auto">
         {/* Footer Callout Banner: Kadai Spices */}
-        <div className="mt-20 p-8 sm:p-14 rounded-3xl bg-[#28160B] border border-[#482814] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="edge-lit mt-20 p-8 sm:p-14 rounded-3xl bg-[#28160B] border border-[#482814] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="relative z-10 max-w-xl space-y-4">
             <div className="flex items-center gap-2 text-xs font-mono tracking-widest font-bold text-amber-400 uppercase">
               <span className="w-2 h-2 rounded-full bg-amber-500" />

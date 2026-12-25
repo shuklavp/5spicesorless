@@ -18,7 +18,7 @@ export default function WorkDeskPage() {
         </a>
 
         {/* Authentic Work Desk Card from Live Site */}
-        <div className="relative rounded-3xl bg-[#0C131F] border border-[#1A2840] shadow-2xl overflow-hidden min-h-[380px] flex items-center mb-16">
+        <div className="edge-lit relative rounded-3xl bg-[#0C131F] border border-[#1A2840] shadow-2xl overflow-hidden min-h-[380px] flex items-center mb-16">
           <span className="absolute right-8 top-4 font-serif text-9xl font-black text-slate-700/20 select-none pointer-events-none">
             03
           </span>
@@ -88,7 +88,7 @@ export default function WorkDeskPage() {
     <div className="bg-[#070D1B] border-t border-[#18233C] pt-12 pb-16 px-6 md:px-12">
       <div className="max-w-6xl mx-auto">
         {/* Footer Callout Banner: Drafting Tools */}
-        <div className="mt-20 p-8 sm:p-14 rounded-3xl bg-[#0C1424] border border-[#1A2A4A] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="edge-lit mt-20 p-8 sm:p-14 rounded-3xl bg-[#0C1424] border border-[#1A2A4A] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="relative z-10 max-w-xl space-y-4">
             <div className="flex items-center gap-2 text-xs font-mono tracking-widest font-bold text-cyan-400 uppercase">
               <span className="w-2 h-2 rounded-full bg-cyan-500" />
