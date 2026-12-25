@@ -30,7 +30,7 @@ export default function Hero() {
                 href="/advisory"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-ink-900 dark:border-ink-200 text-ink-900 dark:text-white hover:bg-ink-50 dark:hover:bg-ink-800 font-mono text-xs tracking-wider uppercase font-semibold transition-all duration-200"
               >
-                <span>How We Work Together</span>
+                <span>Advisory for Founders</span>
                 <span className="text-sm">↗</span>
               </a>
             </div>
