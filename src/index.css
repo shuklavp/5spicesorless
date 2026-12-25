@@ -402,7 +402,7 @@
   backdrop-filter: blur(18px) saturate(160%);
 }
 .dark .site-header.is-scrolled {
-  background-color: rgba(8, 13, 24, 0.76);
+  background-color: rgba(8, 13, 24, 0.90);
   border-bottom-color: rgba(226, 232, 240, 0.12);
   box-shadow: 0 12px 30px -18px rgba(0, 0, 0, 0.80);
 }
