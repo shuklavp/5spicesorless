@@ -2,6 +2,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { ArrowRight, Check, ShieldCheck, Sparkles, Send, Layers, Building2, HeartHandshake, AlertCircle } from 'lucide-react';
 import Img from './Img.jsx';
+import CoreLevers from './CoreLevers.jsx';
 import { FORM_ENDPOINTS } from '../config/forms';
 
 const ADVISORY_PILLARS = [
@@ -207,6 +208,9 @@ export default function AdvisoryPage({ onNavigate }) {
             </p>
           </div>
         </section>
+
+        {/* THE FIVE ESSENTIALS (moved here from the Home page) */}
+        <CoreLevers />
 
         {/* SECTION 2: THE THREE PILLARS (Compact Cards Linking to Dedicated Standalone Pages) */}
         <section className="space-y-8">

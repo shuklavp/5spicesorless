@@ -149,7 +149,7 @@ export default function HomeAdvisoryTeaser() {
                 href="/advisory"
                 className={`inline-flex items-center gap-2 px-7 py-2.5 rounded-full ${active.buttonBg} text-xs font-mono uppercase tracking-widest font-bold transition-all shadow-md hover:scale-[1.02]`}
               >
-                <span>How We Work Together</span>
+                <span>See Advisory Options</span>
                 <ArrowUpRight className="w-4 h-4" />
               </a>
 
