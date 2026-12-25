@@ -1,316 +1,264 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { ChevronsLeftRight } from 'lucide-react';
 
-// The Five Essentials: hybrid section for /advisory/.
-// Desktop: sticky visual panel on the left, five editorial cards on the right.
-// Mobile and tablet: tab row with one compact panel.
+// The Five Essentials on /advisory/.
+// Desktop: the five Essentials scroll on the right. Each one names the Before
+// situation. The sticky panel on the left shows the active Essential, what
+// changes with advisory, the After result, and a photo-editor style wipe
+// slider that shows the Before and After drawings side by side.
+// Mobile and tablet: one self-contained card per Essential.
 
 const ESSENTIALS = [
   {
-    num: '01',
     title: 'The Foundations',
-    tab: '01 Foundations',
-    pillar: 'A Working Partner',
-    path: '/advisory/fractional-operator',
-    accent: '#6FD3B3',
     summary:
-      'A company lasts because of dull things: unit economics, cash discipline and clear billing, long before anyone worries about vanity metrics.',
+      'A company lasts because of dull things done well: unit economics, cash discipline and clear billing. These matter long before anyone looks at vanity metrics.',
     before:
-      'Chasing headline growth and polished decks while basic margins and collections stay muddy.',
+      'The team chases headline growth and polished decks, while margins and collections stay unclear.',
+    effect:
+      'I sit with the founder and put cash, margin and billing on one weekly page.',
     after:
-      'Cash flow, gross margin and one-page operating numbers reviewed every week before expanding.',
+      'You can see what the business earns and collects before you decide to expand.',
   },
   {
-    num: '02',
     title: 'Plain Truth',
-    tab: '02 Plain Truth',
-    pillar: 'Testing Ground',
-    path: '/advisory/eir',
-    accent: '#7DD3FC',
     summary:
-      'Look at what customers actually do, not the comforting spreadsheet. Plain honesty between co-founders and in boardrooms saves months of wasted build.',
+      'Look at what customers actually do, rather than the comforting spreadsheet. Honest talk between co-founders, and in the boardroom, saves months of wasted build.',
     before:
-      'Assuming customers will pay based on polite conversations and optimistic forecasts.',
+      'People assume customers will pay, based on polite conversations and hopeful forecasts.',
+    effect:
+      'I ask for direct customer conversations and small paid tests before serious money goes in.',
     after:
-      'Direct customer conversations, small paid tests and unvarnished numbers before committing serious capital.',
+      'You know whether customers will pay, from what they do, before you commit serious capital.',
   },
   {
-    num: '03',
     title: 'Cohesion',
-    tab: '03 Cohesion',
-    pillar: 'A Working Partner',
-    path: '/advisory/fractional-operator',
-    accent: '#6FD3B3',
     summary:
-      'Keep the mission, the incentives and the day-to-day work pointing the same way, so people move together without office politics slowing them down.',
+      'Keep the mission, the incentives and the day-to-day work pointing the same way, so people move together and office politics do not slow them down.',
     before:
-      'Sales, product and operations chasing different targets inside long status meetings.',
+      'Sales, product and operations chase different targets, and long status meetings fill the week.',
+    effect:
+      'I help the team agree one shared priority, line up incentives and write decisions down.',
     after:
-      'One shared priority, aligned incentives and plain written decisions everyone can act on.',
+      'Everyone works towards the same priority, and the decisions are plain enough to act on.',
   },
   {
-    num: '04',
     title: 'Calculated Risk',
-    tab: '04 Risk',
-    pillar: 'Testing Ground',
-    path: '/advisory/eir',
-    accent: '#7DD3FC',
     summary:
       'Playing not to lose is a slow way to fade. Once you have checked the downside and know the numbers, make the bold bet.',
     before:
-      'Stalling in endless analysis or spreading small bets too thin to matter.',
+      'Decisions stall in long analysis, or small bets are spread too thin to matter.',
+    effect:
+      'I help you limit the downside early and test the main assumption before you commit.',
     after:
-      'Capping the downside early, testing the core assumption and backing the clear bet properly.',
+      'The downside is capped, the main assumption has been tested, and one clear bet gets proper backing.',
   },
   {
-    num: '05',
     title: 'Restraint',
-    tab: '05 Restraint',
-    pillar: 'A Ben to Your Jules',
-    path: '/advisory/ben-to-jules',
-    accent: '#F4A7B2',
     summary:
-      'Know when the work is done. Resist adding features or noise, and leave the core of the product and your calendar uncrowded.',
+      'Know when the work is done. Resist adding features, and leave the core of the product and your calendar uncrowded.',
     before:
-      'Saying yes to every request until the product, roadmap and founder week all fill with clutter.',
+      'Every request gets a yes, until the product, the roadmap and the founder week fill up with clutter.',
+    effect:
+      'I help you drop what does not earn its keep, so the core stays sharp.',
     after:
-      'Removing what does not earn its keep so the core stays sharp and the founder keeps room to think.',
+      'The product and the week stay focused on the work that matters, with room left to think.',
   },
 ];
 
-const SLATE = '#94A3B8';
-const PINK = '#DE2573';
+/* ------------------------------------------------------------------ */
+/* Drawings. Each pair shares one viewBox (0 0 340 220), the same paper  */
+/* grid and the same anchor positions, so the wipe moves cleanly from    */
+/* the Before drawing into the After drawing.                           */
+/* ------------------------------------------------------------------ */
 
-function Cross({ x, y, o = 0.28 }) {
-  return (
-    <g stroke={SLATE} strokeWidth="0.8" opacity={o}>
-      <line x1={x - 4} y1={y} x2={x + 4} y2={y} />
-      <line x1={x} y1={y - 4} x2={x} y2={y + 4} />
-    </g>
-  );
-}
+const SANS = '"Plus Jakarta Sans", Inter, system-ui, sans-serif';
 
-function Blueprint() {
-  const dots = [];
-  for (let x = 30; x <= 390; x += 30) {
-    for (let y = 30; y <= 230; y += 25) {
-      dots.push(<circle key={x + '-' + y} cx={x} cy={y} r="0.7" fill={SLATE} opacity="0.16" />);
-    }
+function Paper() {
+  const lines = [];
+  for (let x = 20; x < 340; x += 20) {
+    lines.push(<line key={'v' + x} x1={x} y1="0" x2={x} y2="220" />);
+  }
+  for (let y = 20; y < 220; y += 20) {
+    lines.push(<line key={'h' + y} x1="0" y1={y} x2="340" y2={y} />);
   }
   return (
     <g aria-hidden="true">
-      {dots}
-      <Cross x={22} y={22} />
-      <Cross x={398} y={22} />
-      <Cross x={22} y={238} />
-      <Cross x={398} y={238} />
+      <rect x="0" y="0" width="340" height="220" className="fe-paper" />
+      <g className="fe-grid" strokeWidth="0.7" opacity="0.75">
+        {lines}
+      </g>
     </g>
   );
 }
 
-function arrowHead(x, y, angleDeg, size = 8) {
+function Label({ x, y, children, tone = 'after', anchor = 'middle', size = 16, weight = 600 }) {
+  return (
+    <text
+      x={x}
+      y={y}
+      textAnchor={anchor}
+      fontFamily={SANS}
+      fontSize={size}
+      fontWeight={weight}
+      className={tone === 'after' ? 'fe-after-text' : tone === 'before' ? 'fe-before-text' : 'fe-muted-text'}
+    >
+      {children}
+    </text>
+  );
+}
+
+function arrowHead(x, y, angleDeg, size = 9) {
   const a = (angleDeg * Math.PI) / 180;
-  const left = a + Math.PI - 0.42;
-  const right = a + Math.PI + 0.42;
-  const p1 = [x + size * Math.cos(left), y + size * Math.sin(left)];
-  const p2 = [x + size * Math.cos(right), y + size * Math.sin(right)];
+  const p1 = [x + size * Math.cos(a + Math.PI - 0.45), y + size * Math.sin(a + Math.PI - 0.45)];
+  const p2 = [x + size * Math.cos(a + Math.PI + 0.45), y + size * Math.sin(a + Math.PI + 0.45)];
   return p1[0] + ',' + p1[1] + ' ' + x + ',' + y + ' ' + p2[0] + ',' + p2[1];
 }
 
-/* ---------- 01 The Foundations ---------- */
+/* ---------- The Foundations: stacked courses ---------- */
 
 function FoundationsBefore() {
-  const bars = [
-    { x: 62, y: 150, w: 64, h: 16, r: -9 },
-    { x: 132, y: 118, w: 58, h: 16, r: 7 },
-    { x: 196, y: 142, w: 70, h: 16, r: -5 },
-    { x: 118, y: 92, w: 60, h: 15, r: 12 },
-    { x: 250, y: 104, w: 62, h: 15, r: -13 },
-    { x: 300, y: 146, w: 56, h: 16, r: 6 },
-    { x: 186, y: 70, w: 66, h: 14, r: -4 },
+  const slabs = [
+    { x: 58, y: 142, w: 214, r: -3 },
+    { x: 74, y: 100, w: 196, r: 2.5 },
+    { x: 64, y: 58, w: 206, r: -2 },
   ];
   return (
     <g>
-      {/* Broken, dashed baseline */}
-      <g stroke={SLATE} strokeWidth="1.2" strokeDasharray="6 5" opacity="0.6">
-        <line x1="36" y1="214" x2="150" y2="214" />
-        <line x1="172" y1="214" x2="236" y2="216" />
-        <line x1="262" y1="214" x2="384" y2="214" />
+      <g className="fe-before-stroke" strokeWidth="1.8" strokeDasharray="8 7" fill="none">
+        <line x1="30" y1="186" x2="140" y2="186" />
+        <line x1="156" y1="188" x2="226" y2="184" />
+        <line x1="242" y1="186" x2="312" y2="187" />
       </g>
-      <g stroke={SLATE} strokeWidth="0.8" opacity="0.35" strokeDasharray="2 4">
-        <line x1="160" y1="206" x2="164" y2="222" />
-        <line x1="248" y1="206" x2="252" y2="222" />
-      </g>
-      {/* Shaky tilted bars floating above the baseline */}
-      {bars.map((b, i) => (
-        <g key={i} transform={'rotate(' + b.r + ' ' + (b.x + b.w / 2) + ' ' + (b.y + b.h / 2) + ')'}>
-          <rect
-            x={b.x}
-            y={b.y}
-            width={b.w}
-            height={b.h}
-            rx="1.5"
-            fill={SLATE}
-            fillOpacity="0.08"
-            stroke={SLATE}
-            strokeWidth="1.2"
-            strokeDasharray="5 4"
-            opacity="0.85"
-          />
-          <line x1={b.x + 6} y1={b.y + b.h / 2} x2={b.x + b.w - 6} y2={b.y + b.h / 2} stroke={SLATE} strokeWidth="0.6" opacity="0.35" />
-        </g>
+      {slabs.map((c, i) => (
+        <rect
+          key={i}
+          x={c.x}
+          y={c.y}
+          width={c.w}
+          height="32"
+          rx="2"
+          transform={'rotate(' + c.r + ' ' + (c.x + c.w / 2) + ' ' + (c.y + 16) + ')'}
+          className="fe-before-fill fe-before-stroke"
+          strokeWidth="1.6"
+          strokeDasharray="6 4"
+        />
       ))}
-      {/* Faint drop lines showing nothing resting on the base */}
-      <g stroke={SLATE} strokeWidth="0.7" strokeDasharray="1.5 5" opacity="0.35">
-        <line x1="94" y1="172" x2="94" y2="210" />
-        <line x1="330" y1="168" x2="330" y2="210" />
-      </g>
+      <Label x={92} y={79} tone="before" anchor="start">Decks</Label>
+      <Label x={92} y={121} tone="before" anchor="start">Growth</Label>
+      <Label x={92} y={163} tone="before" anchor="start">Guesses</Label>
     </g>
   );
 }
 
-function FoundationsAfter({ accent }) {
+function FoundationsAfter() {
   const courses = [
-    { y: 196, x: 52, w: 316, joints: [110, 170, 232, 296] },
-    { y: 172, x: 64, w: 292, joints: [96, 150, 206, 262, 320] },
-    { y: 148, x: 76, w: 268, joints: [132, 190, 248, 306] },
-    { y: 124, x: 88, w: 244, joints: [118, 172, 226, 282] },
+    { y: 150, x: 44, w: 252, joints: [108, 172, 236] },
+    { y: 114, x: 56, w: 228, joints: [112, 168, 224] },
+    { y: 78, x: 68, w: 204, joints: [120, 172, 224] },
   ];
-  const ticks = [];
-  for (let i = 0; i <= 16; i++) {
-    const x = 70 + i * 17.5;
-    ticks.push(
-      <line key={i} x1={x} y1="62" x2={x} y2={i % 4 === 0 ? 52 : 57} stroke={accent} strokeWidth="0.9" opacity={i % 4 === 0 ? 0.9 : 0.55} />
-    );
-  }
   return (
     <g>
-      {/* Ground line */}
-      <line x1="36" y1="220" x2="384" y2="220" stroke={SLATE} strokeWidth="1" opacity="0.45" />
-      {/* Interlocking foundation courses */}
-      {courses.map((c, i) => (
-        <g key={i}>
-          <rect x={c.x} y={c.y} width={c.w} height="22" fill={accent} fillOpacity={0.07 + i * 0.02} stroke={accent} strokeWidth="1.3" opacity="0.9" />
+      <rect x="32" y="182" width="276" height="12" rx="2" className="fe-after-fill fe-after-stroke" strokeWidth="1.6" />
+      {courses.map((c) => (
+        <g key={c.y}>
+          <rect x={c.x} y={c.y} width={c.w} height="32" className="fe-after-fill fe-after-stroke" strokeWidth="1.8" />
           {c.joints.map((j) => (
-            <line key={j} x1={j} y1={c.y} x2={j} y2={c.y + 22} stroke={accent} strokeWidth="0.9" opacity="0.55" />
+            <line key={j} x1={j} y1={c.y} x2={j} y2={c.y + 32} className="fe-after-stroke" strokeWidth="1" opacity="0.45" />
           ))}
-          {/* Hatching for tonal engraving */}
-          <g stroke={accent} strokeWidth="0.5" opacity="0.18">
-            {Array.from({ length: Math.floor(c.w / 14) }).map((_, k) => (
-              <line key={k} x1={c.x + 6 + k * 14} y1={c.y + 20} x2={c.x + 14 + k * 14} y2={c.y + 3} />
-            ))}
-          </g>
         </g>
       ))}
-      {/* Balanced level beam */}
-      <rect x="64" y="96" width="292" height="18" rx="1" fill={accent} fillOpacity="0.16" stroke={accent} strokeWidth="1.6" />
-      <line x1="64" y1="105" x2="356" y2="105" stroke={accent} strokeWidth="0.6" opacity="0.5" />
-      {/* Measurement ticks above the beam */}
-      <line x1="70" y1="62" x2="350" y2="62" stroke={accent} strokeWidth="0.9" opacity="0.7" />
-      {ticks}
-      {/* Level marker at the centre */}
-      <g>
-        <line x1="210" y1="70" x2="210" y2="92" stroke={PINK} strokeWidth="1.1" />
-        <circle cx="210" cy="80" r="6.5" fill="#0B1426" stroke={PINK} strokeWidth="1.3" />
-        <circle cx="210" cy="80" r="2.2" fill={PINK} />
-      </g>
+      <Label x={262} y={99} anchor="end">Billing</Label>
+      <Label x={274} y={135} anchor="end">Margin</Label>
+      <Label x={286} y={171} anchor="end">Cash</Label>
     </g>
   );
 }
 
-/* ---------- 02 Plain Truth ---------- */
+/* ---------- Plain Truth: forecasts against what customers do ---------- */
+
+function ChartAxes({ tone }) {
+  return (
+    <g className={tone === 'after' ? 'fe-after-stroke' : 'fe-before-stroke'} strokeWidth="1.4" opacity="0.8">
+      <line x1="46" y1="30" x2="46" y2="176" />
+      <line x1="46" y1="176" x2="312" y2="176" />
+    </g>
+  );
+}
 
 function PlainTruthBefore() {
   return (
     <g>
-      {/* Reference axis */}
-      <line x1="40" y1="214" x2="384" y2="214" stroke={SLATE} strokeWidth="0.8" strokeDasharray="2 5" opacity="0.35" />
-      <circle cx="58" cy="150" r="4" fill="none" stroke={SLATE} strokeWidth="1.2" opacity="0.8" />
-      {/* Wandering, diverging dotted projections */}
-      <g fill="none" stroke={SLATE} strokeWidth="1.4" strokeDasharray="1.5 5" strokeLinecap="round" opacity="0.85">
-        <path d="M58 150 C 120 140, 160 96, 220 84 S 330 70, 380 44" />
-        <path d="M58 150 C 120 150, 170 150, 220 142 S 320 128, 382 112" />
-        <path d="M58 150 C 110 162, 160 184, 220 190 S 330 204, 382 222" />
-        <path d="M58 150 C 120 134, 150 170, 210 120 S 300 160, 380 150" opacity="0.6" />
+      <ChartAxes tone="before" />
+      <g className="fe-before-stroke" fill="none" strokeWidth="2" strokeDasharray="2 6" strokeLinecap="round">
+        <path d="M56 150 C 110 142, 170 104, 220 82 S 280 52, 306 40" />
+        <path d="M56 150 C 120 150, 180 140, 230 132 S 280 122, 306 116" />
+        <path d="M56 150 C 110 160, 170 168, 230 166 S 280 160, 306 156" />
       </g>
-      {/* Uncertain end marks */}
-      <g stroke={SLATE} strokeWidth="1" opacity="0.6">
-        {[[380, 44], [382, 112], [382, 222], [380, 150]].map(([x, y], i) => (
-          <g key={i}>
-            <line x1={x - 4} y1={y - 4} x2={x + 4} y2={y + 4} />
-            <line x1={x - 4} y1={y + 4} x2={x + 4} y2={y - 4} />
-          </g>
-        ))}
-      </g>
+      <circle cx="56" cy="150" r="4.5" className="fe-before-fill fe-before-stroke" strokeWidth="1.8" />
+      <Label x={300} y={30} tone="before" anchor="end">Forecast</Label>
+      <Label x={306} y={108} tone="before" anchor="end">Hopeful plan</Label>
     </g>
   );
 }
 
-function PlainTruthAfter({ accent }) {
-  const ticks = [];
-  for (let i = 0; i <= 10; i++) {
-    const y = 60 + i * 14;
-    ticks.push(<line key={i} x1="62" y1={y} x2={i % 5 === 0 ? 74 : 69} y2={y} stroke={accent} strokeWidth="0.9" opacity="0.6" />);
-  }
-  return (
-    <g>
-      {/* Calibrated vertical scale (plumb reference) */}
-      <line x1="62" y1="56" x2="62" y2="206" stroke={accent} strokeWidth="1" opacity="0.7" />
-      {ticks}
-      {/* Plumb bob */}
-      <line x1="62" y1="40" x2="62" y2="56" stroke={accent} strokeWidth="1" opacity="0.7" />
-      <path d="M56 206 L68 206 L62 220 Z" fill={accent} fillOpacity="0.25" stroke={accent} strokeWidth="1.1" />
-      {/* Origin */}
-      <circle cx="92" cy="196" r="4.5" fill="#0B1426" stroke={accent} strokeWidth="1.4" />
-      {/* Sightline converging on the target */}
-      <line x1="92" y1="196" x2="318" y2="92" stroke={accent} strokeWidth="1.8" />
-      {/* Faint parallel calibration lines */}
-      <g stroke={accent} strokeWidth="0.6" opacity="0.3">
-        <line x1="100" y1="206" x2="326" y2="102" />
-        <line x1="84" y1="186" x2="310" y2="82" />
-      </g>
-      {/* Sight marks along the line */}
-      {[0.25, 0.5, 0.75].map((t) => {
-        const x = 92 + (318 - 92) * t;
-        const y = 196 + (92 - 196) * t;
-        return <circle key={t} cx={x} cy={y} r="2" fill={accent} opacity="0.8" />;
-      })}
-      {/* Verified target mark */}
-      <g>
-        <circle cx="326" cy="88" r="22" fill="none" stroke={accent} strokeWidth="1.2" opacity="0.8" />
-        <circle cx="326" cy="88" r="12" fill="none" stroke={accent} strokeWidth="1" opacity="0.6" />
-        <line x1="296" y1="88" x2="356" y2="88" stroke={accent} strokeWidth="0.8" opacity="0.6" />
-        <line x1="326" y1="58" x2="326" y2="118" stroke={accent} strokeWidth="0.8" opacity="0.6" />
-        <circle cx="326" cy="88" r="4" fill={PINK} />
-      </g>
-      {/* Baseline */}
-      <line x1="40" y1="226" x2="384" y2="226" stroke={SLATE} strokeWidth="0.8" opacity="0.35" />
-    </g>
-  );
-}
-
-/* ---------- 03 Cohesion ---------- */
-
-function CohesionBefore() {
-  const arrows = [
-    { x1: 210, y1: 130, x2: 120, y2: 62 },
-    { x1: 210, y1: 130, x2: 330, y2: 70 },
-    { x1: 210, y1: 130, x2: 356, y2: 176 },
-    { x1: 210, y1: 130, x2: 236, y2: 222 },
-    { x1: 210, y1: 130, x2: 84, y2: 190 },
+function PlainTruthAfter() {
+  const pts = [
+    [56, 150],
+    [118, 140],
+    [180, 128],
+    [242, 118],
+    [300, 108],
   ];
   return (
     <g>
-      {/* Tangled centre */}
-      <g fill="none" stroke={SLATE} strokeWidth="1" opacity="0.55">
-        <path d="M196 122 C 206 108, 226 112, 222 128 C 218 144, 196 142, 198 128 C 200 116, 214 118, 212 130" />
-        <path d="M204 138 C 190 134, 192 118, 208 116 C 226 114, 232 132, 220 140" strokeDasharray="3 3" />
-      </g>
-      {arrows.map((a, i) => {
-        const ang = (Math.atan2(a.y2 - a.y1, a.x2 - a.x1) * 180) / Math.PI;
+      <ChartAxes tone="after" />
+      <polyline
+        points={pts.map((p) => p.join(',')).join(' ')}
+        fill="none"
+        className="fe-after-stroke"
+        strokeWidth="2.6"
+        strokeLinejoin="round"
+        strokeLinecap="round"
+      />
+      {pts.map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r="5" className="fe-dot-after fe-after-stroke" strokeWidth="2.2" />
+      ))}
+      <Label x={306} y={80} anchor="end">Customers pay</Label>
+    </g>
+  );
+}
+
+/* ---------- Cohesion: three teams and where they point ---------- */
+
+const TEAM_ROWS = [
+  { y: 40, label: 'Sales' },
+  { y: 92, label: 'Product' },
+  { y: 144, label: 'Operations' },
+];
+
+function CohesionBefore() {
+  const rows = [
+    { ...TEAM_ROWS[0], x: 34, r: -5, tx: 292, ty: 30 },
+    { ...TEAM_ROWS[1], x: 52, r: 4, tx: 300, ty: 150 },
+    { ...TEAM_ROWS[2], x: 28, r: -3, tx: 236, ty: 204 },
+  ];
+  return (
+    <g>
+      {rows.map((r) => {
+        const x2 = r.x + 104;
+        const cy = r.y + 18;
+        const ang = (Math.atan2(r.ty - cy, r.tx - x2) * 180) / Math.PI;
         return (
-          <g key={i} stroke={SLATE} opacity="0.85">
-            <line x1={a.x1} y1={a.y1} x2={a.x2} y2={a.y2} strokeWidth="1.4" strokeDasharray="5 4" />
-            <polyline points={arrowHead(a.x2, a.y2, ang, 9)} fill="none" strokeWidth="1.4" />
+          <g key={r.label}>
+            <g transform={'rotate(' + r.r + ' ' + (r.x + 52) + ' ' + cy + ')'}>
+              <rect x={r.x} y={r.y} width="104" height="36" rx="3" className="fe-before-fill fe-before-stroke" strokeWidth="1.6" strokeDasharray="6 4" />
+              <Label x={r.x + 52} y={cy + 5} tone="before">{r.label}</Label>
+            </g>
+            <g className="fe-before-stroke" strokeWidth="1.8" fill="none" strokeDasharray="5 4">
+              <line x1={x2 + 6} y1={cy} x2={r.tx} y2={r.ty} />
+              <polyline points={arrowHead(r.tx, r.ty, ang, 9)} strokeDasharray="none" />
+            </g>
           </g>
         );
       })}
@@ -318,152 +266,113 @@ function CohesionBefore() {
   );
 }
 
-function CohesionAfter({ accent }) {
-  const ys = [62, 96, 130, 164, 198];
+function CohesionAfter() {
   return (
     <g>
-      {/* Horizon axis */}
-      <line x1="36" y1="130" x2="384" y2="130" stroke={SLATE} strokeWidth="0.8" strokeDasharray="2 5" opacity="0.4" />
-      {/* Shared start and finish lines */}
-      <g stroke={accent} strokeWidth="0.9" opacity="0.45">
-        <line x1="70" y1="48" x2="70" y2="214" />
-        <line x1="344" y1="48" x2="344" y2="214" />
-      </g>
-      {ys.map((y, i) => (
-        <g key={y}>
-          <line x1="70" y1={y} x2="330" y2={y} stroke={accent} strokeWidth={i === 2 ? 2 : 1.5} opacity={i === 2 ? 1 : 0.85} />
-          <polyline points={arrowHead(338, y, 0, 9)} fill="none" stroke={accent} strokeWidth="1.5" opacity="0.9" />
-          <circle cx="70" cy={y} r="2.4" fill={accent} opacity="0.8" />
-        </g>
-      ))}
-      {/* Focal mark on the shared direction */}
-      <circle cx="210" cy="130" r="5" fill="#0B1426" stroke={PINK} strokeWidth="1.4" />
-      <circle cx="210" cy="130" r="1.8" fill={PINK} />
+      <line x1="292" y1="28" x2="292" y2="192" className="fe-after-stroke" strokeWidth="2.2" />
+      {TEAM_ROWS.map((r) => {
+        const cy = r.y + 18;
+        return (
+          <g key={r.label}>
+            <rect x="34" y={r.y} width="104" height="36" rx="3" className="fe-after-fill fe-after-stroke" strokeWidth="1.8" />
+            <Label x={86} y={cy + 5}>{r.label}</Label>
+            <g className="fe-after-stroke" strokeWidth="2.2" fill="none">
+              <line x1="146" y1={cy} x2="280" y2={cy} />
+              <polyline points={arrowHead(284, cy, 0, 9)} />
+            </g>
+          </g>
+        );
+      })}
+      <Label x={284} y={212} tone="after" anchor="end">One priority</Label>
     </g>
   );
 }
 
-/* ---------- 04 Calculated Risk ---------- */
+/* ---------- Calculated Risk: stalling against one tested bet ---------- */
 
 function RiskBefore() {
   return (
     <g>
-      {/* Incoming path to the fork */}
-      <path d="M40 150 L150 150" stroke={SLATE} strokeWidth="1.4" strokeDasharray="5 4" opacity="0.8" />
-      {/* Fork with flat stalled paths */}
-      <g fill="none" stroke={SLATE} strokeWidth="1.3" strokeDasharray="5 4" opacity="0.75">
-        <path d="M196 150 C 230 150, 240 96, 280 96 L 372 96" />
-        <path d="M196 150 C 230 150, 240 204, 280 204 L 372 204" />
+      <path d="M30 112 L118 112" className="fe-before-stroke" strokeWidth="2" strokeDasharray="6 5" fill="none" />
+      <g className="fe-before-stroke" strokeWidth="2" strokeDasharray="6 5" fill="none">
+        <path d="M150 112 C 184 112, 190 62, 224 62 L 300 62" />
+        <path d="M150 112 C 184 112, 190 162, 224 162 L 300 162" />
       </g>
-      {/* Stalled ends */}
-      <g stroke={SLATE} strokeWidth="1.2" opacity="0.7">
-        <line x1="372" y1="86" x2="372" y2="106" />
-        <line x1="372" y1="194" x2="372" y2="214" />
+      <g className="fe-before-stroke" strokeWidth="2">
+        <line x1="302" y1="50" x2="302" y2="74" />
+        <line x1="302" y1="150" x2="302" y2="174" />
       </g>
-      {/* Hesitant small dashed circles clustering at the fork */}
       {[
-        [160, 150, 9],
-        [178, 138, 7],
-        [176, 164, 7],
-        [194, 150, 10],
-        [192, 128, 6],
-        [194, 172, 6],
-        [210, 140, 6],
-        [210, 160, 6],
+        [124, 112, 11],
+        [146, 98, 8],
+        [146, 126, 8],
+        [166, 112, 10],
       ].map(([x, y, r], i) => (
-        <circle key={i} cx={x} cy={y} r={r} fill={SLATE} fillOpacity="0.05" stroke={SLATE} strokeWidth="1.1" strokeDasharray="3 3" opacity="0.8" />
+        <circle key={i} cx={x} cy={y} r={r} className="fe-before-fill fe-before-stroke" strokeWidth="1.5" strokeDasharray="3 3" />
       ))}
+      <Label x={262} y={44} tone="before">Stalled</Label>
+      <Label x={262} y={192} tone="before">Stalled</Label>
     </g>
   );
 }
 
-function RiskAfter({ accent }) {
+function RiskAfter() {
   return (
     <g>
-      {/* Start */}
-      <circle cx="52" cy="176" r="4" fill="#0B1426" stroke={accent} strokeWidth="1.4" />
-      <line x1="56" y1="176" x2="92" y2="176" stroke={accent} strokeWidth="1.6" />
-      {/* Small bounded test loop */}
-      <circle cx="118" cy="176" r="26" fill={accent} fillOpacity="0.06" stroke={accent} strokeWidth="1.4" />
-      <circle cx="118" cy="176" r="3" fill={accent} />
-      {/* Capped downside marker under the loop */}
-      <g stroke={SLATE} strokeWidth="0.9" opacity="0.55">
-        <line x1="92" y1="222" x2="144" y2="222" />
-        <line x1="92" y1="217" x2="92" y2="227" />
-        <line x1="144" y1="217" x2="144" y2="227" />
+      <circle cx="40" cy="150" r="5" className="fe-dot-after fe-after-stroke" strokeWidth="2.2" />
+      <line x1="46" y1="150" x2="72" y2="150" className="fe-after-stroke" strokeWidth="2.4" />
+      <circle cx="96" cy="150" r="24" className="fe-after-fill fe-after-stroke" strokeWidth="2" />
+      <Label x={96} y={155} size={14}>Test</Label>
+      <g className="fe-muted-stroke" strokeWidth="1.4">
+        <line x1="72" y1="192" x2="120" y2="192" />
+        <line x1="72" y1="187" x2="72" y2="197" />
+        <line x1="120" y1="187" x2="120" y2="197" />
       </g>
-      {/* Decisive bold arc */}
-      <path d="M144 176 C 200 176, 214 120, 262 96 S 330 70, 366 52" fill="none" stroke={accent} strokeWidth="2.6" strokeLinecap="round" />
-      <polyline points={arrowHead(368, 51, -24, 11)} fill="none" stroke={accent} strokeWidth="2.2" />
-      {/* Clear threshold */}
-      <line x1="286" y1="30" x2="286" y2="226" stroke={SLATE} strokeWidth="1" strokeDasharray="4 5" opacity="0.6" />
-      <g stroke={SLATE} strokeWidth="0.8" opacity="0.45">
-        {[50, 80, 110, 140, 170, 200].map((y) => (
-          <line key={y} x1="286" y1={y} x2="293" y2={y} />
-        ))}
-      </g>
-      {/* Focal mark where the arc crosses the threshold */}
-      <circle cx="286" cy="84" r="6" fill="#0B1426" stroke={PINK} strokeWidth="1.5" />
-      <circle cx="286" cy="84" r="2.2" fill={PINK} />
-      {/* Baseline */}
-      <line x1="36" y1="236" x2="384" y2="236" stroke={SLATE} strokeWidth="0.8" opacity="0.3" />
+      <Label x={96} y={206} tone="muted" size={14} weight={500}>Downside capped</Label>
+      <path d="M120 150 C 170 150, 184 104, 226 82 S 276 58, 300 46" fill="none" className="fe-after-stroke" strokeWidth="3" strokeLinecap="round" />
+      <polyline points={arrowHead(304, 44, -26, 12)} fill="none" className="fe-after-stroke" strokeWidth="2.6" />
+      <Label x={236} y={128}>One clear bet</Label>
     </g>
   );
 }
 
-/* ---------- 05 Restraint ---------- */
+/* ---------- Restraint: a crowded board against one clear core ---------- */
+
+const CLUTTER = [
+  [28, 30, 70, 40], [108, 24, 56, 46], [176, 32, 64, 38], [250, 26, 62, 44],
+  [22, 84, 60, 44], [92, 80, 72, 48], [176, 84, 58, 42], [244, 82, 70, 46],
+  [30, 142, 66, 44], [106, 140, 60, 46], [176, 138, 70, 44], [256, 142, 58, 42],
+];
 
 function RestraintBefore() {
-  const rects = [
-    [30, 28, 90, 60, -4], [112, 22, 70, 74, 3], [176, 30, 110, 56, -2], [280, 24, 108, 70, 5],
-    [36, 84, 64, 80, 6], [92, 90, 96, 62, -5], [180, 80, 72, 90, 2], [246, 92, 84, 66, -6],
-    [322, 86, 70, 84, 4], [28, 156, 104, 76, 3], [124, 150, 66, 84, -3], [184, 162, 92, 70, 5],
-    [270, 152, 60, 82, -4], [324, 164, 68, 68, 2], [60, 60, 120, 40, 8], [210, 120, 130, 46, -7],
-    [140, 190, 140, 44, 4],
-  ];
   return (
     <g>
-      {rects.map(([x, y, w, h, r], i) => (
+      {CLUTTER.map(([x, y, w, h], i) => (
         <rect
           key={i}
           x={x}
           y={y}
           width={w}
           height={h}
-          transform={'rotate(' + r + ' ' + (x + w / 2) + ' ' + (y + h / 2) + ')'}
-          fill={SLATE}
-          fillOpacity={i % 3 === 0 ? 0.1 : 0.05}
-          stroke={SLATE}
-          strokeWidth="1.1"
-          strokeDasharray={i % 2 === 0 ? undefined : '4 3'}
-          opacity="0.75"
+          rx="3"
+          transform={'rotate(' + ((i % 3) - 1) * 4 + ' ' + (x + w / 2) + ' ' + (y + h / 2) + ')'}
+          className="fe-before-fill fe-before-stroke"
+          strokeWidth="1.5"
+          strokeDasharray={i % 2 ? '5 4' : undefined}
         />
       ))}
     </g>
   );
 }
 
-function RestraintAfter({ accent }) {
+function RestraintAfter() {
   return (
     <g>
-      {/* Faint margin hairlines */}
-      <g stroke={SLATE} strokeWidth="0.7" opacity="0.35">
-        <line x1="84" y1="24" x2="84" y2="236" />
-        <line x1="336" y1="24" x2="336" y2="236" />
-        <line x1="24" y1="52" x2="396" y2="52" />
-        <line x1="24" y1="208" x2="396" y2="208" />
-      </g>
-      {/* Corner registration marks */}
-      <Cross x={84} y={52} o={0.5} />
-      <Cross x={336} y={52} o={0.5} />
-      <Cross x={84} y={208} o={0.5} />
-      <Cross x={336} y={208} o={0.5} />
-      {/* One crisp centred keystone square */}
-      <rect x="168" y="88" width="84" height="84" fill={accent} fillOpacity="0.08" stroke={accent} strokeWidth="1.8" />
-      <rect x="180" y="100" width="60" height="60" fill="none" stroke={accent} strokeWidth="0.7" opacity="0.45" />
-      {/* Keystone wedge hint */}
-      <path d="M196 172 L202 88 L218 88 L224 172" fill="none" stroke={accent} strokeWidth="0.6" opacity="0.35" />
-      <circle cx="210" cy="130" r="4" fill={PINK} />
+      {CLUTTER.map(([x, y, w, h], i) => (
+        <rect key={i} x={x} y={y} width={w} height={h} rx="3" className="fe-ghost-stroke" strokeWidth="1" strokeDasharray="3 5" fill="none" />
+      ))}
+      <rect x="112" y="62" width="116" height="92" rx="4" className="fe-core-fill fe-after-stroke" strokeWidth="2.4" />
+      <Label x={204} y={113} size={17}>Core</Label>
     </g>
   );
 }
@@ -476,274 +385,394 @@ const DRAWINGS = [
   [RestraintBefore, RestraintAfter],
 ];
 
-function Schematic({ index, mode, accent, idPrefix }) {
+function Drawing({ index, mode, idPrefix }) {
+  const Shape = DRAWINGS[index][mode === 'before' ? 0 : 1];
+  const title = ESSENTIALS[index].title;
   return (
-    <div className="relative aspect-[420/260] w-full">
-      {['before', 'after'].map((m) => {
-        const Drawing = DRAWINGS[index][m === 'before' ? 0 : 1];
-        const visible = m === mode;
-        return (
-          <svg
-            key={m}
-            viewBox="0 0 420 260"
-            role="img"
-            aria-label={ESSENTIALS[index].title + ', ' + m + ' illustration'}
-            aria-hidden={visible ? undefined : true}
-            data-schematic={idPrefix + '-' + index + '-' + m}
-            className={
-              'absolute inset-0 h-full w-full transition-opacity duration-500 ease-out motion-reduce:transition-none ' +
-              (visible ? 'opacity-100' : 'opacity-0 pointer-events-none')
-            }
-          >
-            <Blueprint />
-            <Drawing accent={accent} />
-          </svg>
-        );
-      })}
-    </div>
+    <svg
+      viewBox="0 0 340 220"
+      role="img"
+      aria-label={title + (mode === 'before' ? ', before advisory' : ', after advisory')}
+      data-schematic={idPrefix + '-' + index + '-' + mode}
+      className="absolute inset-0 block h-full w-full"
+      preserveAspectRatio="xMidYMid meet"
+    >
+      <Paper />
+      <Shape />
+    </svg>
   );
 }
 
-function ModeToggle({ mode, setMode, accent }) {
+/* ------------------------------------------------------------------ */
+/* Before and after wipe slider                                        */
+/* ------------------------------------------------------------------ */
+
+const DEFAULT_SPLIT = 50;
+
+function BeforeAfterWipe({ index, idPrefix }) {
+  const [split, setSplit] = useState(DEFAULT_SPLIT);
+  const frameRef = useRef(null);
+  const dragging = useRef(false);
+
+  const setFromClientX = useCallback((clientX) => {
+    const el = frameRef.current;
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    if (!r.width) return;
+    const pct = ((clientX - r.left) / r.width) * 100;
+    setSplit(Math.min(100, Math.max(0, pct)));
+  }, []);
+
+  const onPointerDown = (e) => {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    dragging.current = true;
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch (err) {
+      /* capture is best effort */
+    }
+    setFromClientX(e.clientX);
+  };
+  const onPointerMove = (e) => {
+    if (!dragging.current) return;
+    setFromClientX(e.clientX);
+  };
+  const stopDrag = (e) => {
+    dragging.current = false;
+    try {
+      if (e.currentTarget.hasPointerCapture && e.currentTarget.hasPointerCapture(e.pointerId)) {
+        e.currentTarget.releasePointerCapture(e.pointerId);
+      }
+    } catch (err) {
+      /* ignore */
+    }
+  };
+  const onKeyDown = (e) => {
+    const step = e.shiftKey ? 10 : 4;
+    let next = null;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') next = split - step;
+    else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') next = split + step;
+    else if (e.key === 'Home') next = 0;
+    else if (e.key === 'End') next = 100;
+    if (next === null) return;
+    e.preventDefault();
+    setSplit(Math.min(100, Math.max(0, next)));
+  };
+
+  const rounded = Math.round(split);
+  const title = ESSENTIALS[index].title;
+
   return (
     <div
-      role="group"
-      aria-label="Show before or after"
-      className="inline-flex items-center rounded-full border border-[#1E2E4A] bg-[#070D1B] p-0.5"
+      ref={frameRef}
+      role="slider"
+      tabIndex={0}
+      aria-label={title + ': drag to compare before and after'}
+      aria-valuemin={0}
+      aria-valuemax={100}
+      aria-valuenow={rounded}
+      aria-valuetext={rounded + '% before, ' + (100 - rounded) + '% after'}
+      data-wipe={idPrefix}
+      onPointerDown={onPointerDown}
+      onPointerMove={onPointerMove}
+      onPointerUp={stopDrag}
+      onPointerCancel={stopDrag}
+      onKeyDown={onKeyDown}
+      className="fe-wipe relative w-full aspect-[340/220] overflow-hidden rounded-xl border border-[#DCE3EE] dark:border-[#24324A] cursor-ew-resize select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1C4094] dark:focus-visible:ring-[#9BB8F0] focus-visible:ring-offset-2"
+      style={{ touchAction: 'pan-y', userSelect: 'none', WebkitUserSelect: 'none' }}
     >
-      {['before', 'after'].map((m) => {
-        const on = mode === m;
-        return (
-          <button
-            key={m}
-            type="button"
-            aria-pressed={on}
-            onClick={() => setMode(m)}
-            className={
-              'px-3.5 py-1.5 rounded-full font-mono text-[11px] uppercase tracking-wider font-semibold transition-colors duration-200 motion-reduce:transition-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60 ' +
-              (on ? 'bg-[#16243F] text-white' : 'text-slate-400 hover:text-slate-200')
-            }
-            style={on ? { boxShadow: 'inset 0 0 0 1px ' + accent + '66' } : undefined}
-          >
-            {m === 'before' ? 'Before' : 'After'}
-          </button>
-        );
-      })}
-    </div>
-  );
-}
-
-function PillarLink({ item, prefix }) {
-  return (
-    <a
-      href={item.path}
-      onClick={(e) => e.stopPropagation()}
-      className="inline-flex items-center gap-1.5 font-mono text-xs tracking-wide underline-offset-4 decoration-1 hover:underline focus:outline-none focus-visible:underline"
-      style={{ color: item.accent }}
-    >
-      <span>
-        {prefix} {item.pillar}
-      </span>
-      <span aria-hidden="true">&rarr;</span>
-    </a>
-  );
-}
-
-function Caption({ item, mode }) {
-  return (
-    <div className="min-h-[104px] sm:min-h-[88px]">
-      <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-400">
-        {mode === 'before' ? 'Before' : 'After'}
+      {/* After underneath, full frame */}
+      <Drawing index={index} mode="after" idPrefix={idPrefix} />
+      {/* Before on top, clipped to the left of the handle */}
+      <div
+        className="absolute inset-0"
+        data-wipe-clip={idPrefix}
+        style={{ clipPath: 'inset(0 calc(100% - ' + split + '%) 0 0)', WebkitClipPath: 'inset(0 calc(100% - ' + split + '%) 0 0)' }}
+        aria-hidden="true"
+      >
+        <Drawing index={index} mode="before" idPrefix={idPrefix} />
       </div>
-      <p className="mt-2 font-serif text-[15px] sm:text-base leading-relaxed text-slate-200">
-        {mode === 'before' ? item.before : item.after}
-      </p>
+
+      {/* Divider and drag knob */}
+      <div
+        className="absolute top-0 bottom-0 pointer-events-none fe-divider"
+        style={{ left: split + '%', width: '2px', transform: 'translateX(-1px)' }}
+        aria-hidden="true"
+      />
+      <div
+        className="fe-knob absolute top-[72%] flex h-9 w-9 items-center justify-center rounded-full pointer-events-none"
+        style={{ left: split + '%', transform: 'translate(-50%, -50%)' }}
+        aria-hidden="true"
+      >
+        <ChevronsLeftRight className="h-[18px] w-[18px]" strokeWidth={2.2} />
+      </div>
+
+      {/* Corner labels */}
+      <span
+        className={
+          'fe-tag fe-tag-before absolute left-3 top-3 pointer-events-none transition-opacity duration-150 motion-reduce:transition-none ' +
+          (split < 14 ? 'opacity-0' : 'opacity-100')
+        }
+        aria-hidden="true"
+      >
+        Before
+      </span>
+      <span
+        className={
+          'fe-tag fe-tag-after absolute right-3 top-3 pointer-events-none transition-opacity duration-150 motion-reduce:transition-none ' +
+          (split > 86 ? 'opacity-0' : 'opacity-100')
+        }
+        aria-hidden="true"
+      >
+        After
+      </span>
     </div>
   );
 }
+
+function DragHint() {
+  return (
+    <p className="flex items-center gap-1.5 text-[13px] font-sans text-[#64748B] dark:text-[#A8B4C4]">
+      <ChevronsLeftRight className="h-3.5 w-3.5" aria-hidden="true" />
+      Drag to compare
+    </p>
+  );
+}
+
+function AfterStatement({ item, className = '' }) {
+  return (
+    <p className={'font-serif text-[15px] sm:text-base leading-relaxed text-[#1E293B] dark:text-[#E2E8F0] ' + className}>
+      <span className="font-sans text-sm font-bold text-[#1C4094] dark:text-[#9BB8F0]">After: </span>
+      {item.after}
+    </p>
+  );
+}
+
+function BeforeStatement({ item }) {
+  return (
+    <p className="mt-5 rounded-lg bg-[#F8F4F2] dark:bg-[#172033] border border-[#EADFD9] dark:border-[#2B3850] px-4 py-3 font-serif text-[15px] xl:text-base leading-relaxed text-[#475569] dark:text-[#CBD5E1]">
+      <span className="font-sans text-sm font-bold text-[#8A5A50] dark:text-[#E0A39C]">Before: </span>
+      {item.before}
+    </p>
+  );
+}
+
+/* ------------------------------------------------------------------ */
+/* Section                                                             */
+/* ------------------------------------------------------------------ */
+
+const READING_LINE = 0.38;
 
 export default function CoreLevers() {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [mode, setMode] = useState('after');
-  const [mobileIndex, setMobileIndex] = useState(0);
   const cardRefs = useRef([]);
+  const activeRef = useRef(0);
 
+  // Deterministic scroll sync: the item whose box crosses the reading line
+  // (38% of the viewport height) is active. Above the first item, item 0 is
+  // active; below the last item, the last item is active.
   useEffect(() => {
-    if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') return undefined;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const idx = Number(entry.target.getAttribute('data-index'));
-            if (!Number.isNaN(idx)) setActiveIndex(idx);
+    if (typeof window === 'undefined') return undefined;
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const items = cardRefs.current.filter(Boolean);
+      if (items.length !== ESSENTIALS.length) return;
+      if (items[0].offsetParent === null) return; // desktop list hidden
+      const line = window.innerHeight * READING_LINE;
+      const rects = items.map((el) => el.getBoundingClientRect());
+      let next = 0;
+      if (line <= rects[0].top) {
+        next = 0;
+      } else if (line >= rects[rects.length - 1].bottom) {
+        next = rects.length - 1;
+      } else {
+        let found = -1;
+        for (let i = 0; i < rects.length; i++) {
+          if (line >= rects[i].top && line <= rects[i].bottom) {
+            found = i;
+            break;
           }
-        });
-      },
-      { rootMargin: '-30% 0px -45% 0px', threshold: 0 }
-    );
-    cardRefs.current.forEach((el) => el && observer.observe(el));
-    return () => observer.disconnect();
+        }
+        if (found === -1) {
+          // Reading line sits in a gap: pick the nearest item.
+          let best = Infinity;
+          rects.forEach((r, i) => {
+            const d = line < r.top ? r.top - line : line - r.bottom;
+            if (d < best) {
+              best = d;
+              found = i;
+            }
+          });
+        }
+        next = found;
+      }
+      if (next !== activeRef.current) {
+        activeRef.current = next;
+        setActiveIndex(next);
+      }
+    };
+    const schedule = () => {
+      if (!raf) raf = window.requestAnimationFrame(update);
+    };
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    schedule();
+    return () => {
+      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('resize', schedule);
+      if (raf) window.cancelAnimationFrame(raf);
+    };
   }, []);
 
-  const active = ESSENTIALS[activeIndex];
-  const mobile = ESSENTIALS[mobileIndex];
+  const scrollToItem = (i) => {
+    const el = cardRefs.current[i];
+    if (!el || typeof window === 'undefined') return;
+    const r = el.getBoundingClientRect();
+    const line = window.innerHeight * READING_LINE;
+    const top = window.scrollY + r.top + r.height / 2 - line;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: Math.max(0, top), behavior: reduce ? 'auto' : 'smooth' });
+  };
 
-  const activateCard = (i) => setActiveIndex(i);
+  const active = ESSENTIALS[activeIndex];
 
   return (
     <section
       aria-labelledby="five-essentials-heading"
-      className="edge-lit relative rounded-3xl bg-[#070D1B] text-white border border-[#18233C] shadow-xl p-6 sm:p-10 lg:p-14 overflow-x-clip"
+      className="fe-section edge-lit-dm relative rounded-3xl bg-white dark:bg-[#0F1829] text-[#0F172A] dark:text-[#F8FAFC] border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm p-5 sm:p-10 lg:p-14"
     >
-      {/* Section header */}
       <div className="max-w-3xl">
-        <h2 id="five-essentials-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight leading-tight text-white">
+        <h2 id="five-essentials-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight leading-tight text-[#0F172A] dark:text-white">
           The Five Essentials
         </h2>
-        <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
+        <p className="mt-4 text-base sm:text-lg text-[#475569] dark:text-slate-300 leading-relaxed">
           Five rules I come back to in every company I work with. When you stop chasing everything, the work that matters becomes obvious.
         </p>
       </div>
 
-      {/* Desktop: sticky split-screen */}
+      {/* Desktop: sticky result panel on the left, scrolling Essentials on the right */}
       <div className="hidden lg:grid lg:grid-cols-12 gap-10 xl:gap-12 items-start mt-12">
         <div className="lg:col-span-6 lg:sticky lg:top-24" data-sticky-panel="desktop">
-          <div className="edge-lit bg-[#0B1426] border border-[#1E2E4A] rounded-2xl p-6 xl:p-8">
-            <div className="flex items-center justify-between gap-4">
-              <div className="flex items-baseline gap-3 min-w-0">
-                <span className="font-mono text-xs tabular-nums tracking-wider text-slate-400">
-                  {active.num} / 05
-                </span>
-                <span className="font-serif text-lg font-bold text-white truncate">{active.title}</span>
+          <div className="rounded-2xl border border-[#DCE3EE] dark:border-[#24324A] bg-[#F7F9FC] dark:bg-[#0C1424] p-6 xl:p-7">
+            <div className="min-h-[196px]" data-active-panel={activeIndex}>
+              <h3
+                data-active-title="desktop"
+                className="font-serif text-2xl xl:text-[28px] font-bold leading-snug text-[#0F172A] dark:text-white"
+              >
+                {active.title}
+              </h3>
+              <p className="mt-3 font-serif text-[15px] xl:text-base leading-relaxed text-[#334155] dark:text-slate-300">
+                {active.effect}
+              </p>
+              <AfterStatement item={active} className="mt-2" />
+            </div>
+
+            <div className="mt-4">
+              <BeforeAfterWipe key={activeIndex} index={activeIndex} idPrefix="desktop" />
+            </div>
+
+            <div className="mt-4 flex items-center justify-between gap-4">
+              <DragHint />
+              <div className="flex items-center gap-1" role="group" aria-label="Jump to an essential">
+                {ESSENTIALS.map((item, i) => {
+                  const on = i === activeIndex;
+                  return (
+                    <button
+                      key={item.title}
+                      type="button"
+                      aria-label={'Go to ' + item.title}
+                      aria-current={on ? 'true' : undefined}
+                      onClick={() => scrollToItem(i)}
+                      className="group flex h-6 items-center px-1 cursor-pointer focus:outline-none"
+                    >
+                      <span
+                        className={
+                          'block h-2 rounded-full transition-all duration-200 motion-reduce:transition-none group-focus-visible:ring-2 group-focus-visible:ring-[#1C4094] ' +
+                          (on ? 'w-6 bg-[#1C4094] dark:bg-[#9BB8F0]' : 'w-2 bg-[#C3CEDD] dark:bg-[#3A4A66] group-hover:bg-[#8FA3C4]')
+                        }
+                      />
+                    </button>
+                  );
+                })}
               </div>
-              <ModeToggle mode={mode} setMode={setMode} accent={active.accent} />
-            </div>
-
-            <div className="mt-6 rounded-xl bg-[#0B1426]">
-              <Schematic index={activeIndex} mode={mode} accent={active.accent} idPrefix="desktop" />
-            </div>
-
-            <div className="mt-5">
-              <Caption item={active} mode={mode} />
-            </div>
-
-            <div className="mt-5 pt-4 border-t border-[#1E2E4A] flex items-center justify-between">
-              <PillarLink item={active} prefix="Applied in" />
             </div>
           </div>
         </div>
 
-        <div className="lg:col-span-6 space-y-5 py-2">
+        <div className="lg:col-span-6 space-y-6 lg:pb-[26vh]">
           {ESSENTIALS.map((item, i) => {
             const isActive = i === activeIndex;
             return (
-              <div
-                key={item.num}
+              <article
+                key={item.title}
                 ref={(el) => {
                   cardRefs.current[i] = el;
                 }}
                 data-index={i}
-                data-essential-card={item.num}
-                role="button"
+                data-essential-card={item.title}
                 tabIndex={0}
-                aria-pressed={isActive}
-                aria-label={'Show ' + item.title}
-                onClick={() => activateCard(i)}
+                aria-current={isActive ? 'true' : undefined}
+                onClick={() => scrollToItem(i)}
+                onFocus={(e) => {
+                  if (e.target === e.currentTarget && e.currentTarget.matches(':focus-visible')) scrollToItem(i);
+                }}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
-                    activateCard(i);
+                    scrollToItem(i);
                   }
                 }}
                 className={
-                  'min-h-[210px] rounded-2xl border p-6 xl:p-7 flex flex-col justify-between cursor-pointer transition-all duration-300 motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50 ' +
-                  (isActive ? 'opacity-100' : 'border-[#1E2E4A] bg-[#0B1426] opacity-75 hover:opacity-100')
-                }
-                style={
-                  isActive
-                    ? { backgroundColor: '#0F1A30', borderColor: item.accent + '99' }
-                    : undefined
+                  'min-h-[300px] rounded-2xl border p-6 xl:p-7 cursor-pointer transition-colors duration-200 motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1C4094] dark:focus-visible:ring-[#9BB8F0] ' +
+                  (isActive
+                    ? 'bg-white dark:bg-[#13203A] border-[#B9C8E2] dark:border-[#3B5480] shadow-sm'
+                    : 'bg-[#FBFCFD] dark:bg-[#0F1829] border-[#E6EBF2] dark:border-[#1E293B] hover:border-[#D0DAE8]')
                 }
               >
-                <div>
-                  <div className="flex items-center justify-between">
-                    <span
-                      className="font-mono text-xs tabular-nums tracking-wider font-semibold"
-                      style={{ color: isActive ? item.accent : '#94A3B8' }}
-                    >
-                      {item.num}
-                    </span>
-                  </div>
-                  <h3
+                <h3 className="flex items-center gap-3 font-serif text-2xl xl:text-[28px] font-bold leading-snug text-[#0F172A] dark:text-white">
+                  <span
+                    aria-hidden="true"
                     className={
-                      'mt-3 font-serif text-2xl font-bold leading-snug transition-colors duration-300 motion-reduce:transition-none ' +
-                      (isActive ? 'text-white' : 'text-slate-300')
+                      'inline-block h-2.5 w-2.5 shrink-0 rounded-full transition-colors duration-200 ' +
+                      (isActive ? 'bg-[#1C4094] dark:bg-[#9BB8F0]' : 'bg-[#D0DAE8] dark:bg-[#334155]')
                     }
-                  >
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 font-serif text-[15px] xl:text-base leading-relaxed text-slate-300">
-                    {item.summary}
-                  </p>
-                </div>
-                <div className="mt-5 pt-4 border-t border-[#1E2E4A]">
-                  <PillarLink item={item} prefix="See" />
-                </div>
-              </div>
+                  />
+                  {item.title}
+                </h3>
+                <p className="mt-3 font-serif text-[15px] xl:text-base leading-relaxed text-[#334155] dark:text-slate-300">
+                  {item.summary}
+                </p>
+                <BeforeStatement item={item} />
+              </article>
             );
           })}
         </div>
       </div>
 
-      {/* Mobile and tablet: tabs and one panel */}
-      <div className="lg:hidden mt-8">
-        <div role="group" aria-label="Choose an essential" className="flex flex-wrap gap-2">
-          {ESSENTIALS.map((item, i) => {
-            const on = i === mobileIndex;
-            return (
-              <button
-                key={item.num}
-                type="button"
-                aria-pressed={on}
-                onClick={() => setMobileIndex(i)}
-                className={
-                  'px-3.5 py-2 rounded-full border font-mono text-[11px] uppercase tracking-wider font-semibold transition-colors duration-200 motion-reduce:transition-none cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60 ' +
-                  (on ? 'text-white bg-[#0F1A30]' : 'border-[#1E2E4A] bg-[#0B1426] text-slate-400 hover:text-slate-200')
-                }
-                style={on ? { borderColor: item.accent + 'AA', color: item.accent } : undefined}
-              >
-                {item.tab}
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="edge-lit mt-4 bg-[#0B1426] border border-[#1E2E4A] rounded-2xl p-5 sm:p-6">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-            <div>
-              <span className="font-mono text-xs tabular-nums tracking-wider font-semibold" style={{ color: mobile.accent }}>
-                {mobile.num} / 05
-              </span>
-              <h3 className="mt-2 font-serif text-2xl font-bold text-white leading-snug">{mobile.title}</h3>
+      {/* Mobile and tablet: one self-contained card per Essential */}
+      <div className="lg:hidden mt-8 space-y-6">
+        {ESSENTIALS.map((item, i) => (
+          <article
+            key={item.title}
+            data-essential-mobile={item.title}
+            className="rounded-2xl border border-[#E2E8F0] dark:border-[#1E293B] bg-white dark:bg-[#0F1829] p-4 sm:p-6"
+          >
+            <h3 className="font-serif text-2xl font-bold leading-snug text-[#0F172A] dark:text-white">{item.title}</h3>
+            <p className="mt-3 font-serif text-[15px] leading-relaxed text-[#334155] dark:text-slate-300">{item.summary}</p>
+            <BeforeStatement item={item} />
+            <div className="mt-4">
+              <BeforeAfterWipe index={i} idPrefix={'mobile-' + i} />
             </div>
-            <div className="sm:shrink-0">
-              <ModeToggle mode={mode} setMode={setMode} accent={mobile.accent} />
+            <div className="mt-2.5">
+              <DragHint />
             </div>
-          </div>
-          <p className="mt-3 font-serif text-[15px] leading-relaxed text-slate-300">{mobile.summary}</p>
-
-          <div className="mt-5">
-            <Schematic index={mobileIndex} mode={mode} accent={mobile.accent} idPrefix="mobile" />
-          </div>
-
-          <div className="mt-4">
-            <Caption item={mobile} mode={mode} />
-          </div>
-
-          <div className="mt-4 pt-4 border-t border-[#1E2E4A]">
-            <PillarLink item={mobile} prefix="Applied in" />
-          </div>
-        </div>
+            <div className="mt-4 border-t border-[#E6EBF2] dark:border-[#1E293B] pt-4">
+              <p className="font-serif text-[15px] leading-relaxed text-[#334155] dark:text-slate-300">{item.effect}</p>
+              <AfterStatement item={item} className="mt-2" />
+            </div>
+          </article>
+        ))}
       </div>
     </section>
   );

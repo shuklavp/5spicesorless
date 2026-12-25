@@ -473,3 +473,88 @@
     inset 0 -1px 0 rgba(0, 0, 0, 0.45),
     inset -1px 0 0 rgba(0, 0, 0, 0.32);
 }
+
+/* The Five Essentials on /advisory/: light editorial before and after wipe.
+   Colours are set as CSS classes so the inline SVG drawings follow the theme. */
+.fe-paper { fill: #F7F9FC; }
+.fe-grid { stroke: #DCE3EE; }
+.fe-after-stroke { stroke: #1C4094; }
+.fe-after-fill { fill: #E7EEF8; }
+.fe-core-fill { fill: #FFFFFF; }
+.fe-dot-after { fill: #FFFFFF; }
+.fe-after-text { fill: #1C4094; }
+.fe-before-stroke { stroke: #8C756C; }
+.fe-before-fill { fill: #F4ECE8; }
+.fe-before-text { fill: #7A5A50; }
+.fe-muted-text { fill: #5B6B80; }
+.fe-muted-stroke { stroke: #64748B; }
+.fe-ghost-stroke { stroke: #C5D0E0; }
+
+.dark .fe-paper { fill: #0C1424; }
+.dark .fe-grid { stroke: #1F2C44; }
+.dark .fe-after-stroke { stroke: #9BB8F0; }
+.dark .fe-after-fill { fill: #16294A; }
+.dark .fe-core-fill { fill: #0F1C33; }
+.dark .fe-dot-after { fill: #0C1424; }
+.dark .fe-after-text { fill: #B4CBF5; }
+.dark .fe-before-stroke { stroke: #B7A69C; }
+.dark .fe-before-fill { fill: #23242E; }
+.dark .fe-before-text { fill: #D8C2B8; }
+.dark .fe-muted-text { fill: #A8B4C4; }
+.dark .fe-muted-stroke { stroke: #94A3B8; }
+.dark .fe-ghost-stroke { stroke: #2C3B57; }
+
+.fe-wipe { background-color: #F7F9FC; }
+.dark .fe-wipe { background-color: #0C1424; }
+
+.fe-divider {
+  background-color: #FFFFFF;
+  box-shadow: 0 0 0 0.5px rgba(28, 64, 148, 0.55), 0 0 6px rgba(15, 23, 42, 0.18);
+}
+.dark .fe-divider {
+  background-color: #E2E8F0;
+  box-shadow: 0 0 0 0.5px rgba(155, 184, 240, 0.6), 0 0 6px rgba(0, 0, 0, 0.5);
+}
+
+.fe-knob {
+  background-color: #FFFFFF;
+  color: #1C4094;
+  border: 2px solid #1C4094;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+}
+.dark .fe-knob {
+  background-color: #0F1829;
+  color: #E2E8F0;
+  border-color: #CBD5E1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+}
+
+.fe-tag {
+  font-family: "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 6px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.01em;
+}
+.fe-tag-before {
+  background-color: #FFFFFF;
+  color: #6B4E45;
+  border: 1px solid #E3D5CE;
+}
+.fe-tag-after {
+  background-color: #1C4094;
+  color: #FFFFFF;
+  border: 1px solid #1C4094;
+}
+.dark .fe-tag-before {
+  background-color: #172033;
+  color: #E2CFC6;
+  border-color: #3A4156;
+}
+.dark .fe-tag-after {
+  background-color: #9BB8F0;
+  color: #0B1426;
+  border-color: #9BB8F0;
+}
