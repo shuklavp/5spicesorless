@@ -146,7 +146,7 @@ function FoundationsBefore() {
       ))}
       <Label x={92} y={79} tone="before" anchor="start">Decks</Label>
       <Label x={92} y={121} tone="before" anchor="start">Growth</Label>
-      <Label x={92} y={163} tone="before" anchor="start">Guesses</Label>
+      <Label x={76} y={163} tone="before" anchor="start">Guesses</Label>
     </g>
   );
 }
