@@ -42,12 +42,12 @@ const ADVISORY_PILLARS = [
 ];
 
 const PROOF_STATS = [
-  { value: '40,000+', label: 'Installations, from a bootstrapped start' },
+  { value: '45,000+', label: 'Installations, from a bootstrapped start' },
   { value: '1.8M', label: 'Meters in the pipeline, across 2,000 apartment complexes' },
-  { value: '30+', label: 'Channel partners, carrying 60% of revenue' },
+  { value: '30+', label: 'Sales and Execution Partners, carrying 60% of revenue' },
   { value: '85%+', label: 'Customer retention' },
   { value: '$4.5M+', label: 'Raised, from Macquarie and private investors writing small cheques' },
-  { value: '160+', label: 'People, across four locations' },
+  { value: '165+', label: 'People across 4 locations' },
 ];
 
 export default function AdvisoryPage({ onNavigate }) {
@@ -128,12 +128,17 @@ export default function AdvisoryPage({ onNavigate }) {
     <div className="min-h-screen bg-[#F1F2F4] dark:bg-[#080D18] text-[#0F172A] dark:text-[#F8FAFC] transition-colors duration-300">
       <div className="pt-36 sm:pt-44 pb-24 max-w-6xl mx-auto px-6 space-y-20">
 
-        {/* SECTION 1: HERO & CONTEXT (With RHS Architectural Sketch) */}
-        <section className="edge-lit-dm bg-white dark:bg-[#0F1829] rounded-3xl p-8 md:p-14 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm" id="collaboration-modes">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        {/* SECTION 1: UNIFIED HERO & SMARTERHOMES PROOF */}
+        <section
+          aria-labelledby="advisory-hero-heading"
+          className="edge-lit-dm advisory-hero-merged relative overflow-hidden rounded-3xl p-6 sm:p-8 md:p-14 border border-[#E2E8F0] dark:border-[#1E293B] shadow-sm"
+          id="collaboration-modes"
+        >
+          {/* TOP HALF: Operator Hero & Borderless Sketch */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center pb-10 lg:pb-14">
             {/* LHS: Operator Narrative & Positioning */}
             <div className="lg:col-span-7 space-y-6">
-              <h1 className="font-serif text-3xl md:text-5xl font-bold tracking-tight text-ink-950 dark:text-white leading-tight">
+              <h1 id="advisory-hero-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight text-ink-950 dark:text-white leading-tight">
                 Direct counsel from someone who has lived the full founder cycle.
               </h1>
 
@@ -159,53 +164,50 @@ export default function AdvisoryPage({ onNavigate }) {
               <Img eager sizes="(min-width: 1024px) 840px, 640px"
                 src="/illustrations/advisory-study.png"
                 alt=""
-                className="w-full max-w-lg lg:max-w-2xl h-auto object-contain mix-blend-multiply dark:hidden scale-110 lg:scale-125 transition-transform duration-500"
+                className="w-full max-w-lg lg:max-w-xl h-auto object-contain mix-blend-multiply dark:hidden scale-105 lg:scale-110 transition-transform duration-500"
               />
               <Img sizes="(min-width: 1024px) 840px, 640px"
                 src="/illustrations/advisory-study-dark.png"
                 alt=""
-                className="w-full max-w-lg lg:max-w-2xl h-auto object-contain hidden dark:block scale-110 lg:scale-125 transition-transform duration-500"
+                className="w-full max-w-lg lg:max-w-xl h-auto object-contain hidden dark:block scale-105 lg:scale-110 transition-transform duration-500"
               />
             </div>
           </div>
-        </section>
 
-        {/* SECTION 1B: SMARTERHOMES PROOF BLOCK (trust signal, sits above the three modes) */}
-        <section
-          aria-labelledby="proof-heading"
-          className="edge-lit-dm relative overflow-hidden rounded-3xl bg-[#F6F1E7] dark:bg-[#0F211B] text-ink-950 dark:text-[#ECF4F0] border border-[#DDD3BE] dark:border-[#1F3A31] shadow-sm p-6 sm:p-8 md:p-14"
-        >
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-end">
-            <div className="lg:col-span-7 space-y-5">
-              <h2 id="proof-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight leading-tight">
-                Zero to 40,000 installations. Then I handed it on.
-              </h2>
-            </div>
-            <p className="lg:col-span-5 text-base text-ink-600 dark:text-[#B9CCC4] leading-relaxed">
-              I founded SmarterHomes and pioneered smart water sub-metering in India. For five years, no one else was doing it. When competitors arrived, we stayed the largest. We also introduced metering as a service, the first model of its kind. Bootstrapped first, funded later. Thirty years of building, scaling and advising have taught me one thing: complexity is a choice, and simplicity is a discipline.
-            </p>
-          </div>
-
-          <dl className="mt-10 md:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px rounded-2xl overflow-hidden bg-[#DDD3BE] dark:bg-[#1F3A31] border border-[#DDD3BE] dark:border-[#1F3A31]">
-            {PROOF_STATS.map((stat) => (
-              <div key={stat.label} className="flex flex-row-reverse items-center justify-end gap-4 sm:flex-col-reverse sm:items-stretch sm:gap-2 bg-[#F6F1E7] dark:bg-[#0F211B] p-5 md:p-7">
-                <dt className="flex-1 sm:flex-none text-[11px] md:text-xs font-mono uppercase tracking-wider text-ink-600 dark:text-[#B9CCC4] leading-snug">
-                  {stat.label}
-                </dt>
-                <dd className="w-32 shrink-0 sm:w-auto font-serif text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#146B53] dark:text-[#6FD3B3] leading-none [font-variant-numeric:lining-nums_tabular-nums]">
-                  {stat.value}
-                </dd>
+          {/* BOTTOM HALF: SmarterHomes Proof Block (separated by horizontal divider) */}
+          <div aria-labelledby="proof-heading" className="border-t border-slate-200/90 dark:border-slate-700/60 pt-10 lg:pt-14">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              <p className="order-2 lg:order-1 lg:col-span-6 text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed">
+                I co-founded SmarterHomes and pioneered smart water sub-metering in India. We learned the hard way by bootstrapping the business and doing everything ourselves: hardware, firmware, software, the cloud application, manufacturing, deployment, lead generation, and sales. Thirty years of building, scaling, and running ventures have taught me one thing: complexity is easy to adopt, and simplicity is what we should choose.
+              </p>
+              <div className="order-1 lg:order-2 lg:col-span-6">
+                <h2 id="proof-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight leading-tight text-ink-950 dark:text-white lg:text-right">
+                  Zero to 45,000+ installations. Then I handed it on.
+                </h2>
               </div>
-            ))}
-          </dl>
+            </div>
 
-          <div className="mt-10 md:mt-12 pt-8 border-t border-[#DDD3BE] dark:border-[#1F3A31] grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-14">
-            <p className="lg:col-span-5 font-serif text-2xl md:text-3xl font-bold leading-snug text-berry-800 dark:text-berry-300">
-              What I built there is what I do now.
-            </p>
-            <p className="lg:col-span-7 text-base text-ink-600 dark:text-[#B9CCC4] leading-relaxed">
-              Now I work with start-up leadership teams on go-to-market, channel strategy and regional expansion across Southeast Asia, India and the Middle East.
-            </p>
+            <dl className="mt-10 md:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px rounded-2xl overflow-hidden bg-slate-200/90 dark:bg-slate-700/60 border border-slate-200/90 dark:border-slate-700/60">
+              {PROOF_STATS.map((stat) => (
+                <div key={stat.label} className="flex flex-row-reverse items-center justify-end gap-4 sm:flex-col-reverse sm:items-stretch sm:gap-2 bg-white/80 dark:bg-[#0B1324]/85 p-5 md:p-7">
+                  <dt className="flex-1 sm:flex-none text-[11px] md:text-xs font-mono uppercase tracking-wider text-[#475569] dark:text-[#94A3B8] leading-snug">
+                    {stat.label}
+                  </dt>
+                  <dd className="w-32 shrink-0 sm:w-auto font-serif text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#146B53] dark:text-[#6FD3B3] leading-none [font-variant-numeric:lining-nums_tabular-nums]">
+                    {stat.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+
+            <div className="mt-10 md:mt-12 pt-8 border-t border-slate-200/90 dark:border-slate-700/60 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-14 items-baseline">
+              <p className="lg:col-span-5 font-serif text-2xl md:text-3xl font-bold leading-snug text-berry-800 dark:text-berry-300">
+                What I built there is <em className="italic">what I do now</em>.
+              </p>
+              <p className="lg:col-span-7 text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed">
+                Now I work with start-up leadership teams on go-to-market, channel strategy and regional expansion across Southeast Asia, India and the Middle East.
+              </p>
+            </div>
           </div>
         </section>
 
@@ -226,17 +228,11 @@ export default function AdvisoryPage({ onNavigate }) {
               return (
                 <div
                   key={pillar.id}
-                  className="edge-lit-dm bg-white dark:bg-[#0F1829] rounded-3xl p-8 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow group"
+                  className="pillar-card edge-lit-dm bg-white dark:bg-[#0F1829] rounded-3xl p-8 border flex flex-col justify-between group"
+                  style={{ '--pillar-colour': pillar.color }}
                 >
                   <div className="space-y-5">
-                    {/* Top Row: Pillar Number */}
-                    <div className="flex items-center justify-end">
-                      <span className="font-mono text-xs font-bold text-muted-400 tabular-nums">
-                        {pillar.number}
-                      </span>
-                    </div>
-
-                    {/* Icon & Title */}
+                    {/* Title */}
                     <div>
                       
                       <h3 className="font-serif text-xl font-bold text-ink-950 dark:text-white mb-2 leading-snug">
@@ -319,7 +315,7 @@ export default function AdvisoryPage({ onNavigate }) {
                   Leaders Looking for an Agreeable Echo Chamber
                 </h3>
                 <p className="text-[15px] md:text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed font-light">
-                  I bring warm courtesy (tehzeeb) and no ego into every conversation, but I will never tell you what you want to hear just to keep you comfortable. If you are not open to an honest operator's view of where things are stalling, we will waste each other’s time.
+                  I bring warm courtesy (tehzeeb) and no ego into every conversation, but I will never tell you what you want to hear just to keep you comfortable. If you are not open to an honest operator's view of where things are stalling, we will waste each other's time.
                 </p>
               </div>
             </div>
