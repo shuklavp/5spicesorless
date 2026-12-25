@@ -63,10 +63,8 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
   };
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-200 border-b ${
-      isScrolled
-        ? 'bg-white/95 dark:bg-canvas-dark/95 backdrop-blur-md border-canvas-border dark:border-canvas-darkBorder shadow-sm'
-        : 'bg-white dark:bg-canvas-dark border-canvas-border dark:border-canvas-darkBorder'
+    <header className={`site-header fixed top-0 left-0 right-0 z-50 w-full border-b ${
+      isScrolled ? 'is-scrolled' : ''
     }`}>
       <div className="max-w-7xl mx-auto px-6 md:px-12 h-24 flex items-center justify-between">
         

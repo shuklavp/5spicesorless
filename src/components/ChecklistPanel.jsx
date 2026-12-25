@@ -107,7 +107,7 @@ export default function ChecklistPanel() {
 
   return (
     <div className="space-y-14">
-      <section aria-labelledby="download-heading" className="rounded-3xl border border-canvas-border dark:border-canvas-darkBorder bg-canvas-subtle dark:bg-canvas-darkCard px-6 py-8 sm:px-10 sm:py-10">
+      <section aria-labelledby="download-heading" className="edge-lit-dm rounded-3xl border border-canvas-border dark:border-canvas-darkBorder bg-canvas-subtle dark:bg-canvas-darkCard px-6 py-8 sm:px-10 sm:py-10">
         <h2 id="download-heading" className="font-serif text-2xl sm:text-3xl font-bold text-ink-950 dark:text-white leading-snug mb-5">
           What the one page covers
         </h2>

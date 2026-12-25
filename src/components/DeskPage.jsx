@@ -161,7 +161,7 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
             {config.themes.map((theme, idx) => (
               <div 
                 key={idx} 
-                className="p-6 rounded-2xl bg-white/95 dark:bg-[#0F1829]/95 backdrop-blur-sm border border-slate-200/90 dark:border-slate-800 space-y-2.5 shadow-[0_10px_25px_-5px_rgba(0,0,0,0.05)] transition-all hover:shadow-[0_15px_30px_-5px_rgba(0,0,0,0.08)]"
+                className="edge-lit-dm p-6 rounded-2xl bg-white/95 dark:bg-[#0F1829]/95 backdrop-blur-sm border border-slate-200/90 dark:border-slate-800 space-y-2.5 shadow-[0_10px_25px_-5px_rgba(0,0,0,0.05)] transition-all hover:shadow-[0_15px_30px_-5px_rgba(0,0,0,0.08)]"
               >
                 <span className="text-xs font-mono uppercase tracking-wider text-[#0C1427] dark:text-white font-bold block">
                   {theme.label}
@@ -245,7 +245,7 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
         </section>
 
         {/* Section Footer Banner */}
-        <section className={`relative rounded-3xl p-8 sm:p-14 border ${config.footerBg} text-white shadow-xl overflow-hidden flex flex-col md:flex-row items-center justify-between gap-10 mt-16`}>
+        <section className={`edge-lit relative rounded-3xl p-8 sm:p-14 border ${config.footerBg} text-white shadow-xl overflow-hidden flex flex-col md:flex-row items-center justify-between gap-10 mt-16`}>
           <div className="relative z-10 max-w-xl space-y-4">
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl font-bold text-white leading-snug">
               {config.footerQuote}

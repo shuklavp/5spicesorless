@@ -18,7 +18,7 @@ export default function LifeDeskPage() {
         </a>
 
         {/* Authentic Life Desk Card from Live Site */}
-        <div className="relative rounded-3xl bg-[#0B1F17] border border-[#16382B] shadow-2xl overflow-hidden min-h-[380px] flex items-center mb-16">
+        <div className="edge-lit relative rounded-3xl bg-[#0B1F17] border border-[#16382B] shadow-2xl overflow-hidden min-h-[380px] flex items-center mb-16">
           <span className="absolute right-8 top-4 font-serif text-9xl font-black text-emerald-900/20 select-none pointer-events-none">
             01
           </span>
@@ -88,7 +88,7 @@ export default function LifeDeskPage() {
     <div className="bg-[#070D1B] border-t border-[#18233C] pt-12 pb-16 px-6 md:px-12">
       <div className="max-w-6xl mx-auto">
         {/* Footer Callout Banner: Cairn Stones */}
-        <div className="mt-20 p-8 sm:p-14 rounded-3xl bg-[#0B1E16] border border-[#173D2D] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="edge-lit mt-20 p-8 sm:p-14 rounded-3xl bg-[#0B1E16] border border-[#173D2D] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="relative z-10 max-w-xl space-y-4">
             <div className="flex items-center gap-2 text-xs font-mono tracking-widest font-bold text-emerald-400 uppercase">
               <span className="w-2 h-2 rounded-full bg-emerald-500" />

@@ -148,7 +148,7 @@ export default function Letterbox() {
         </div>
 
         {/* Form Container with High-Contrast Card */}
-        <div className="relative rounded-3xl p-6 sm:p-10 bg-white/95 dark:bg-canvas-darkCard/95 backdrop-blur-lg border-2 border-canvas-border dark:border-canvas-darkBorder shadow-2xl">
+        <div className="edge-lit-dm relative rounded-3xl p-6 sm:p-10 bg-white/95 dark:bg-canvas-darkCard/95 backdrop-blur-lg border-2 border-canvas-border dark:border-canvas-darkBorder shadow-2xl">
           
           {submitted ? (
             <div className="editorial-appear text-center py-12 px-4 space-y-5">

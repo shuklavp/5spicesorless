@@ -158,7 +158,7 @@ export default function StoryPage({ slug, onNavigate }) {
 
           const renderTakeaways = () => (
             showThesis ? (
-              <div key="story-takeaways" className="p-6 sm:p-8 rounded-3xl bg-[#FAF8F5] dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder my-8 space-y-4 shadow-sm">
+              <div key="story-takeaways" className="edge-lit-dm p-6 sm:p-8 rounded-3xl bg-[#FAF8F5] dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder my-8 space-y-4 shadow-sm">
                 <div className="flex items-center gap-2">
                   <span className="text-xs font-mono uppercase tracking-widest text-ink-900 dark:text-white font-bold">
                     Core Thesis &amp; Ground Truths
@@ -443,7 +443,7 @@ export default function StoryPage({ slug, onNavigate }) {
         )}
 
         {/* Author Bio Box */}
-        <div className="p-8 rounded-3xl bg-canvas-subtle dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder mb-16 flex flex-col sm:flex-row items-center gap-6">
+        <div className="edge-lit-dm p-8 rounded-3xl bg-canvas-subtle dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder mb-16 flex flex-col sm:flex-row items-center gap-6">
           <div className="w-20 h-20 rounded-2xl overflow-hidden bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder shrink-0 relative">
             <img
               src="/profile-sketch.png"

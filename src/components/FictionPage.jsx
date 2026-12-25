@@ -23,7 +23,7 @@ export default function FictionPage({ onNavigate, isDark }) {
         </div>
 
         {/* HERO BANNER: Warm off-white canvas in light mode, dark card with silver-slate engraving in dark mode */}
-        <div className="relative rounded-3xl bg-[#F7F4F0] dark:bg-canvas-darkCard border border-[#E3DEC3] dark:border-canvas-darkBorder shadow-lg overflow-hidden min-h-[380px] md:min-h-[440px] flex items-center mb-16 animate-fadeIn transition-colors duration-300">
+        <div className="edge-lit-dm relative rounded-3xl bg-[#F7F4F0] dark:bg-canvas-darkCard border border-[#E3DEC3] dark:border-canvas-darkBorder shadow-lg overflow-hidden min-h-[380px] md:min-h-[440px] flex items-center mb-16 animate-fadeIn transition-colors duration-300">
           <div className="absolute inset-0 pointer-events-none flex justify-end overflow-hidden">
             <Img eager sizes="1400px"
               src="/illustrations/fiction-scooter-bridge.png"
@@ -97,7 +97,7 @@ export default function FictionPage({ onNavigate, isDark }) {
 
         </div>
         {/* Authentic Typewriter Callout Banner */}
-        <div className="mt-20 p-8 sm:p-14 rounded-3xl bg-[#151022] border border-[#2B1F42] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="edge-lit mt-20 p-8 sm:p-14 rounded-3xl bg-[#151022] border border-[#2B1F42] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="relative z-10 max-w-xl space-y-4">
             <div className="flex items-center gap-2 text-xs font-mono tracking-widest font-bold text-purple-400 uppercase">
               <span className="w-2 h-2 rounded-full bg-purple-500" />

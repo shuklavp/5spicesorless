@@ -5,7 +5,7 @@ export default function HomeAboutTeaser() {
   return (
     <section className="py-20 px-6 md:px-12 bg-[#070D1B] border-t border-[#18233C] transition-colors duration-300">
       <div className="max-w-5xl mx-auto">
-        <div className="relative overflow-hidden p-8 sm:p-12 lg:p-16 rounded-3xl bg-[#141B29] border border-[#232F46] shadow-2xl">
+        <div className="edge-lit relative overflow-hidden p-8 sm:p-12 lg:p-16 rounded-3xl bg-[#141B29] border border-[#232F46] shadow-2xl">
           
           {/* Subtle Tactile Sandpaper Noise Texture */}
           <div 
