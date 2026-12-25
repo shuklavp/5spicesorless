@@ -688,53 +688,6 @@
 
 .fe-glyph-dot { fill: var(--fe-ink); }
 
-/* Architectural Distillation framework diagram (Direction C) */
-.fe-dist-grid { stroke: rgba(28, 64, 148, 0.045); }
-.dark .fe-dist-grid { stroke: rgba(148, 163, 184, 0.06); }
-.fe-dist-noise { stroke: #B8C4D4; }
-.dark .fe-dist-noise { stroke: #334155; }
-.fe-dist-noise-node { fill: #FAFBFD; stroke: #B8C4D4; }
-.dark .fe-dist-noise-node { fill: #080D18; stroke: #334155; }
-.fe-dist-kicker { fill: #64748B; }
-.dark .fe-dist-kicker { fill: #94A3B8; }
-.fe-dist-sub { fill: #475569; }
-.dark .fe-dist-sub { fill: #94A3B8; }
-.fe-dist-ink { fill: #0C1427; }
-.dark .fe-dist-ink { fill: #F1F5F9; }
-.fe-dist-card-bg { fill: #FFFFFF; stroke: #D5DEE9; transition: stroke 180ms ease, stroke-width 180ms ease; }
-.dark .fe-dist-card-bg { fill: #0E1729; stroke: #1E2B44; }
-.fe-dist-inner-rule { stroke: #E9EEF5; }
-.dark .fe-dist-inner-rule { stroke: #162136; }
-.fe-dist-tint { fill: var(--fe-tint); }
-.fe-dist-accent { fill: var(--fe-ink); }
-.fe-dist-accent-stroke { stroke: var(--fe-ink); }
-.fe-dist-curve { stroke: var(--fe-ink); opacity: 0.78; transition: opacity 180ms ease, stroke-width 180ms ease; }
-.fe-dist-row:hover .fe-dist-card-bg,
-.fe-dist-row.is-active .fe-dist-card-bg { stroke: var(--fe-ink); stroke-width: 1.6; }
-.fe-dist-row:hover .fe-dist-curve,
-.fe-dist-row.is-active .fe-dist-curve { opacity: 1; stroke-width: 2.6; }
-.fe-dist-row:focus-visible .fe-dist-card-bg { stroke: var(--fe-ink); stroke-width: 2.2; }
-.fe-dist-keystone-ring { fill: #FFFFFF; stroke: #0C1427; }
-.dark .fe-dist-keystone-ring { fill: #0E1729; stroke: #F8FAFC; }
-.fe-dist-keystone-subring { stroke: #CBD5E1; }
-.dark .fe-dist-keystone-subring { stroke: #334155; }
-.fe-dist-socket { fill: var(--fe-ink); stroke: #FFFFFF; }
-.dark .fe-dist-socket { fill: var(--fe-ink); stroke: #0E1729; }
-
-.fe-dist-mobile-row {
-  border-color: #DCE3EE;
-  background-color: #FFFFFF;
-  transition: border-color 180ms ease, box-shadow 180ms ease;
-}
-.dark .fe-dist-mobile-row {
-  border-color: #1E2B44;
-  background-color: #0E1729;
-}
-.fe-dist-mobile-row:hover,
-.fe-dist-mobile-row.is-active {
-  border-color: var(--fe-ink);
-}
-
 .fe-legend {
   border-color: #E2E8F0;
   background-color: #FFFFFF;
@@ -753,7 +706,7 @@
 .fe-legend:focus-visible { --tw-ring-color: var(--fe-ink); }
 
 @media (prefers-reduced-motion: reduce) {
-  .fe-vessel, .fe-vessel-halo, .fe-vessel-bg, .fe-dist-card-bg, .fe-dist-curve, .fe-dist-mobile-row { transition: none; }
+  .fe-vessel, .fe-vessel-halo, .fe-vessel-bg { transition: none; }
 }
 
 /* Choose How We Work Together: thin border and soft glow in each button colour. */
@@ -773,4 +726,12 @@
 .dark .pillar-card:hover {
   border-color: color-mix(in srgb, var(--pillar-colour) 85%, #FFFFFF);
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--pillar-colour) 30%, transparent), 0 20px 42px -16px color-mix(in srgb, var(--pillar-colour) 90%, transparent);
+}
+
+/* Unified Advisory Hero + SmarterHomes proof container */
+.advisory-hero-merged {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 38%, #F2F4F7 100%);
+}
+.dark .advisory-hero-merged {
+  background: linear-gradient(180deg, #0B1220 0%, #0E1729 52%, #111C31 100%);
 }
