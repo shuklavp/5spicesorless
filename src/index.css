@@ -558,3 +558,138 @@
   color: #0B1426;
   border-color: #9BB8F0;
 }
+
+/* Five Essentials colour identity: one ink per Essential, light and dark. */
+.fe-c0 { --fe-ink: #1C4094; --fe-tint: #EFF4FC; --fe-line: #B9C8E2; --fe-fill: #E7EEF8; }
+.fe-c1 { --fe-ink: #A45218; --fe-tint: #FBF3EC; --fe-line: #E6C7AC; --fe-fill: #F8EBDD; }
+.fe-c2 { --fe-ink: #126B61; --fe-tint: #EDF7F5; --fe-line: #ACD6D0; --fe-fill: #DDF0EC; }
+.fe-c3 { --fe-ink: #7D2954; --fe-tint: #F9F0F5; --fe-line: #E2BCD0; --fe-fill: #F4E1EB; }
+.fe-c4 { --fe-ink: #374151; --fe-tint: #F2F4F7; --fe-line: #C9D0DA; --fe-fill: #E6E9EE; }
+.dark .fe-c0 { --fe-ink: #7CA4FF; --fe-tint: #14213A; --fe-line: #3D5688; --fe-fill: #16294A; }
+.dark .fe-c1 { --fe-ink: #F0A56B; --fe-tint: #2A211A; --fe-line: #6E4E34; --fe-fill: #33271D; }
+.dark .fe-c2 { --fe-ink: #5EC9BC; --fe-tint: #102724; --fe-line: #2F6660; --fe-fill: #123330; }
+.dark .fe-c3 { --fe-ink: #E48BB7; --fe-tint: #2A1A24; --fe-line: #6E3D58; --fe-fill: #351F2D; }
+.dark .fe-c4 { --fe-ink: #CBD5E1; --fe-tint: #1B2331; --fe-line: #4B5768; --fe-fill: #232C3B; }
+
+.fe-accent-text { color: var(--fe-ink, #1C4094); }
+.fe-accent-bg { background-color: var(--fe-ink, #1C4094); }
+
+/* After drawings take the Essential colour. Before stays muted stone. */
+.fe-c0 .fe-after-stroke, .fe-c1 .fe-after-stroke, .fe-c2 .fe-after-stroke, .fe-c3 .fe-after-stroke, .fe-c4 .fe-after-stroke,
+.dark .fe-c0 .fe-after-stroke, .dark .fe-c1 .fe-after-stroke, .dark .fe-c2 .fe-after-stroke, .dark .fe-c3 .fe-after-stroke, .dark .fe-c4 .fe-after-stroke { stroke: var(--fe-ink); }
+.fe-c0 .fe-after-fill, .fe-c1 .fe-after-fill, .fe-c2 .fe-after-fill, .fe-c3 .fe-after-fill, .fe-c4 .fe-after-fill,
+.dark .fe-c0 .fe-after-fill, .dark .fe-c1 .fe-after-fill, .dark .fe-c2 .fe-after-fill, .dark .fe-c3 .fe-after-fill, .dark .fe-c4 .fe-after-fill { fill: var(--fe-fill); }
+.fe-c0 .fe-after-text, .fe-c1 .fe-after-text, .fe-c2 .fe-after-text, .fe-c3 .fe-after-text, .fe-c4 .fe-after-text,
+.dark .fe-c0 .fe-after-text, .dark .fe-c1 .fe-after-text, .dark .fe-c2 .fe-after-text, .dark .fe-c3 .fe-after-text, .dark .fe-c4 .fe-after-text { fill: var(--fe-ink); }
+
+.fe-wipe.fe-c0, .fe-wipe.fe-c1, .fe-wipe.fe-c2, .fe-wipe.fe-c3, .fe-wipe.fe-c4 { border-color: var(--fe-line); }
+.fe-panel { border-color: var(--fe-line); transition: border-color 200ms ease; }
+
+.fe-c0 .fe-knob, .fe-c1 .fe-knob, .fe-c2 .fe-knob, .fe-c3 .fe-knob, .fe-c4 .fe-knob,
+.dark .fe-c0 .fe-knob, .dark .fe-c1 .fe-knob, .dark .fe-c2 .fe-knob, .dark .fe-c3 .fe-knob, .dark .fe-c4 .fe-knob {
+  color: var(--fe-ink);
+  border-color: var(--fe-ink);
+}
+.dark .fe-knob { background-color: #0F1829; }
+
+.fe-c0 .fe-tag-after, .fe-c1 .fe-tag-after, .fe-c2 .fe-tag-after, .fe-c3 .fe-tag-after, .fe-c4 .fe-tag-after {
+  background-color: var(--fe-ink);
+  border-color: var(--fe-ink);
+  color: #FFFFFF;
+}
+.dark .fe-c0 .fe-tag-after, .dark .fe-c1 .fe-tag-after, .dark .fe-c2 .fe-tag-after, .dark .fe-c3 .fe-tag-after, .dark .fe-c4 .fe-tag-after {
+  background-color: var(--fe-ink);
+  border-color: var(--fe-ink);
+  color: #0B1426;
+}
+.fe-c0 .fe-divider, .fe-c1 .fe-divider, .fe-c2 .fe-divider, .fe-c3 .fe-divider, .fe-c4 .fe-divider {
+  box-shadow: 0 0 0 0.5px var(--fe-ink), 0 0 6px rgba(15, 23, 42, 0.18);
+}
+
+/* Glyph badges */
+.fe-glyph { stroke: var(--fe-ink); }
+.fe-glyph-badge {
+  background-color: var(--fe-tint);
+  border: 1px solid var(--fe-line);
+}
+.fe-glyph-badge.is-active { background-color: var(--fe-tint); }
+
+/* Right-hand cards */
+.fe-card { border-color: #E6EBF2; }
+.dark .fe-card { border-color: #1E293B; }
+.fe-card:hover { border-color: var(--fe-line); }
+.fe-card.is-active {
+  border-color: var(--fe-ink);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 26px -20px var(--fe-ink);
+}
+.dark .fe-card.is-active { border-color: var(--fe-line); }
+.fe-card:focus-visible { --tw-ring-color: var(--fe-ink); }
+
+/* Framework mark */
+.fe-framework-ring { stroke: #DCE3EE; }
+.dark .fe-framework-ring { stroke: #24324A; }
+.fe-framework-centre { fill: #0F172A; }
+.fe-framework-centre-sub { fill: #475569; }
+.dark .fe-framework-centre { fill: #F8FAFC; }
+.dark .fe-framework-centre-sub { fill: #A8B4C4; }
+.fe-facet {
+  fill: var(--fe-ink);
+  stroke: #FFFFFF;
+  stroke-width: 0;
+  opacity: 0.68;
+  transition: opacity 200ms ease, transform 200ms ease;
+  transform-box: view-box;
+  transform-origin: 120px 120px;
+}
+.dark .fe-facet { opacity: 0.62; }
+.fe-facet:hover { opacity: 0.78; }
+.fe-facet.is-active {
+  opacity: 1;
+  transform: scale(1.045);
+}
+.fe-facet:focus-visible {
+  opacity: 1;
+  stroke: #0F172A;
+  stroke-width: 2;
+}
+.dark .fe-facet:focus-visible { stroke: #F8FAFC; }
+
+.fe-legend {
+  border-color: #E2E8F0;
+  background-color: #FFFFFF;
+  color: #475569;
+}
+.fe-legend:hover { border-color: var(--fe-line); color: var(--fe-ink); }
+.fe-legend.is-active {
+  border-color: var(--fe-ink);
+  background-color: var(--fe-tint);
+  color: var(--fe-ink);
+}
+.dark .fe-legend { border-color: #24324A; background-color: #0F1829; color: #CBD5E1; }
+.dark .fe-legend.is-active { border-color: var(--fe-ink); background-color: var(--fe-tint); color: var(--fe-ink); }
+.fe-legend-swatch { background-color: var(--fe-ink); opacity: 0.55; }
+.fe-legend.is-active .fe-legend-swatch { opacity: 1; }
+.fe-legend:focus-visible { --tw-ring-color: var(--fe-ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .fe-facet { transition: none; }
+}
+
+/* Choose How We Work Together: thin border and soft glow in each button colour. */
+.pillar-card {
+  border-color: color-mix(in srgb, var(--pillar-colour) 55%, #FFFFFF);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 30px -18px color-mix(in srgb, var(--pillar-colour) 55%, transparent);
+  transition: box-shadow 250ms ease, border-color 250ms ease, transform 250ms ease;
+}
+.pillar-card:hover {
+  border-color: var(--pillar-colour);
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05), 0 18px 38px -16px color-mix(in srgb, var(--pillar-colour) 70%, transparent);
+}
+.dark .pillar-card {
+  border-color: color-mix(in srgb, var(--pillar-colour) 60%, #0F1829);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pillar-colour) 18%, transparent), 0 14px 34px -18px color-mix(in srgb, var(--pillar-colour) 75%, transparent);
+}
+.dark .pillar-card:hover {
+  border-color: color-mix(in srgb, var(--pillar-colour) 85%, #FFFFFF);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pillar-colour) 30%, transparent), 0 20px 42px -16px color-mix(in srgb, var(--pillar-colour) 90%, transparent);
+}

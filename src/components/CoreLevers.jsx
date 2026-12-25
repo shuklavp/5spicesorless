@@ -11,6 +11,7 @@ import { ChevronsLeftRight } from 'lucide-react';
 const ESSENTIALS = [
   {
     title: 'The Foundations',
+    tone: 'fe-c0',
     summary:
       'A company lasts because of dull things done well: unit economics, cash discipline and clear billing. These matter long before anyone looks at vanity metrics.',
     before:
@@ -22,6 +23,7 @@ const ESSENTIALS = [
   },
   {
     title: 'Plain Truth',
+    tone: 'fe-c1',
     summary:
       'Look at what customers actually do, rather than the comforting spreadsheet. Honest talk between co-founders, and in the boardroom, saves months of wasted build.',
     before:
@@ -33,6 +35,7 @@ const ESSENTIALS = [
   },
   {
     title: 'Cohesion',
+    tone: 'fe-c2',
     summary:
       'Keep the mission, the incentives and the day-to-day work pointing the same way, so people move together and office politics do not slow them down.',
     before:
@@ -44,6 +47,7 @@ const ESSENTIALS = [
   },
   {
     title: 'Calculated Risk',
+    tone: 'fe-c3',
     summary:
       'Playing not to lose is a slow way to fade. Once you have checked the downside and know the numbers, make the bold bet.',
     before:
@@ -55,6 +59,7 @@ const ESSENTIALS = [
   },
   {
     title: 'Restraint',
+    tone: 'fe-c4',
     summary:
       'Know when the work is done. Resist adding features, and leave the core of the product and your calendar uncrowded.',
     before:
@@ -404,6 +409,139 @@ function Drawing({ index, mode, idPrefix }) {
 }
 
 /* ------------------------------------------------------------------ */
+/* The Five Essentials framework mark: five keystone facets around an   */
+/* open pentagon. Same geometry as the standalone brand assets.        */
+/* ------------------------------------------------------------------ */
+
+const FACET_PATHS = [
+  'M95.78 83.27 L62.75 33.18 L177.25 33.18 L144.22 83.27 Z',
+  'M147.45 85.61 L184.88 38.72 L220.27 147.62 L162.42 131.68 Z',
+  'M161.19 135.48 L217.35 156.59 L124.72 223.89 L122 163.95 Z',
+  'M118 163.95 L115.28 223.89 L22.65 156.59 L78.81 135.48 Z',
+  'M77.58 131.68 L19.73 147.62 L55.12 38.72 L92.55 85.61 Z',
+];
+
+function FrameworkMark({ activeIndex, onSelect, size = 'lg' }) {
+  const big = size === 'lg';
+  return (
+    <div className={'fe-framework relative mx-auto ' + (big ? 'w-[340px] xl:w-[380px]' : 'w-full max-w-[330px]')} data-framework={size}>
+      <svg viewBox="0 0 240 240" className="block h-auto w-full" role="group" aria-label="The Five Essentials framework. Choose an essential.">
+        <circle cx="120" cy="120" r="114" className="fe-framework-ring" fill="none" strokeWidth="1" />
+        {FACET_PATHS.map((d, i) => {
+          const on = i === activeIndex;
+          return (
+            <path
+              key={i}
+              d={d}
+              role="button"
+              tabIndex={0}
+              aria-label={'Go to ' + ESSENTIALS[i].title}
+              aria-current={on ? 'true' : undefined}
+              data-facet={i}
+              data-facet-active={on ? 'true' : 'false'}
+              onClick={() => onSelect(i)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  onSelect(i);
+                }
+              }}
+              className={ESSENTIALS[i].tone + ' fe-facet cursor-pointer focus:outline-none ' + (on ? 'is-active' : '')}
+              strokeLinejoin="round"
+            />
+          );
+        })}
+        <text x="120" y="126" textAnchor="middle" className="fe-framework-centre" fontFamily='Fraunces, "Playfair Display", Georgia, serif' fontSize="17" fontWeight="700">
+          Simplicity
+        </text>
+      </svg>
+    </div>
+  );
+}
+
+function FrameworkLegend({ activeIndex, onSelect, className = '' }) {
+  return (
+    <ul className={'flex flex-wrap justify-center gap-x-4 gap-y-2 ' + className} aria-label="The five essentials">
+      {ESSENTIALS.map((item, i) => {
+        const on = i === activeIndex;
+        return (
+          <li key={item.title}>
+            <button
+              type="button"
+              onClick={() => onSelect(i)}
+              aria-current={on ? 'true' : undefined}
+              className={
+                item.tone +
+                ' fe-legend inline-flex items-center gap-2 rounded-full border px-3 py-1.5 font-sans text-[13px] font-semibold cursor-pointer transition-colors duration-200 motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 ' +
+                (on ? 'is-active' : '')
+              }
+            >
+              <span aria-hidden="true" className="fe-legend-swatch inline-block h-2.5 w-2.5 rounded-[2px]" />
+              {item.title}
+            </button>
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/* Small glyphs, one for each Essential. Drawn in the Essential colour. */
+
+function EssentialGlyph({ index, className = '' }) {
+  const common = {
+    viewBox: '0 0 28 28',
+    className: 'fe-glyph ' + className,
+    fill: 'none',
+    strokeWidth: 1.8,
+    strokeLinecap: 'round',
+    strokeLinejoin: 'round',
+    'aria-hidden': 'true',
+  };
+  if (index === 0) {
+    return (
+      <svg {...common}>
+        <rect x="3" y="20" width="22" height="5" rx="1" />
+        <rect x="6" y="13.5" width="16" height="5" rx="1" />
+        <rect x="9" y="7" width="10" height="5" rx="1" />
+      </svg>
+    );
+  }
+  if (index === 1) {
+    return (
+      <svg {...common}>
+        <path d="M14 3 V8" />
+        <path d="M14 8 V17" />
+        <path d="M10.5 17 H17.5 L14 24 Z" />
+        <path d="M5 8 H23" />
+      </svg>
+    );
+  }
+  if (index === 2) {
+    return (
+      <svg {...common}>
+        <circle cx="10.5" cy="14" r="6.5" />
+        <circle cx="17.5" cy="14" r="6.5" />
+      </svg>
+    );
+  }
+  if (index === 3) {
+    return (
+      <svg {...common}>
+        <path d="M4 23 H10 V17 H16 V11 H22 V5" />
+        <path d="M18.5 5 H22 V8.5" />
+      </svg>
+    );
+  }
+  return (
+    <svg {...common}>
+      <rect x="3.5" y="3.5" width="21" height="21" rx="2" strokeDasharray="2.5 2.5" opacity="0.55" />
+      <rect x="9.5" y="9.5" width="9" height="9" rx="1" />
+    </svg>
+  );
+}
+
+/* ------------------------------------------------------------------ */
 /* Before and after wipe slider                                        */
 /* ------------------------------------------------------------------ */
 
@@ -473,12 +611,13 @@ function BeforeAfterWipe({ index, idPrefix }) {
       aria-valuenow={rounded}
       aria-valuetext={rounded + '% before, ' + (100 - rounded) + '% after'}
       data-wipe={idPrefix}
+      data-tone={ESSENTIALS[index].tone}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={stopDrag}
       onPointerCancel={stopDrag}
       onKeyDown={onKeyDown}
-      className="fe-wipe relative w-full aspect-[340/220] overflow-hidden rounded-xl border border-[#DCE3EE] dark:border-[#24324A] cursor-ew-resize select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1C4094] dark:focus-visible:ring-[#9BB8F0] focus-visible:ring-offset-2"
+      className={ESSENTIALS[index].tone + ' fe-wipe relative w-full aspect-[340/220] overflow-hidden rounded-xl border border-[#DCE3EE] dark:border-[#24324A] cursor-ew-resize select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1C4094] dark:focus-visible:ring-[#9BB8F0] focus-visible:ring-offset-2'}
       style={{ touchAction: 'pan-y', userSelect: 'none', WebkitUserSelect: 'none' }}
     >
       {/* After underneath, full frame */}
@@ -542,7 +681,7 @@ function DragHint() {
 function AfterStatement({ item, className = '' }) {
   return (
     <p className={'font-serif text-[15px] sm:text-base leading-relaxed text-[#1E293B] dark:text-[#E2E8F0] ' + className}>
-      <span className="font-sans text-sm font-bold text-[#1C4094] dark:text-[#9BB8F0]">After: </span>
+      <span className="fe-accent-text font-sans text-sm font-bold">After: </span>
       {item.after}
     </p>
   );
@@ -635,6 +774,22 @@ export default function CoreLevers() {
     window.scrollTo({ top: Math.max(0, top), behavior: reduce ? 'auto' : 'smooth' });
   };
 
+  const mobileRefs = useRef([]);
+  const goToItem = (i) => {
+    const desktop = cardRefs.current[i];
+    if (desktop && desktop.offsetParent !== null) {
+      scrollToItem(i);
+      return;
+    }
+    const el = mobileRefs.current[i];
+    if (!el || typeof window === 'undefined') return;
+    activeRef.current = i;
+    setActiveIndex(i);
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const top = window.scrollY + el.getBoundingClientRect().top - 88;
+    window.scrollTo({ top: Math.max(0, top), behavior: reduce ? 'auto' : 'smooth' });
+  };
+
   const active = ESSENTIALS[activeIndex];
 
   return (
@@ -642,24 +797,34 @@ export default function CoreLevers() {
       aria-labelledby="five-essentials-heading"
       className="fe-section edge-lit-dm relative rounded-3xl bg-white dark:bg-[#0F1829] text-[#0F172A] dark:text-[#F8FAFC] border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm p-5 sm:p-10 lg:p-14"
     >
-      <div className="max-w-3xl">
-        <h2 id="five-essentials-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight leading-tight text-[#0F172A] dark:text-white">
-          The Five Essentials
-        </h2>
-        <p className="mt-4 text-base sm:text-lg text-[#475569] dark:text-slate-300 leading-relaxed">
-          Five rules I come back to in every company I work with. When you stop chasing everything, the work that matters becomes obvious.
-        </p>
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div className="lg:col-span-6">
+          <h2 id="five-essentials-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight leading-tight text-[#0F172A] dark:text-white">
+            The Five Essentials
+          </h2>
+          <p className="mt-4 text-base sm:text-lg text-[#475569] dark:text-slate-300 leading-relaxed">
+            Five rules I come back to in every company I work with. When you stop chasing everything, the work that matters becomes obvious.
+          </p>
+          <FrameworkLegend activeIndex={activeIndex} onSelect={goToItem} className="hidden lg:flex lg:justify-start mt-7" />
+        </div>
+        <div className="lg:col-span-6 flex flex-col items-center">
+          <FrameworkMark activeIndex={activeIndex} onSelect={goToItem} size="lg" />
+          <FrameworkLegend activeIndex={activeIndex} onSelect={goToItem} className="lg:hidden mt-5" />
+        </div>
       </div>
 
       {/* Desktop: sticky result panel on the left, scrolling Essentials on the right */}
       <div className="hidden lg:grid lg:grid-cols-12 gap-10 xl:gap-12 items-start mt-12">
         <div className="lg:col-span-6 lg:sticky lg:top-24" data-sticky-panel="desktop">
-          <div className="rounded-2xl border border-[#DCE3EE] dark:border-[#24324A] bg-[#F7F9FC] dark:bg-[#0C1424] p-6 xl:p-7">
+          <div className={active.tone + ' fe-panel rounded-2xl border bg-[#F7F9FC] dark:bg-[#0C1424] p-6 xl:p-7'}>
             <div className="min-h-[196px]" data-active-panel={activeIndex}>
               <h3
                 data-active-title="desktop"
-                className="font-serif text-2xl xl:text-[28px] font-bold leading-snug text-[#0F172A] dark:text-white"
+                className="flex items-center gap-3 font-serif text-2xl xl:text-[28px] font-bold leading-snug text-[#0F172A] dark:text-white"
               >
+                <span className="fe-glyph-badge inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl">
+                  <EssentialGlyph index={activeIndex} className="h-6 w-6" />
+                </span>
                 {active.title}
               </h3>
               <p className="mt-3 font-serif text-[15px] xl:text-base leading-relaxed text-[#334155] dark:text-slate-300">
@@ -684,12 +849,12 @@ export default function CoreLevers() {
                       aria-label={'Go to ' + item.title}
                       aria-current={on ? 'true' : undefined}
                       onClick={() => scrollToItem(i)}
-                      className="group flex h-6 items-center px-1 cursor-pointer focus:outline-none"
+                      className={item.tone + ' group flex h-6 items-center px-1 cursor-pointer focus:outline-none'}
                     >
                       <span
                         className={
                           'block h-2 rounded-full transition-all duration-200 motion-reduce:transition-none group-focus-visible:ring-2 group-focus-visible:ring-[#1C4094] ' +
-                          (on ? 'w-6 bg-[#1C4094] dark:bg-[#9BB8F0]' : 'w-2 bg-[#C3CEDD] dark:bg-[#3A4A66] group-hover:bg-[#8FA3C4]')
+                          (on ? 'fe-accent-bg w-6' : 'w-2 bg-[#C3CEDD] dark:bg-[#3A4A66] group-hover:bg-[#8FA3C4]')
                         }
                       />
                     </button>
@@ -724,21 +889,20 @@ export default function CoreLevers() {
                   }
                 }}
                 className={
-                  'min-h-[300px] rounded-2xl border p-6 xl:p-7 cursor-pointer transition-colors duration-200 motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1C4094] dark:focus-visible:ring-[#9BB8F0] ' +
-                  (isActive
-                    ? 'bg-white dark:bg-[#13203A] border-[#B9C8E2] dark:border-[#3B5480] shadow-sm'
-                    : 'bg-[#FBFCFD] dark:bg-[#0F1829] border-[#E6EBF2] dark:border-[#1E293B] hover:border-[#D0DAE8]')
+                  item.tone +
+                  ' fe-card min-h-[300px] rounded-2xl border p-6 xl:p-7 cursor-pointer transition-colors duration-200 motion-reduce:transition-none focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 ' +
+                  (isActive ? 'is-active bg-white dark:bg-[#13203A]' : 'bg-[#FBFCFD] dark:bg-[#0F1829]')
                 }
               >
                 <h3 className="flex items-center gap-3 font-serif text-2xl xl:text-[28px] font-bold leading-snug text-[#0F172A] dark:text-white">
+                  <span className={'fe-glyph-badge inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition-colors duration-200 ' + (isActive ? 'is-active' : '')}>
+                    <EssentialGlyph index={i} className="h-6 w-6" />
+                  </span>
+                  {item.title}
                   <span
                     aria-hidden="true"
-                    className={
-                      'inline-block h-2.5 w-2.5 shrink-0 rounded-full transition-colors duration-200 ' +
-                      (isActive ? 'bg-[#1C4094] dark:bg-[#9BB8F0]' : 'bg-[#D0DAE8] dark:bg-[#334155]')
-                    }
+                    className={'fe-accent-bg ml-auto inline-block h-2.5 w-2.5 shrink-0 rounded-full transition-opacity duration-200 ' + (isActive ? 'opacity-100' : 'opacity-0')}
                   />
-                  {item.title}
                 </h3>
                 <p className="mt-3 font-serif text-[15px] xl:text-base leading-relaxed text-[#334155] dark:text-slate-300">
                   {item.summary}
@@ -755,10 +919,18 @@ export default function CoreLevers() {
         {ESSENTIALS.map((item, i) => (
           <article
             key={item.title}
+            ref={(el) => {
+              mobileRefs.current[i] = el;
+            }}
             data-essential-mobile={item.title}
-            className="rounded-2xl border border-[#E2E8F0] dark:border-[#1E293B] bg-white dark:bg-[#0F1829] p-4 sm:p-6"
+            className={item.tone + ' fe-card is-active rounded-2xl border bg-white dark:bg-[#0F1829] p-4 sm:p-6'}
           >
-            <h3 className="font-serif text-2xl font-bold leading-snug text-[#0F172A] dark:text-white">{item.title}</h3>
+            <h3 className="flex items-center gap-3 font-serif text-2xl font-bold leading-snug text-[#0F172A] dark:text-white">
+              <span className="fe-glyph-badge is-active inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl">
+                <EssentialGlyph index={i} className="h-6 w-6" />
+              </span>
+              {item.title}
+            </h3>
             <p className="mt-3 font-serif text-[15px] leading-relaxed text-[#334155] dark:text-slate-300">{item.summary}</p>
             <BeforeStatement item={item} />
             <div className="mt-4">

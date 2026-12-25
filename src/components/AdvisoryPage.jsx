@@ -42,12 +42,12 @@ const ADVISORY_PILLARS = [
 ];
 
 const PROOF_STATS = [
-  { value: '40,000+', label: 'Installations, from a bootstrapped start' },
+  { value: '45,000+', label: 'Installations, from a bootstrapped start' },
   { value: '1.8M', label: 'Meters in the pipeline, across 2,000 apartment complexes' },
-  { value: '30+', label: 'Channel partners, carrying 60% of revenue' },
+  { value: '30+', label: 'Sales and Execution Partners, carrying 60% of revenue' },
   { value: '85%+', label: 'Customer retention' },
   { value: '$4.5M+', label: 'Raised, from Macquarie and private investors writing small cheques' },
-  { value: '160+', label: 'People, across four locations' },
+  { value: '165+', label: 'People across 4 locations' },
 ];
 
 export default function AdvisoryPage({ onNavigate }) {
@@ -178,11 +178,11 @@ export default function AdvisoryPage({ onNavigate }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-end">
             <div className="lg:col-span-7 space-y-5">
               <h2 id="proof-heading" className="font-serif text-3xl md:text-5xl font-bold tracking-tight leading-tight">
-                Zero to 40,000 installations. Then I handed it on.
+                Zero to 45,000+ installations. Then I handed it on.
               </h2>
             </div>
             <p className="lg:col-span-5 text-base text-ink-600 dark:text-[#B9CCC4] leading-relaxed">
-              I founded SmarterHomes and pioneered smart water sub-metering in India. For five years, no one else was doing it. When competitors arrived, we stayed the largest. We also introduced metering as a service, the first model of its kind. Bootstrapped first, funded later. Thirty years of building, scaling and advising have taught me one thing: complexity is a choice, and simplicity is a discipline.
+              I co-founded SmarterHomes and pioneered smart water sub-metering in India. We learned the hard way by bootstrapping the business and doing everything ourselves: hardware, firmware, software, the cloud application, manufacturing, deployment, lead generation, and sales. Thirty years of building, scaling, and running ventures have taught me one thing: complexity is easy to adopt, and simplicity is what we should choose.
             </p>
           </div>
 
@@ -201,7 +201,7 @@ export default function AdvisoryPage({ onNavigate }) {
 
           <div className="mt-10 md:mt-12 pt-8 border-t border-[#DDD3BE] dark:border-[#1F3A31] grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-14">
             <p className="lg:col-span-5 font-serif text-2xl md:text-3xl font-bold leading-snug text-berry-800 dark:text-berry-300">
-              What I built there is what I do now.
+              What I built there is <em className="italic">what I do now</em>.
             </p>
             <p className="lg:col-span-7 text-base text-ink-600 dark:text-[#B9CCC4] leading-relaxed">
               Now I work with start-up leadership teams on go-to-market, channel strategy and regional expansion across Southeast Asia, India and the Middle East.
@@ -226,17 +226,11 @@ export default function AdvisoryPage({ onNavigate }) {
               return (
                 <div
                   key={pillar.id}
-                  className="edge-lit-dm bg-white dark:bg-[#0F1829] rounded-3xl p-8 border border-[#E2E4E8] dark:border-[#1E293B] shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow group"
+                  className="pillar-card edge-lit-dm bg-white dark:bg-[#0F1829] rounded-3xl p-8 border flex flex-col justify-between group"
+                  style={{ '--pillar-colour': pillar.color }}
                 >
                   <div className="space-y-5">
-                    {/* Top Row: Pillar Number */}
-                    <div className="flex items-center justify-end">
-                      <span className="font-mono text-xs font-bold text-muted-400 tabular-nums">
-                        {pillar.number}
-                      </span>
-                    </div>
-
-                    {/* Icon & Title */}
+                    {/* Title */}
                     <div>
                       
                       <h3 className="font-serif text-xl font-bold text-ink-950 dark:text-white mb-2 leading-snug">
