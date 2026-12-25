@@ -11,6 +11,7 @@ const ADVISORY_PILLARS = [
     title: 'A Working Partner',
     focus: 'Day-to-day clarity and execution',
     path: '/advisory/fractional-operator',
+    ctaLabel: 'How Working Partner runs',
     color: '#147166',
     summary: 'Between 15 and 60 people, teams often get bogged down in status meetings and endless slide decks. I step in directly for 3 to 6 months to cut away the clutter, put simple one-page decisions in place, and keep the team focused on steady progress.',
     icon: Layers,
@@ -21,6 +22,7 @@ const ADVISORY_PILLARS = [
     title: 'Testing Ground',
     focus: 'Ground truth before capital',
     path: '/advisory/eir',
+    ctaLabel: 'How Testing Ground works',
     color: '#0369A1',
     summary: 'The most expensive mistake in business is building before validating whether customers truly care. Having built an IoT venture from scratch with Macquarie backing, I help founders and investment studios test customer demand, margins, and unit economics before committing serious capital.',
     icon: Building2,
@@ -31,6 +33,7 @@ const ADVISORY_PILLARS = [
     title: 'A Ben to Your Jules',
     focus: 'Someone to talk to when things get loud',
     path: '/advisory/ben-to-jules',
+    ctaLabel: 'How Ben to Your Jules works',
     color: '#A3434A',
     summary: "The founder's seat is often a lonely one. When the stakes are high, you need a calm, experienced friend in your corner, someone who can tell an everyday worry from a real danger and say so honestly and courteously.",
     icon: HeartHandshake,
@@ -250,10 +253,10 @@ export default function AdvisoryPage({ onNavigate }) {
                   <div className="pt-8">
                     <a
                       href={pillar.path}
-                      className="w-full py-3.5 px-6 rounded-full text-white text-xs font-mono tracking-widest uppercase transition-all shadow-md flex items-center justify-center gap-2 group-hover:opacity-95"
+                      className="w-full py-3.5 px-6 rounded-full text-white text-xs font-mono tracking-wide uppercase transition-all shadow-md flex items-center justify-center gap-2 group-hover:opacity-95"
                       style={{ backgroundColor: pillar.color }}
                     >
-                      KNOW MORE
+                      {pillar.ctaLabel}
                       <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                     </a>
                   </div>
