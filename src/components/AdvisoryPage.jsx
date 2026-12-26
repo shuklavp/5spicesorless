@@ -10,7 +10,6 @@ const ADVISORY_PILLARS = [
     id: 'operator',
     number: '01',
     title: 'A Working Partner',
-    focus: 'Day-to-day clarity and execution',
     path: '/advisory/fractional-operator/',
     ctaLabel: 'How Working Partner runs',
     color: '#147166',
@@ -21,7 +20,6 @@ const ADVISORY_PILLARS = [
     id: 'eir',
     number: '02',
     title: 'Testing Ground',
-    focus: 'Ground truth before capital',
     path: '/advisory/eir/',
     ctaLabel: 'How Testing Ground works',
     color: '#0369A1',
@@ -32,7 +30,6 @@ const ADVISORY_PILLARS = [
     id: 'confidant',
     number: '03',
     title: 'A Ben to Your Jules',
-    focus: 'Someone to talk to when things get loud',
     path: '/advisory/ben-to-jules/',
     ctaLabel: 'How Ben to Your Jules works',
     color: '#A3434A',
@@ -190,7 +187,7 @@ export default function AdvisoryPage({ onNavigate }) {
             <dl className="mt-10 md:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px rounded-2xl overflow-hidden bg-slate-200/90 dark:bg-slate-700/60 border border-slate-200/90 dark:border-slate-700/60">
               {PROOF_STATS.map((stat) => (
                 <div key={stat.label} className="flex flex-row-reverse items-center justify-end gap-4 sm:flex-col-reverse sm:items-stretch sm:gap-2 bg-white/80 dark:bg-[#0B1324]/85 p-5 md:p-7">
-                  <dt className="flex-1 sm:flex-none text-[11px] md:text-xs font-mono uppercase tracking-wider text-[#475569] dark:text-[#94A3B8] leading-snug">
+                  <dt className="flex-1 sm:flex-none text-sm md:text-xs font-mono uppercase tracking-wider text-[#475569] dark:text-[#94A3B8] leading-snug">
                     {stat.label}
                   </dt>
                   <dd className="w-32 shrink-0 sm:w-auto font-serif text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-[#146B53] dark:text-[#6FD3B3] leading-none [font-variant-numeric:lining-nums_tabular-nums]">
@@ -238,9 +235,6 @@ export default function AdvisoryPage({ onNavigate }) {
                       <h3 className="font-serif text-xl font-bold text-ink-950 dark:text-white mb-2 leading-snug">
                         {pillar.title}
                       </h3>
-                      <p className="text-xs font-mono text-[#64748B] dark:text-[#94A3B8] uppercase tracking-wider">
-                        {pillar.focus}
-                      </p>
                     </div>
 
                     {/* Summary */}
@@ -280,9 +274,6 @@ export default function AdvisoryPage({ onNavigate }) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="edge-lit-dm bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
               <div>
-                <span className="text-[11px] font-mono text-[#A3434A] dark:text-berry-400 font-bold block mb-3 uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#BC5259]/10 dark:bg-berry-950/50 border border-[#BC5259]/20 w-fit">
-                  NO SLIDE DECKS
-                </span>
                 <h3 className="font-serif text-lg font-bold mb-3 leading-snug">
                   Pitch Deck Decorators &amp; Buzzword Polishers
                 </h3>
@@ -294,9 +285,6 @@ export default function AdvisoryPage({ onNavigate }) {
 
             <div className="edge-lit-dm bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
               <div>
-                <span className="text-[11px] font-mono text-[#A3434A] dark:text-berry-400 font-bold block mb-3 uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#BC5259]/10 dark:bg-berry-950/50 border border-[#BC5259]/20 w-fit">
-                  NO MEETING CULTURES
-                </span>
                 <h3 className="font-serif text-lg font-bold mb-3 leading-snug">
                   Meeting-First Cultures Equating Motion With Progress
                 </h3>
@@ -308,9 +296,6 @@ export default function AdvisoryPage({ onNavigate }) {
 
             <div className="edge-lit-dm bg-[#FAF8F5] dark:bg-[#1C1618] text-ink-950 dark:text-white rounded-2xl p-7 shadow-sm border border-white/20 flex flex-col justify-between">
               <div>
-                <span className="text-[11px] font-mono text-[#A3434A] dark:text-berry-400 font-bold block mb-3 uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#BC5259]/10 dark:bg-berry-950/50 border border-[#BC5259]/20 w-fit">
-                  NO YES-MEN
-                </span>
                 <h3 className="font-serif text-lg font-bold mb-3 leading-snug">
                   Leaders Looking for an Agreeable Echo Chamber
                 </h3>
@@ -331,7 +316,7 @@ export default function AdvisoryPage({ onNavigate }) {
               </h2>
               <p className="text-[15px] md:text-base text-[#475569] dark:text-[#CBD5E1] leading-relaxed">
                 The free Founder Starter Checklist and my paid operating toolkits now have a home on the{' '}
-                <a href="/resources/" className="font-medium text-[#A3124C] dark:text-[#E93B86] underline decoration-berry-600/50 underline-offset-4 hover:decoration-current">
+                <a href="/resources/" className="font-medium text-[#A3124C] dark:text-[#F472B6] underline decoration-berry-600/50 underline-offset-4 hover:decoration-current">
                   Resources page
                 </a>
                 . Start with the checklist, and get in touch if you would like to go further.
@@ -434,9 +419,9 @@ export default function AdvisoryPage({ onNavigate }) {
                       onChange={(e) => setFormData({ ...formData, advisoryMode: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                     >
-                      <option value="The Fractional Operator">01 / The Fractional Operator</option>
-                      <option value="Entrepreneur in Residence (EIR)">02 / Entrepreneur in Residence (EIR)</option>
-                      <option value="A Ben to Your Jules (Founder Confidant)">03 / A Ben to Your Jules (Founder Confidant)</option>
+                      <option value="The Fractional Operator">The Fractional Operator</option>
+                      <option value="Entrepreneur in Residence (EIR)">Entrepreneur in Residence (EIR)</option>
+                      <option value="A Ben to Your Jules (Founder Confidant)">A Ben to Your Jules (Founder Confidant)</option>
                     </select>
                   </div>
                 </div>
@@ -499,7 +484,7 @@ export default function AdvisoryPage({ onNavigate }) {
                   disabled={isSubmitting}
                   className="w-full py-4 rounded-xl bg-[#BC5259] hover:bg-[#a6454c] text-white font-mono text-xs tracking-widest uppercase transition-all shadow-lg flex items-center justify-center gap-2 group"
                 >
-                  {isSubmitting ? 'Sending Enquiry...' : 'Submit Confidential Enquiry'}
+                  {isSubmitting ? 'Sending Enquiry...' : 'Request a Conversation'}
                   <Send className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </button>
               </form>
@@ -509,9 +494,6 @@ export default function AdvisoryPage({ onNavigate }) {
         {/* Authentic Advisory Page Footer Callout Banner */}
         <div className="edge-lit mt-20 p-8 sm:p-14 rounded-3xl bg-[#180F13] border border-[#3A1E29] shadow-2xl overflow-hidden relative text-white flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="relative z-10 max-w-xl space-y-4">
-            <div className="flex items-center gap-2 text-xs font-mono tracking-widest font-bold text-rose-400 uppercase">
-              <span>ON OPERATIONAL PERSPECTIVE</span>
-            </div>
             <blockquote className="font-serif not-italic text-2xl sm:text-3xl font-bold leading-snug text-white">
               &quot;In boardroom storms and founder bottlenecks, what helps most is not a clever slide deck. It is an experienced, calm voice that refuses to panic.&quot;
             </blockquote>

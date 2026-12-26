@@ -3,7 +3,7 @@ import { ChevronsLeftRight } from 'lucide-react';
 
 // The Five Essentials on /advisory/.
 // Desktop: the five Essentials scroll on the right. Each one names the Before
-// situation. The sticky panel on the left shows the active Essential, what
+// situation. The sticky panel on the left shows what
 // changes with advisory, the After result, and a photo-editor style wipe
 // slider that shows the Before and After drawings side by side.
 // Mobile and tablet: one self-contained card per Essential.
@@ -891,15 +891,19 @@ export default function CoreLevers() {
         <div className="lg:col-span-6 lg:sticky lg:top-24" data-sticky-panel="desktop">
           <div className={active.tone + ' fe-panel rounded-2xl border bg-[#F7F9FC] dark:bg-[#0C1424] p-6 xl:p-7'}>
             <div className="min-h-[196px]" data-active-panel={activeIndex}>
-              <h3
+              {/* The Essential's name stays once, on the active card to the right.
+                  This panel shows what changes with advisory, so its header is a
+                  quiet contextual label rather than a repeat of the name. */}
+              <p
                 data-active-title="desktop"
-                className="flex items-center gap-3 font-serif text-2xl xl:text-[28px] font-bold leading-snug text-[#0F172A] dark:text-white"
+                className="fe-accent-text flex items-center gap-3 font-sans text-sm font-bold tracking-wide"
               >
                 <span className="fe-glyph-badge inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl">
                   <EssentialGlyph index={activeIndex} className="h-6 w-6" />
                 </span>
-                {active.title}
-              </h3>
+                <span>With advisory</span>
+                <span className="sr-only">{': ' + active.title}</span>
+              </p>
               <p className="mt-3 font-serif text-[15px] xl:text-base leading-relaxed text-[#334155] dark:text-slate-300">
                 {active.effect}
               </p>
