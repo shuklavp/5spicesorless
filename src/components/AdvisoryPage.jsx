@@ -419,9 +419,9 @@ export default function AdvisoryPage({ onNavigate }) {
                       onChange={(e) => setFormData({ ...formData, advisoryMode: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                     >
-                      <option value="The Fractional Operator">The Fractional Operator</option>
-                      <option value="Entrepreneur in Residence (EIR)">Entrepreneur in Residence (EIR)</option>
-                      <option value="A Ben to Your Jules (Founder Confidant)">A Ben to Your Jules (Founder Confidant)</option>
+                      <option value="A Working Partner">A Working Partner</option>
+                      <option value="Testing Ground">Testing Ground</option>
+                      <option value="A Ben to Your Jules">A Ben to Your Jules</option>
                     </select>
                   </div>
                 </div>
