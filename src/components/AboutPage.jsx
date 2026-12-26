@@ -76,7 +76,7 @@ export default function AboutPage({ onNavigate }) {
               <li className="flex items-start gap-3">
                 <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
                 <span>
-                  <strong className="font-semibold text-ink-900 dark:text-white">Ground Truth:</strong>{' '}
+                  <strong className="font-semibold text-ink-900 dark:text-white">Plain Truth:</strong>{' '}
                   Knowing when to stop. Face what is really happening early, and resist the urge to over-tinker, over-process, or micromanage people until they quietly resent it.
                 </span>
               </li>

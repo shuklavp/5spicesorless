@@ -18,14 +18,18 @@ const DESKS = [
     ],
     cadence: 'EVERY TWO WEEKS',
     cta: 'The Life Desk',
-    cardBg: 'bg-gradient-to-b from-[#0F3822] via-[#0B2A1A] to-[#071D12]',
-    border: 'border-[#1E5E3A]/60 hover:border-emerald-400',
-    watermarkColor: 'text-emerald-400/15',
-    kickerColor: 'text-emerald-400',
-    titleColor: 'text-white',
-    bodyColor: 'text-emerald-100/80',
-    bulletColor: 'text-emerald-400',
-    arrowBg: 'bg-emerald-500 hover:bg-emerald-400 text-emerald-950',
+    cardBg: 'bg-[#EDF6F0] dark:bg-gradient-to-b dark:from-[#0F3822] dark:via-[#0B2A1A] dark:to-[#071D12]',
+    border: 'border-[#BFDCCB] hover:border-[#1F7A4D] dark:border-[#1E5E3A]/60 dark:hover:border-emerald-400',
+    watermarkColor: 'text-[#1F7A4D]/10 dark:text-emerald-400/15',
+    kickerColor: 'text-[#14603C] dark:text-emerald-400',
+    titleColor: 'text-[#0F172A] dark:text-white',
+    bodyColor: 'text-[#334155] dark:text-emerald-100/80',
+    bulletColor: 'text-[#1F7A4D] dark:text-emerald-400',
+    ruleColor: 'border-[#C9E2D3] dark:border-white/10',
+    dotColor: 'bg-[#1F7A4D]/50 dark:bg-white/40',
+    cadenceColor: 'text-[#3F5249] dark:text-white/70',
+    iconColor: 'text-[#1F7A4D] dark:text-white',
+    arrowBg: 'bg-[#1F7A4D] hover:bg-[#186339] text-white dark:bg-emerald-500 dark:hover:bg-emerald-400 dark:text-emerald-950',
     icon: BookOpen,
   },
   {
@@ -43,14 +47,18 @@ const DESKS = [
     ],
     cadence: 'FORTNIGHTLY RECIPE',
     cta: 'The Food Desk',
-    cardBg: 'bg-gradient-to-b from-[#221611] via-[#170E0A] to-[#0D0705]',
-    border: 'border-[#4A2E1F] hover:border-amber-500/80',
-    watermarkColor: 'text-amber-500/10',
-    kickerColor: 'text-amber-400',
-    titleColor: 'text-white',
-    bodyColor: 'text-amber-100/80',
-    bulletColor: 'text-amber-400',
-    arrowBg: 'bg-amber-500 hover:bg-amber-400 text-stone-950',
+    cardBg: 'bg-[#FBF3E4] dark:bg-gradient-to-b dark:from-[#221611] dark:via-[#170E0A] dark:to-[#0D0705]',
+    border: 'border-[#E8D3AE] hover:border-[#B45309] dark:border-[#4A2E1F] dark:hover:border-amber-500/80',
+    watermarkColor: 'text-[#B45309]/10 dark:text-amber-500/10',
+    kickerColor: 'text-[#8A4B08] dark:text-amber-400',
+    titleColor: 'text-[#0F172A] dark:text-white',
+    bodyColor: 'text-[#3F3A33] dark:text-amber-100/80',
+    bulletColor: 'text-[#B45309] dark:text-amber-400',
+    ruleColor: 'border-[#EBD9BA] dark:border-white/10',
+    dotColor: 'bg-[#B45309]/50 dark:bg-white/40',
+    cadenceColor: 'text-[#5A4A36] dark:text-white/70',
+    iconColor: 'text-[#B45309] dark:text-white',
+    arrowBg: 'bg-[#B45309] hover:bg-[#92400E] text-white dark:bg-amber-500 dark:hover:bg-amber-400 dark:text-stone-950',
     icon: UtensilsCrossed,
   },
   {
@@ -68,14 +76,18 @@ const DESKS = [
     ],
     cadence: 'WEEKLY NOTE ON SUNDAY',
     cta: 'The Work Desk',
-    cardBg: 'bg-gradient-to-b from-[#132238] via-[#0D1829] to-[#070D17]',
-    border: 'border-[#223B61]/60 hover:border-cyan-400',
-    watermarkColor: 'text-cyan-400/15',
-    kickerColor: 'text-cyan-400',
-    titleColor: 'text-white',
-    bodyColor: 'text-slate-300',
-    bulletColor: 'text-cyan-400',
-    arrowBg: 'bg-cyan-500 hover:bg-cyan-400 text-slate-950',
+    cardBg: 'bg-[#EAF1FA] dark:bg-gradient-to-b dark:from-[#132238] dark:via-[#0D1829] dark:to-[#070D17]',
+    border: 'border-[#C3D5EC] hover:border-[#1D5FA8] dark:border-[#223B61]/60 dark:hover:border-cyan-400',
+    watermarkColor: 'text-[#1D5FA8]/10 dark:text-cyan-400/15',
+    kickerColor: 'text-[#174E8C] dark:text-cyan-400',
+    titleColor: 'text-[#0F172A] dark:text-white',
+    bodyColor: 'text-[#334155] dark:text-slate-300',
+    bulletColor: 'text-[#1D5FA8] dark:text-cyan-400',
+    ruleColor: 'border-[#CBDCF0] dark:border-white/10',
+    dotColor: 'bg-[#1D5FA8]/50 dark:bg-white/40',
+    cadenceColor: 'text-[#3B4A60] dark:text-white/70',
+    iconColor: 'text-[#1D5FA8] dark:text-white',
+    arrowBg: 'bg-[#1D5FA8] hover:bg-[#174E8C] text-white dark:bg-cyan-500 dark:hover:bg-cyan-400 dark:text-slate-950',
     icon: Briefcase,
   },
 ];
@@ -143,8 +155,8 @@ export default function ValueProps({ onNavigate }) {
                 id={item.id}
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
-                className={`relative rounded-[2rem] p-8 ${item.cardBg} ${item.border} border shadow-xl transition-all duration-500 flex flex-col justify-between overflow-hidden cursor-default ${
-                  isHovered ? '-translate-y-2 shadow-2xl scale-[1.01]' : ''
+                className={`relative rounded-[2rem] p-8 ${item.cardBg} ${item.border} border shadow-sm dark:shadow-xl transition-all duration-500 flex flex-col justify-between overflow-hidden cursor-default ${
+                  isHovered ? '-translate-y-2 shadow-lg dark:shadow-2xl scale-[1.01]' : ''
                 }`}
               >
                 {/* Large Background Watermark Number */}
@@ -159,7 +171,7 @@ export default function ValueProps({ onNavigate }) {
                 <div className="relative z-10">
                   {/* Top Bar: Icon */}
                   <div className="flex items-center justify-end mb-4">
-                    <Icon className="w-5 h-5 opacity-60 text-white" />
+                    <Icon className={`w-5 h-5 opacity-70 ${item.iconColor}`} />
                   </div>
 
                   {/* Desk Title */}
@@ -173,9 +185,9 @@ export default function ValueProps({ onNavigate }) {
                   </p>
 
                   {/* What to Expect Checklist */}
-                  <div className="pt-5 border-t border-white/10 space-y-2.5 mb-8">
+                  <div className={`pt-5 border-t ${item.ruleColor} space-y-2.5 mb-8`}>
                     {item.expectations.map((exp, i) => (
-                      <div key={i} className="flex items-start gap-2.5 text-sm text-white/90 font-normal">
+                      <div key={i} className="flex items-start gap-2.5 text-sm text-[#1E293B] dark:text-white/90 font-normal">
                         <span className={`${item.bulletColor} font-bold shrink-0 mt-0.5`}>•</span>
                         <span className="leading-relaxed">{exp}</span>
                       </div>
@@ -184,15 +196,15 @@ export default function ValueProps({ onNavigate }) {
                 </div>
 
                 {/* Card Footer */}
-                <div className="relative z-10 pt-5 border-t border-white/10 mt-auto flex items-center justify-between">
+                <div className={`relative z-10 pt-5 border-t ${item.ruleColor} mt-auto flex items-center justify-between`}>
                   <div>
                     <div className="flex items-center gap-1.5 mb-1">
                       <span className={`text-[11px] font-mono font-bold tracking-wider uppercase ${item.kickerColor}`}>
                         {item.kicker}
                       </span>
-                      <span className="w-1.5 h-1.5 rounded-full bg-white/40" />
+                      <span className={`w-1.5 h-1.5 rounded-full ${item.dotColor}`} />
                     </div>
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-white/70 block">
+                    <span className={`text-[10px] font-mono uppercase tracking-widest ${item.cadenceColor} block`}>
                       {item.cadence}
                     </span>
                   </div>

@@ -388,7 +388,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
                 disabled={submitStatus === "submitting"}
                 className="w-full py-4 rounded-xl bg-[#5B3DF5] hover:bg-[#482ee0] text-white font-mono text-xs uppercase tracking-widest font-bold transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
               >
-                <span>{submitStatus === "submitting" ? "Submitting..." : "Submit Confidential Enquiry"}</span>
+                <span>{submitStatus === "submitting" ? "Sending..." : "Request a Conversation"}</span>
                 <Send className="w-4 h-4" />
               </button>
             </form>

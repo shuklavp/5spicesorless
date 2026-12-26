@@ -191,7 +191,7 @@ export default function Letterbox() {
               {/* Step 1: Category Selector */}
               <div>
                 <label className="block text-xs font-mono uppercase tracking-wider text-ink-700 dark:text-ink-200 font-bold mb-3">
-                  01 / Select Desk Topic
+                  Select Desk Topic
                 </label>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   {CATEGORIES.map((cat) => {
@@ -228,7 +228,7 @@ export default function Letterbox() {
               {/* Step 2: The Question */}
               <div>
                 <label className="block text-xs font-mono uppercase tracking-wider text-ink-700 dark:text-ink-200 font-bold mb-2">
-                  02 / Your Letter or Bottleneck *
+                  Your Letter or Bottleneck *
                 </label>
                 <textarea
                   required
@@ -244,7 +244,7 @@ export default function Letterbox() {
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
                   <label className="text-xs font-mono uppercase tracking-wider text-ink-700 dark:text-ink-200 font-bold">
-                    03 / Sign Off
+                    Sign Off
                   </label>
                   <label className="flex items-center gap-2 cursor-pointer select-none">
                     <input

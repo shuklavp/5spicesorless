@@ -26,10 +26,10 @@ export default function Footer() {
               }} 
             />
           </a>
-          <p className="text-xs sm:text-sm text-slate-400 font-light max-w-sm leading-relaxed">
+          <p className="text-sm text-slate-400 font-light max-w-sm leading-relaxed">
             Observations on building companies, Awadhi kitchens, and living with patience. Published by Vivek Shukla from Kuala Lumpur.
           </p>
-          <div className="text-[11px] font-mono text-slate-400 pt-2 flex items-center gap-3">
+          <div className="text-sm sm:text-[11px] font-mono text-slate-400 pt-2 flex items-center gap-3">
             <span>© {new Date().getFullYear()} 5 Spices or Less. All rights reserved.</span>
             <span>•</span>
             <a href="/terms/" className="hover:text-white transition-colors underline underline-offset-4">
