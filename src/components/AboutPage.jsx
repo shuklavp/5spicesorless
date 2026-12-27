@@ -40,68 +40,32 @@ export default function AboutPage({ onNavigate }) {
               </p>
             </div>
 
-            {/* Right Column: 1.5x Scaled Linework Image Stage */}
-            <div className="lg:col-span-6 flex justify-center lg:justify-end select-none lg:-mr-8 xl:-mr-14">
-              <div className="w-full max-w-xl sm:max-w-2xl lg:max-w-none">
-                <Img eager sizes="(min-width: 1024px) 50vw, 100vw"
-                  src="/genesis-kitchen-charcoal.png"
-                  alt="Minimalist charcoal sketch of two men talking in a kitchen beside a steaming kadhai and five spice bowls"
-                  className="w-full h-auto object-contain scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right"
-                />
+            {/* Right Column: Kitchen sketch with a compact Five Rules blurb beneath it */}
+            <div className="lg:col-span-6 flex flex-col justify-center lg:-mr-8 xl:-mr-14">
+              <div className="flex justify-center lg:justify-end select-none">
+                <div className="w-full max-w-xl sm:max-w-2xl lg:max-w-none">
+                  <Img eager sizes="(min-width: 1024px) 50vw, 100vw"
+                    src="/genesis-kitchen-charcoal.png"
+                    alt="Minimalist charcoal sketch of two men talking in a kitchen beside a steaming kadhai and five spice bowls"
+                    className="w-full h-auto object-contain scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right"
+                  />
+                </div>
+              </div>
+
+              <div data-rules-blurb className="mt-6 lg:mt-7 pt-5 border-t border-[#B9C7D6]">
+                <h3 className="font-serif text-lg sm:text-xl font-bold tracking-tight text-[#0F172A] mb-3">
+                  Five rules for work and life
+                </h3>
+                <ul className="space-y-1.5 text-[15px] sm:text-base text-[#273449] leading-snug">
+                  <li><strong className="font-semibold text-[#0F172A]">The Foundation:</strong> Get the basics right, and the rest holds.</li>
+                  <li><strong className="font-semibold text-[#0F172A]">Plain Truth:</strong> Face what is really happening, and know when to stop.</li>
+                  <li><strong className="font-semibold text-[#0F172A]">Cohesion:</strong> Talk plainly, and stay together through rough weather.</li>
+                  <li><strong className="font-semibold text-[#0F172A]">Calculated Risk:</strong> Have the courage to act when the stakes are real.</li>
+                  <li><strong className="font-semibold text-[#0F172A]">Restraint:</strong> Know when your part is finished, and step back with dignity.</li>
+                </ul>
               </div>
             </div>
 
-          </div>
-        </div>
-
-        {/* Five Operational Ground Truths for Work & Life (Positioned between Genesis and Personal Story) */}
-        <div className="edge-lit-dm rounded-3xl p-8 sm:p-10 lg:p-12 bg-[#FAF8F5] dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder shadow-lg relative mb-16 transition-colors duration-300">
-          <div className="max-w-3xl space-y-6">
-            {/* Header */}
-            <div>
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#0C1427] dark:text-white">
-                Five Simple Rules for Work and Life
-              </h2>
-            </div>
-
-            {/* Five Levers Bullet Points */}
-            <ul className="space-y-4 text-sm sm:text-base text-ink-800 dark:text-ink-200 font-light leading-relaxed">
-              <li className="flex items-start gap-3">
-                <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
-                <span>
-                  <strong className="font-semibold text-ink-900 dark:text-white">The Foundation:</strong>{' '}
-                  Patience with the basics. Whether you are building a company or looking after a relationship, get the basics right without cutting corners, and the rest holds.
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
-                <span>
-                  <strong className="font-semibold text-ink-900 dark:text-white">Plain Truth:</strong>{' '}
-                  Knowing when to stop. Face what is really happening early, and resist the urge to over-tinker, over-process, or micromanage people until they quietly resent it.
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
-                <span>
-                  <strong className="font-semibold text-ink-900 dark:text-white">Cohesion:</strong>{' '}
-                  Talking to each other plainly and consistently. It softens disagreements, forgives human slips, and keeps partners together in rough weather.
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
-                <span>
-                  <strong className="font-semibold text-ink-900 dark:text-white">Calculated Risk:</strong>{' '}
-                  Courage when the stakes are real. Playing not to lose is the quietest route to failure, in business and in personal life.
-                </span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-berry-700 dark:text-berry-400 font-bold text-lg leading-none mt-0.5">•</span>
-                <span>
-                  <strong className="font-semibold text-ink-900 dark:text-white">Restraint:</strong>{' '}
-                  Knowing when your part is finished. Step back with dignity, protect your team, and put reputation, character and honour over ego at every finish line.
-                </span>
-              </li>
-            </ul>
           </div>
         </div>
 
