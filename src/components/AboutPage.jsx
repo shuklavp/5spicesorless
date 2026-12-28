@@ -12,11 +12,11 @@ export default function AboutPage({ onNavigate }) {
         
 
                 {/* The Genesis of Five Spices or Less Feature Block */}
-        <div className="rounded-3xl p-8 sm:p-12 lg:p-16 bg-[#E5EBF1] dark:bg-[#DCE4EC] border border-[#CBD6E2] dark:border-[#C3CFDC] shadow-lg relative overflow-hidden mb-16 transition-colors duration-300">
+        <div className="rounded-3xl p-8 sm:p-12 lg:p-16 edge-lit-dm bg-[#E5EBF1] dark:bg-[#0F1829] border border-[#CBD6E2] dark:border-slate-800/80 shadow-lg relative overflow-hidden mb-16 transition-colors duration-300">
           
           {/* Block Header */}
           <div className="relative z-10 max-w-4xl mb-12">
-            <h2 className="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#0F172A] leading-[1.2] tracking-tight">
+            <h2 className="font-serif text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#0F172A] dark:text-[#E8EDF5] leading-[1.2] tracking-tight">
               &ldquo;Startups become confusing because they refuse to stop doing everything. A dish can be very good with five spices. A company can be built on a few plain truths too.&rdquo;
             </h2>
           </div>
@@ -25,7 +25,7 @@ export default function AboutPage({ onNavigate }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
             
             {/* Left Column: Narrative */}
-            <div className="lg:col-span-6 space-y-5 text-sm sm:text-base lg:text-lg text-[#273449] font-normal leading-relaxed">
+            <div className="lg:col-span-6 space-y-5 text-sm sm:text-base lg:text-lg text-[#273449] dark:text-slate-300 font-normal leading-relaxed">
               <p>
                 During my SmarterHomes years, I invited a retired Indian Army Colonel over for dinner. I cooked black pepper chicken in pure desi ghee. The whole curry used just five spices: freshly crushed black pepper, salt, a pinch of turmeric, black cardamom, and whole star anise. Nothing else.
               </p>
@@ -47,21 +47,27 @@ export default function AboutPage({ onNavigate }) {
                   <Img eager sizes="(min-width: 1024px) 50vw, 100vw"
                     src="/genesis-kitchen-charcoal.png"
                     alt="Minimalist charcoal sketch of two men talking in a kitchen beside a steaming kadhai and five spice bowls"
-                    className="w-full h-auto object-contain scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right"
+                    className="w-full h-auto object-contain scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right dark:hidden"
+                  />
+                  {/* Dark mode: borderless silver-slate engraving that blends into the navy card */}
+                  <Img eager sizes="(min-width: 1024px) 50vw, 100vw"
+                    src="/genesis-kitchen-dark.png"
+                    alt="Minimalist charcoal sketch of two men talking in a kitchen beside a steaming kadhai and five spice bowls"
+                    className="w-full h-auto object-contain scale-105 sm:scale-110 lg:scale-120 origin-center lg:origin-right hidden dark:block"
                   />
                 </div>
               </div>
 
-              <div data-rules-blurb className="mt-6 lg:mt-7 pt-5 border-t border-[#B9C7D6]">
-                <h3 className="font-serif text-lg sm:text-xl font-bold tracking-tight text-[#0F172A] mb-3">
+              <div data-rules-blurb className="mt-6 lg:mt-7 pt-5 border-t border-[#B9C7D6] dark:border-slate-700/80">
+                <h3 className="font-serif text-lg sm:text-xl font-bold tracking-tight text-[#0F172A] dark:text-[#E8EDF5] mb-3">
                   Five rules for work and life
                 </h3>
-                <ul className="space-y-1.5 text-[15px] sm:text-base text-[#273449] leading-snug">
-                  <li><strong className="font-semibold text-[#0F172A]">The Foundation:</strong> Get the basics right, and the rest holds.</li>
-                  <li><strong className="font-semibold text-[#0F172A]">Plain Truth:</strong> Face what is really happening, and know when to stop.</li>
-                  <li><strong className="font-semibold text-[#0F172A]">Cohesion:</strong> Talk plainly, and stay together through rough weather.</li>
-                  <li><strong className="font-semibold text-[#0F172A]">Calculated Risk:</strong> Have the courage to act when the stakes are real.</li>
-                  <li><strong className="font-semibold text-[#0F172A]">Restraint:</strong> Know when your part is finished, and step back with dignity.</li>
+                <ul className="space-y-1.5 text-[15px] sm:text-base text-[#273449] dark:text-slate-300 leading-snug">
+                  <li><strong className="font-semibold text-[#0F172A] dark:text-[#E8EDF5]">The Foundation:</strong> Get the basics right, and the rest holds.</li>
+                  <li><strong className="font-semibold text-[#0F172A] dark:text-[#E8EDF5]">Plain Truth:</strong> Face what is really happening, and know when to stop.</li>
+                  <li><strong className="font-semibold text-[#0F172A] dark:text-[#E8EDF5]">Cohesion:</strong> Talk plainly, and stay together through rough weather.</li>
+                  <li><strong className="font-semibold text-[#0F172A] dark:text-[#E8EDF5]">Calculated Risk:</strong> Have the courage to act when the stakes are real.</li>
+                  <li><strong className="font-semibold text-[#0F172A] dark:text-[#E8EDF5]">Restraint:</strong> Know when your part is finished, and step back with dignity.</li>
                 </ul>
               </div>
             </div>
@@ -81,9 +87,9 @@ export default function AboutPage({ onNavigate }) {
           
           {/* Left Column: Portrait Frame & Quick Markers */}
           <div className="lg:col-span-5 space-y-4">
-            <div className="relative rounded-3xl overflow-hidden bg-canvas-subtle border-2 border-canvas-border shadow-xl p-4 group">
+            <div className="relative rounded-3xl overflow-hidden bg-canvas-subtle dark:bg-[#E4E9F0] border-2 border-canvas-border dark:border-slate-600/60 shadow-xl p-4 group">
               {/* Image / Sketch Container */}
-              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-white flex items-center justify-center border border-canvas-border">
+              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-white dark:bg-[#E4E9F0] flex items-center justify-center border border-canvas-border">
                 {portraitError ? (
                   <div className="text-center p-8 space-y-4">
                     <div className="w-20 h-20 mx-auto rounded-2xl bg-berry-50 border border-berry-200 flex items-center justify-center text-berry-700 shadow-sm">
@@ -106,7 +112,7 @@ export default function AboutPage({ onNavigate }) {
                     src="/profile-sketch-charcoal.png"
                     alt="Vivek Shukla"
                     onError={() => setPortraitError(true)}
-                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 dark:brightness-90"
                   />
                 )}
               </div>

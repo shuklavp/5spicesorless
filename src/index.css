@@ -453,7 +453,7 @@
     backdrop-filter: none;
   }
   .dark .mobile-menu {
-    background-color: #080D18;
+    background-color: #162238;
   }
 }
 
@@ -762,4 +762,21 @@
 }
 .dark .advisory-hero-merged {
   background: linear-gradient(180deg, #0B1220 0%, #0E1729 52%, #111C31 100%);
+}
+
+/* Dark-mode typography: soften pure white headline ink to about 90% off-white
+   so headings sit calmly beside the #CBD5E1 body copy, and step heavy
+   font-black headings one weight lighter to reduce halation on dark grounds. */
+html.dark .dark\:text-white {
+  color: #E8EDF5;
+}
+html.dark .font-black {
+  font-weight: 800;
+}
+
+/* Dark-mode photographs and document previews: dim bright white areas gently
+   so they do not glare. Line sketches use their own silver-slate dark assets
+   instead and are never dimmed this way. */
+.dark .dm-photo-dim {
+  filter: brightness(0.84) contrast(1.04);
 }

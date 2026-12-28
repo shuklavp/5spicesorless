@@ -233,6 +233,24 @@
       }
     ]
   },
+  "/genesis-kitchen-dark.png": {
+    "width": 1376,
+    "height": 768,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/optimized/genesis-kitchen-dark.8862f5b1.480w.webp"
+      },
+      {
+        "w": 800,
+        "src": "/optimized/genesis-kitchen-dark.8862f5b1.800w.webp"
+      },
+      {
+        "w": 1376,
+        "src": "/optimized/genesis-kitchen-dark.8862f5b1.1376w.webp"
+      }
+    ]
+  },
   "/illustrations/advisory-study-dark.png": {
     "width": 1200,
     "height": 896,

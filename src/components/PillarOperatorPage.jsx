@@ -68,7 +68,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
   };
 
   return (
-    <div className="min-h-dvh bg-[#FAF8F5] text-[#1A1A1A] font-sans selection:bg-[#E11D74]/20 selection:text-[#111111]">
+    <div className="min-h-dvh bg-[#FAF8F5] dark:bg-[#080D18] text-[#1A1A1A] dark:text-[#E8EDF5] font-sans selection:bg-[#E11D74]/20 selection:text-[#111111]">
       
       {/* ========================================================================= */}
       {/* 1. ATMOSPHERIC ARCHITECTURAL BANNER (MIDNIGHT SLATE & STUDY SKETCH)     */}
@@ -123,10 +123,10 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
           
           {/* Left Column: Context */}
           <div className="md:col-span-6">
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5] mb-6 leading-snug">
               Why scale breaks execution speed.
             </h2>
-            <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
+            <div className="font-serif text-lg text-[#2B2927] dark:text-slate-200 leading-relaxed space-y-4">
               <p>
                 Between 15 and 60 people, the informal way of talking that worked at seed stage stops working. In its place comes paperwork and meetings: weekly syncs that could have been single-page memos, status updates designed to impress rather than inform, and founders spending forty hours a week getting teams to agree rather than building product.
               </p>
@@ -137,11 +137,11 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
           </div>
 
           {/* Right Column: Philosophy */}
-          <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] md:pl-12">
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
+          <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] dark:md:border-slate-800 md:pl-12">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5] mb-6 leading-snug">
               Subtraction over addition.
             </h2>
-            <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
+            <div className="font-serif text-lg text-[#2B2927] dark:text-slate-200 leading-relaxed space-y-4">
               <p>
                 Having built a company with 165+ people across 4 locations and guided it to an orderly exit, I know that real progress comes from subtraction, not addition.
               </p>
@@ -157,14 +157,14 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
       {/* ========================================================================= */}
       {/* 4. TANGIBLE DELIVERABLES: LETTERPRESS MEMORANDUM DOSSIER                  */}
       {/* ========================================================================= */}
-      <section className="w-full bg-white py-20 px-6 md:px-12 lg:px-16 border-y border-[#EAE5DF]">
+      <section className="w-full bg-white dark:bg-[#0F1829] py-20 px-6 md:px-12 lg:px-16 border-y border-[#EAE5DF] dark:border-slate-800">
         <div className="max-w-5xl mx-auto">
           
           <div className="mb-14">
-            <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111]">
+            <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5]">
               What we fix together.
             </h2>
-            <p className="font-serif text-xl text-[#55524E] mt-3 max-w-2xl">
+            <p className="font-serif text-xl text-[#55524E] dark:text-slate-400 mt-3 max-w-2xl">
               Practical changes that become part of how your company works.
             </p>
           </div>
@@ -172,41 +172,41 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
             
             {/* Memo 01 */}
-            <div className="border-t-2 border-[#111111] pt-6">
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
+            <div className="border-t-2 border-[#111111] dark:border-slate-500 pt-6">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-3">
                 The Communication Audit
               </h3>
-              <p className="font-serif text-base text-[#44403C] leading-relaxed">
+              <p className="font-serif text-base text-[#44403C] dark:text-slate-300 leading-relaxed">
                 A close look at recurring syncs, messaging channels and roadmaps. We systematically eliminate redundant meetings, typically freeing 30 to 40 percent of executive and engineering bandwidth within the first 30 days.
               </p>
             </div>
 
             {/* Memo 02 */}
-            <div className="border-t-2 border-[#111111] pt-6">
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
+            <div className="border-t-2 border-[#111111] dark:border-slate-500 pt-6">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-3">
                 Single-Page Decision Memos
               </h3>
-              <p className="font-serif text-base text-[#44403C] leading-relaxed">
+              <p className="font-serif text-base text-[#44403C] dark:text-slate-300 leading-relaxed">
                 Replacing 40-slide status decks with concise, written memos. Proposals must stand on logical clarity before anyone enters a meeting room, speeding decisions from weeks to hours.
               </p>
             </div>
 
             {/* Memo 03 */}
-            <div className="border-t-2 border-[#111111] pt-6">
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
+            <div className="border-t-2 border-[#111111] dark:border-slate-500 pt-6">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-3">
                 Unit Economics & Delivery Alignment
               </h3>
-              <p className="font-serif text-base text-[#44403C] leading-relaxed">
+              <p className="font-serif text-base text-[#44403C] dark:text-slate-300 leading-relaxed">
                 Auditing delivery costs, margins, and operational burn. We align your product roadmap directly with cash collection and sustainable customer unit economics.
               </p>
             </div>
 
             {/* Memo 04 */}
-            <div className="border-t-2 border-[#111111] pt-6">
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
+            <div className="border-t-2 border-[#111111] dark:border-slate-500 pt-6">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-3">
                 Inflection Point Triage & Sync
               </h3>
-              <p className="font-serif text-base text-[#44403C] leading-relaxed">
+              <p className="font-serif text-base text-[#44403C] dark:text-slate-300 leading-relaxed">
                 Hands-on help through difficult moments: cross-functional silos, key leadership hires, or reorganisations, anchored by a weekly operating review.
               </p>
             </div>
@@ -221,37 +221,37 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
       {/* ========================================================================= */}
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="mb-12">
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5]">
             Is this the right fit for your stage?
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 bg-white rounded-3xl p-8 sm:p-10 border border-[#EAE5DF] shadow-sm">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 bg-white dark:bg-[#0F1829] rounded-3xl p-8 sm:p-10 border border-[#EAE5DF] dark:border-slate-800 shadow-sm">
           
           {/* Fit Column */}
           <div className="space-y-6">
-            <div className="flex items-center gap-2 pb-4 border-b border-[#EAE5DF]">
+            <div className="flex items-center gap-2 pb-4 border-b border-[#EAE5DF] dark:border-slate-800">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-600" />
-              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-emerald-800">
+              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
                 High-Value Fit
               </h3>
             </div>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <Check className="w-5 h-5 text-emerald-600 mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#2B2927]">
+                <Check className="w-5 h-5 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#2B2927] dark:text-slate-200">
                   You have verified product-market fit and are scaling past 15 people.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <Check className="w-5 h-5 text-emerald-600 mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#2B2927]">
+                <Check className="w-5 h-5 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#2B2927] dark:text-slate-200">
                   The founder is bogged down in internal alignment rather than building and growth.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <Check className="w-5 h-5 text-emerald-600 mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#2B2927]">
+                <Check className="w-5 h-5 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#2B2927] dark:text-slate-200">
                   You want direct, honest operational judgement, not corporate cheerleading.
                 </span>
               </li>
@@ -259,29 +259,29 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
           </div>
 
           {/* Unfit Column */}
-          <div className="space-y-6 md:border-l md:border-[#EAE5DF] md:pl-8">
-            <div className="flex items-center gap-2 pb-4 border-b border-[#EAE5DF]">
+          <div className="space-y-6 md:border-l md:border-[#EAE5DF] dark:md:border-slate-800 md:pl-8">
+            <div className="flex items-center gap-2 pb-4 border-b border-[#EAE5DF] dark:border-slate-800">
               <span className="w-2.5 h-2.5 rounded-full bg-[#BC5259]" />
-              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-[#A3434A]">
+              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-[#A3434A] dark:text-[#E8A0A5]">
                 Not Intended For
               </h3>
             </div>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <X className="w-5 h-5 text-[#A3434A] mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#55524E]">
+                <X className="w-5 h-5 text-[#A3434A] dark:text-[#E8A0A5] mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#55524E] dark:text-slate-400">
                   Teams seeking slide decks to present to external advisors or committees.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <X className="w-5 h-5 text-[#A3434A] mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#55524E]">
+                <X className="w-5 h-5 text-[#A3434A] dark:text-[#E8A0A5] mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#55524E] dark:text-slate-400">
                   Cultures that prioritise consensus-building meetings over decisive, clear action.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <X className="w-5 h-5 text-[#A3434A] mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#55524E]">
+                <X className="w-5 h-5 text-[#A3434A] dark:text-[#E8A0A5] mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#55524E] dark:text-slate-400">
                   Founders seeking passive advisors who sign off on existing habits.
                 </span>
               </li>
@@ -295,24 +295,24 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
       {/* 6. CONFIDENTIAL FOUNDER INQUIRY LINE (EXECUTIVE MEMO FORM)                */}
       {/* ========================================================================= */}
       <section id="inquiry" className="py-20 px-6 md:px-12 lg:px-16 max-w-4xl mx-auto">
-        <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#EAE5DF] shadow-md relative overflow-hidden">
+        <div className="bg-white dark:bg-[#0F1829] rounded-3xl p-8 sm:p-12 border border-[#EAE5DF] dark:border-slate-800 shadow-md relative overflow-hidden">
           
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5]">
               Inquire Regarding A Working Partner
             </h2>
-            <p className="font-serif text-base text-[#55524E] mt-3">
+            <p className="font-serif text-base text-[#55524E] dark:text-slate-400 mt-3">
               I take on a strictly limited number of operational partnerships each quarter to ensure deep presence. Send a short note about where your company stands and what is slowing you down.
             </p>
           </div>
 
           {submitStatus === 'success' ? (
-            <div className="bg-[#FAF8F5] border border-emerald-300 rounded-2xl p-8 text-center">
-              <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-4">
+            <div className="bg-[#FAF8F5] dark:bg-[#080D18] border border-emerald-300 dark:border-emerald-800 rounded-2xl p-8 text-center">
+              <div className="w-12 h-12 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300 flex items-center justify-center mx-auto mb-4">
                 <ShieldCheck className="w-6 h-6" />
               </div>
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-2">Note Received</h3>
-              <p className="font-serif text-base text-[#55524E] max-w-md mx-auto">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-2">Note Received</h3>
+              <p className="font-serif text-base text-[#55524E] dark:text-slate-400 max-w-md mx-auto">
                 Thank you. Your message is strictly confidential. I personally review every note and will be in touch within 24 to 48 hours.
               </p>
             </div>
@@ -331,7 +331,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="operator-your-name" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                  <label htmlFor="operator-your-name" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                     Your Name *
                   </label>
                   <input id="operator-your-name"
@@ -341,12 +341,12 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="e.g. Arjun Mehta"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="operator-direct-email" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                  <label htmlFor="operator-direct-email" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                     Direct Email *
                   </label>
                   <input id="operator-direct-email"
@@ -356,14 +356,14 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="arjun@company.com"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="operator-company-venture" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                  <label htmlFor="operator-company-venture" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                     Company / Venture
                   </label>
                   <input id="operator-company-venture"
@@ -372,19 +372,19 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                     value={formData.company}
                     onChange={handleChange}
                     placeholder="Company name or sector"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="operator-current-stage-headcount" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                  <label htmlFor="operator-current-stage-headcount" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                     Current Stage / Headcount
                   </label>
                   <select id="operator-current-stage-headcount"
                     name="stage"
                     value={formData.stage}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                   >
                     <option value="Seed (10 to 20 people)">Seed (10 to 20 people)</option>
                     <option value="Post-Seed / Series A (20 to 50 people)">Post-Seed / Series A (20 to 50 people)</option>
@@ -395,7 +395,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
               </div>
 
               <div>
-                <label htmlFor="operator-primary-operational-bottleneck" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                <label htmlFor="operator-primary-operational-bottleneck" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                   Primary Operational Bottleneck *
                 </label>
                 <textarea id="operator-primary-operational-bottleneck"
@@ -405,12 +405,12 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                   value={formData.bottleneck}
                   onChange={handleChange}
                   placeholder="What is slowing execution down right now? Where is the team feeling the most friction?"
-                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                 />
               </div>
 
               {errorMessage && (
-                <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 font-serif text-sm">
+                <div className="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900 text-rose-700 dark:text-rose-300 font-serif text-sm">
                   {errorMessage}
                 </div>
               )}

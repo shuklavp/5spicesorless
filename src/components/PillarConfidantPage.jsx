@@ -69,7 +69,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
   };
 
   return (
-    <div className="min-h-dvh bg-[#FAF8F5] text-[#1A1A1A] font-serif selection:bg-[#BC5259]/20 selection:text-[#111111]">
+    <div className="min-h-dvh bg-[#FAF8F5] dark:bg-[#080D18] text-[#1A1A1A] dark:text-[#E8EDF5] font-serif selection:bg-[#BC5259]/20 selection:text-[#111111]">
       
       {/* 1. ATMOSPHERIC ARCHITECTURAL BANNER (HERITAGE MAHOGANY & ARMCHAIR STUDY) */}
       <section className="relative w-full bg-[#180A0C] text-white pt-32 pb-24 px-6 md:px-12 lg:px-16 overflow-hidden border-b border-[#2C1316]">
@@ -114,10 +114,10 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 items-start">
           <div className="md:col-span-6">
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5] mb-6 leading-snug">
               Where can a founder speak freely?
             </h2>
-            <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
+            <div className="font-serif text-lg text-[#2B2927] dark:text-slate-200 leading-relaxed space-y-4">
               <p>
                 When the stakes are high, driven founders face an impossible bind. You cannot voice your deepest doubts, co-founder troubles or plain exhaustion to your board without risking their confidence. You cannot voice them to your employees without triggering panic.
               </p>
@@ -127,11 +127,11 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
             </div>
           </div>
 
-          <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] md:pl-12">
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] mb-6 leading-snug">
+          <div className="md:col-span-6 md:border-l md:border-[#EAE5DF] dark:md:border-slate-800 md:pl-12">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5] mb-6 leading-snug">
               Calm company, and the plain truth.
             </h2>
-            <div className="font-serif text-lg text-[#2B2927] leading-relaxed space-y-4">
+            <div className="font-serif text-lg text-[#2B2927] dark:text-slate-200 leading-relaxed space-y-4">
               <p>
                 Like Robert De Niro in The Intern, this is the gift of a calm veteran in your corner. Someone who has raised institutional venture capital, survived being pronounced clinically dead, weathered boardroom storms, and exited with honour.
               </p>
@@ -144,50 +144,50 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
       </section>
 
       {/* 4. TANGIBLE DELIVERABLES */}
-      <section className="w-full bg-white py-20 px-6 md:px-12 lg:px-16 border-y border-[#EAE5DF]">
+      <section className="w-full bg-white dark:bg-[#0F1829] py-20 px-6 md:px-12 lg:px-16 border-y border-[#EAE5DF] dark:border-slate-800">
         <div className="max-w-5xl mx-auto">
           <div className="mb-14">
-            <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111]">
+            <h2 className="font-serif text-4xl sm:text-5xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5]">
               How the advisory line operates.
             </h2>
-            <p className="font-serif text-xl text-[#55524E] mt-3 max-w-2xl">
+            <p className="font-serif text-xl text-[#55524E] dark:text-slate-400 mt-3 max-w-2xl">
               A discreet advisory relationship, at an unhurried pace.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
-            <div className="border-t-2 border-[#111111] pt-6">
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
+            <div className="border-t-2 border-[#111111] dark:border-slate-500 pt-6">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-3">
                 Fortnightly 1:1 Advisory Sessions
               </h3>
-              <p className="font-serif text-base text-[#44403C] leading-relaxed">
+              <p className="font-serif text-base text-[#44403C] dark:text-slate-300 leading-relaxed">
                 Scheduled private video or phone calls dedicated purely to your highest-stakes dilemmas: co-founder dynamics, board tensions, capital strategy, or leadership fatigue.
               </p>
             </div>
 
-            <div className="border-t-2 border-[#111111] pt-6">
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
+            <div className="border-t-2 border-[#111111] dark:border-slate-500 pt-6">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-3">
                 Asynchronous Sounding Board
               </h3>
-              <p className="font-serif text-base text-[#44403C] leading-relaxed">
+              <p className="font-serif text-base text-[#44403C] dark:text-slate-300 leading-relaxed">
                 Direct private messaging line for sanity checks before tough conversations. Send a quick draft note or voice memo when you need unvarnished feedback before pressing send.
               </p>
             </div>
 
-            <div className="border-t-2 border-[#111111] pt-6">
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
+            <div className="border-t-2 border-[#111111] dark:border-slate-500 pt-6">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-3">
                 Crisis Calibration & Perspective
               </h3>
-              <p className="font-serif text-base text-[#44403C] leading-relaxed">
+              <p className="font-serif text-base text-[#44403C] dark:text-slate-300 leading-relaxed">
                 When unexpected storms hit, such as a key customer leaving, investor trouble or a cash squeeze, we step back and work out what is a passing scare and what is a real threat.
               </p>
             </div>
 
-            <div className="border-t-2 border-[#111111] pt-6">
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-3">
+            <div className="border-t-2 border-[#111111] dark:border-slate-500 pt-6">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-3">
                 Strict Cap of 2 to 3 Relationships
               </h3>
-              <p className="font-serif text-base text-[#44403C] leading-relaxed">
+              <p className="font-serif text-base text-[#44403C] dark:text-slate-300 leading-relaxed">
                 This is not an agency model. I limit active advisory relationships strictly to two or three founders concurrently, ensuring real emotional presence and responsiveness.
               </p>
             </div>
@@ -198,64 +198,64 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
       {/* 5. FIT MATRIX */}
       <section className="py-20 px-6 md:px-12 lg:px-16 max-w-5xl mx-auto">
         <div className="mb-12">
-          <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
+          <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5]">
             Who this is built for.
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 bg-white rounded-3xl p-8 sm:p-10 border border-[#EAE5DF] shadow-sm">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 bg-white dark:bg-[#0F1829] rounded-3xl p-8 sm:p-10 border border-[#EAE5DF] dark:border-slate-800 shadow-sm">
           <div className="space-y-6">
-            <div className="flex items-center gap-2 pb-4 border-b border-[#EAE5DF]">
+            <div className="flex items-center gap-2 pb-4 border-b border-[#EAE5DF] dark:border-slate-800">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-600" />
-              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-emerald-800">
+              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
                 Built Specifically For
               </h3>
             </div>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <Check className="w-5 h-5 text-emerald-600 mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#2B2927]">
+                <Check className="w-5 h-5 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#2B2927] dark:text-slate-200">
                   High-agency founders carrying significant venture or operational stakes.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <Check className="w-5 h-5 text-emerald-600 mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#2B2927]">
+                <Check className="w-5 h-5 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#2B2927] dark:text-slate-200">
                   Leaders dealing with difficult board politics, co-founder strain, or fatigue.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <Check className="w-5 h-5 text-emerald-600 mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#2B2927]">
+                <Check className="w-5 h-5 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#2B2927] dark:text-slate-200">
                   Founders who value radical honesty delivered with warmth and courtesy.
                 </span>
               </li>
             </ul>
           </div>
 
-          <div className="space-y-6 md:border-l md:border-[#EAE5DF] md:pl-8">
-            <div className="flex items-center gap-2 pb-4 border-b border-[#EAE5DF]">
+          <div className="space-y-6 md:border-l md:border-[#EAE5DF] dark:md:border-slate-800 md:pl-8">
+            <div className="flex items-center gap-2 pb-4 border-b border-[#EAE5DF] dark:border-slate-800">
               <span className="w-2.5 h-2.5 rounded-full bg-[#BC5259]" />
-              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-[#A3434A]">
+              <h3 className="font-mono text-xs font-bold uppercase tracking-wider text-[#A3434A] dark:text-[#E8A0A5]">
                 Not Suited For
               </h3>
             </div>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <X className="w-5 h-5 text-[#A3434A] mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#55524E]">
+                <X className="w-5 h-5 text-[#A3434A] dark:text-[#E8A0A5] mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#55524E] dark:text-slate-400">
                   Those looking for tactical marketing hacks or investor intro broking.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <X className="w-5 h-5 text-[#A3434A] mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#55524E]">
+                <X className="w-5 h-5 text-[#A3434A] dark:text-[#E8A0A5] mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#55524E] dark:text-slate-400">
                   Leaders defensive about their mistakes or seeking validation over truth.
                 </span>
               </li>
               <li className="flex items-start gap-3">
-                <X className="w-5 h-5 text-[#A3434A] mt-0.5 shrink-0" />
-                <span className="font-serif text-base text-[#55524E]">
+                <X className="w-5 h-5 text-[#A3434A] dark:text-[#E8A0A5] mt-0.5 shrink-0" />
+                <span className="font-serif text-base text-[#55524E] dark:text-slate-400">
                   Founders who want hands-on operational project management (choose Pillar 01).
                 </span>
               </li>
@@ -266,23 +266,23 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
 
       {/* 6. INQUIRY FORM */}
       <section id="inquiry" className="py-20 px-6 md:px-12 lg:px-16 max-w-4xl mx-auto">
-        <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#EAE5DF] shadow-md relative overflow-hidden">
+        <div className="bg-white dark:bg-[#0F1829] rounded-3xl p-8 sm:p-12 border border-[#EAE5DF] dark:border-slate-800 shadow-md relative overflow-hidden">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111]">
+            <h2 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-[#111111] dark:text-[#E8EDF5]">
               Start a Quiet Conversation
             </h2>
-            <p className="font-serif text-base text-[#55524E] mt-3">
+            <p className="font-serif text-base text-[#55524E] dark:text-slate-400 mt-3">
               If you are carrying heavy founder decisions and need a confidential sounding board, send a short note. All notes remain strictly between us.
             </p>
           </div>
 
           {submitStatus === 'success' ? (
-            <div className="bg-[#FAF8F5] border border-emerald-300 rounded-2xl p-8 text-center">
-              <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-4">
+            <div className="bg-[#FAF8F5] dark:bg-[#080D18] border border-emerald-300 dark:border-emerald-800 rounded-2xl p-8 text-center">
+              <div className="w-12 h-12 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300 flex items-center justify-center mx-auto mb-4">
                 <ShieldCheck className="w-6 h-6" />
               </div>
-              <h3 className="font-serif text-2xl font-bold text-[#111111] mb-2">Note Received</h3>
-              <p className="font-serif text-base text-[#55524E] max-w-md mx-auto">
+              <h3 className="font-serif text-2xl font-bold text-[#111111] dark:text-[#E8EDF5] mb-2">Note Received</h3>
+              <p className="font-serif text-base text-[#55524E] dark:text-slate-400 max-w-md mx-auto">
                 Thank you. Your message is strictly private. I read every note personally and will reply quietly within 24 to 48 hours.
               </p>
             </div>
@@ -300,7 +300,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="confidant-your-name" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                  <label htmlFor="confidant-your-name" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                     Your Name *
                   </label>
                   <input id="confidant-your-name"
@@ -310,12 +310,12 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="Your name"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="confidant-direct-email" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                  <label htmlFor="confidant-direct-email" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                     Direct Email *
                   </label>
                   <input id="confidant-direct-email"
@@ -325,14 +325,14 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="your.email@domain.com"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="confidant-company-venture" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                  <label htmlFor="confidant-company-venture" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                     Company / Venture
                   </label>
                   <input id="confidant-company-venture"
@@ -341,19 +341,19 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                     value={formData.company}
                     onChange={handleChange}
                     placeholder="Company name or sector"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="confidant-stage-team-size" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                  <label htmlFor="confidant-stage-team-size" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                     Stage & Team Size
                   </label>
                   <select id="confidant-stage-team-size"
                     name="stage"
                     value={formData.stage}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                   >
                     <option value="Seed / Series A (10 to 30 people)">Seed / Series A (10 to 30 people)</option>
                     <option value="Series B+ (30 to 100 people)">Series B+ (30 to 100 people)</option>
@@ -363,7 +363,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
               </div>
 
               <div>
-                <label htmlFor="confidant-what-is-on-your-mind" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] mb-2">
+                <label htmlFor="confidant-what-is-on-your-mind" className="block font-mono text-xs uppercase tracking-wider text-[#55524E] dark:text-slate-400 mb-2">
                   What is on your mind? *
                 </label>
                 <textarea id="confidant-what-is-on-your-mind"
@@ -373,12 +373,12 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                   value={formData.mind}
                   onChange={handleChange}
                   placeholder="Share where you are feeling friction or what decision you are wrestling with right now."
-                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
+                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 dark:bg-[#080D18] text-base text-[#111111] dark:text-[#E8EDF5]"
                 />
               </div>
 
               {errorMessage && (
-                <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 font-serif text-sm">
+                <div className="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-900 text-rose-700 dark:text-rose-300 font-serif text-sm">
                   {errorMessage}
                 </div>
               )}
