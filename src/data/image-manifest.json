@@ -665,6 +665,78 @@
       }
     ]
   },
+  "/illustrations/same-dough-banh-mi-burger-dark.png": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/optimized/same-dough-banh-mi-burger-dark.d504354a.480w.webp"
+      },
+      {
+        "w": 800,
+        "src": "/optimized/same-dough-banh-mi-burger-dark.d504354a.800w.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/optimized/same-dough-banh-mi-burger-dark.d504354a.1280w.webp"
+      }
+    ]
+  },
+  "/illustrations/same-dough-banh-mi-burger.png": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/optimized/same-dough-banh-mi-burger.34f29dca.480w.webp"
+      },
+      {
+        "w": 800,
+        "src": "/optimized/same-dough-banh-mi-burger.34f29dca.800w.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/optimized/same-dough-banh-mi-burger.34f29dca.1280w.webp"
+      }
+    ]
+  },
+  "/illustrations/same-dough-two-kitchens-dark.png": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/optimized/same-dough-two-kitchens-dark.13ea75b3.480w.webp"
+      },
+      {
+        "w": 800,
+        "src": "/optimized/same-dough-two-kitchens-dark.13ea75b3.800w.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/optimized/same-dough-two-kitchens-dark.13ea75b3.1280w.webp"
+      }
+    ]
+  },
+  "/illustrations/same-dough-two-kitchens.png": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "w": 480,
+        "src": "/optimized/same-dough-two-kitchens.400685a5.480w.webp"
+      },
+      {
+        "w": 800,
+        "src": "/optimized/same-dough-two-kitchens.400685a5.800w.webp"
+      },
+      {
+        "w": 1280,
+        "src": "/optimized/same-dough-two-kitchens.400685a5.1280w.webp"
+      }
+    ]
+  },
   "/illustrations/village-courtyard-dark.png": {
     "width": 1376,
     "height": 768,

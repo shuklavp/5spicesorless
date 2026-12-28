@@ -35,6 +35,7 @@ const IMAGES = {
   'the-art-of-the-blank-page': '/illustrations/art-of-the-blank-page.png',
   'the-best-time-to-start-your-own-company': '/illustrations/empty-slate-purchase-order.png',
   'stop-being-a-startup': '/illustrations/due-diligence-checklist.png',
+  'same-dough-different-kitchens': '/illustrations/same-dough-two-kitchens.png',
 };
 
 fs.mkdirSync(outDir, { recursive: true });
