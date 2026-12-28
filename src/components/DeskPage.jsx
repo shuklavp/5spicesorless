@@ -11,7 +11,7 @@ const DESK_CONFIG = {
     lead: 'Food is the quiet centre of gravity in our lives. It is never just about what is on the stove; it is the conversation that begins at breakfast, wanders through lunch, and lingers long past dinner.',
     narrative: 'You will find no culinary dogma or polished food styling here. Cooking is not a competition. It is a handful of honest ingredients, steady heat, and the patience to let things simmer. We talk about the rhythm of eating, roadside eateries, childhood memories, and how sitting down together turns strangers into friends. Your version of a dish will look different from mine, and it is better that way.',
     sketchImage: '/food-sketch-blue.png',
-    sketchImageDark: '/food-sketch-dark.png',
+    sketchImageDark: '/food-sketch-blue-dark-auto.webp',
     themes: [
       { label: 'THE DAILY RELAY', note: 'How the day revolves around breakfast, lunch, tea, and dinner.' },
       { label: 'INGREDIENTS & FIRE', note: 'Focusing on the raw elements and the cooking journey rather than the final plate.' },
@@ -28,7 +28,7 @@ const DESK_CONFIG = {
     lead: 'Most of what matters in life arrives without an announcement. Perspective comes from honest mistakes and the patience of ordinary days.',
     narrative: 'We spend our early years rushing towards arbitrary milestones, convinced that clarity lies just beyond the next turn. But genuine understanding accumulates slowly: across an old library table, during a quiet walk, or in the generosity of people who never asked for credit. This desk is an archive of simple observations on human bonds, fatherhood, the courage to accept help, and learning to leave enough room on your calendar for life to actually happen.',
     sketchImage: '/life-sketch-blue.png',
-    sketchImageDark: '/life-sketch-dark.png',
+    sketchImageDark: '/life-sketch-blue-dark-auto.webp',
     themes: [
       { label: 'UNSPOKEN LESSONS', note: 'Everyday observations on patience, character, and self-restraint.' },
       { label: 'FAMILY & ROOTS', note: 'Stories of parents, teachers, and the friends who shaped our trajectory.' },
@@ -45,7 +45,7 @@ const DESK_CONFIG = {
     lead: 'Execution does not need complicated machinery. A real company is built on knowing what customers actually want, respecting the money, and trusting people directly.',
     narrative: 'Somewhere between fifteen and sixty people, most growing ventures begin to confuse activity with progress. Calendars fill with alignment meetings, contracts swell with defensive clauses, and teams spend more time discussing process than serving customers. This desk is dedicated to operational simplicity: notes on commercial momentum, hiring for grit, founder dilemmas, and knowing when to throw out the thirty-page contract and ship against a simple purchase order.',
     sketchImage: '/work-sketch-blue.png',
-    sketchImageDark: '/work-sketch-dark.png',
+    sketchImageDark: '/work-sketch-blue-dark-auto.webp',
     themes: [
       { label: 'COMMERCIAL REALITY', note: 'Customer discovery, unit margins, and clean contracts over slide decks.' },
       { label: 'COORDINATION FRICTION', note: 'Removing the meeting culture and administrative theatre that slows teams down.' },
