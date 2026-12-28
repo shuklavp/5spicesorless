@@ -16,10 +16,11 @@ Universal interaction and accessibility rules live in the shared `ui-and-micro-i
 | --- | --- | --- | --- | --- |
 | Primary canvas | `canvas-pure` / `canvas-dark` | `#FFFFFF` | `#080D18` | Reading pages, hero, main ground |
 | Subtle surface | `canvas-subtle` / `canvas-darkCard` | `#F8FAFC` | `#0F1829` | Resting cards, blockquotes, newsletter well |
+| Elevated layer | `dark:bg-[#162238]` | n/a | `#162238` | Dark-mode popovers, modals, dropdowns, and the mobile navigation drawer, one step lighter than resting cards |
 | Section ground | `bg-[#F4F6F9]` / `bg-[#F1F2F4]` | `#F4F6F9` / `#F1F2F4` | `#080D18` | Home desks band, Advisory page canvas |
 | Structural border | `canvas-border` / `canvas-darkBorder` | `#E2E8F0` | `#1E293B` | 1px hairline card and section dividers |
 | Footer ground | `bg-[#070D1B]` | `#070D1B` | `#070D1B` | Persistent dark footer (`#18233C` top rule) |
-| Headline ink | `ink-950` / `ink-900` | `#060B14` / `#0C1427` | `#FFFFFF` | Page titles, headings, primary labels |
+| Headline ink | `ink-950` / `ink-900` | `#060B14` / `#0C1427` | `#E8EDF5` | Page titles, headings, primary labels. Dark mode softens `dark:text-white` to about 90% off-white (`#E8EDF5`) so headings sit calmly beside `#CBD5E1` body copy |
 | Body prose ink | `ink-700` | `#1E293B` | `#CBD5E1` | Long-form story paragraphs and lists |
 | Secondary ink | `ink-500` | `#475569` | `#94A3B8` | Captions, metadata, helper copy |
 
@@ -62,6 +63,7 @@ All fonts are self-hosted variable WOFF2 files in `public/fonts/` (declared in `
 - **Editorial Serif:** `Fraunces`, `Playfair Display`, `Georgia`, `serif` (weights `300` to `900`, `font-optical-sizing: auto`, normal and true italic). Used for body copy, page headings, story prose (`1.125rem` / `18px`, `line-height: 1.85`, weight `300`), and editorial drop caps (`3.8rem`, weight `800`, `#DE2573`).
 - **UI Sans:** `"Plus Jakarta Sans"`, `Inter`, `system-ui`, `sans-serif` (weights `400` to `700`). Used on the Fractional Operator pillar page and inside Five Essentials diagram labels.
 - **Monospace:** `"JetBrains Mono"`, `monospace` (weights `400` to `700`, normal and true italic). Used for desk kickers, navigation items, dates, form labels, and machine text.
+- **Dark-mode heading weight:** Heavy `font-black` headings step one weight lighter in dark mode (`font-weight: 800`) where halation makes strokes look bloated.
 - **Defaults:** `font-synthesis: none`, `text-wrap: balance` on `h1` to `h4`, `text-wrap: pretty` on `p`, and `font-variant-numeric: tabular-nums` on proof stats and numeric metrics.
 - **Readable minimums:** Keep mobile stat captions and footer lines at `>= 14px` (`text-sm`). Keep all mobile `<input>`, `<select>`, and `<textarea>` controls at `>= 16px` (`text-base sm:text-sm`) so iOS Safari never auto-zooms on focus.
 
@@ -69,11 +71,13 @@ All fonts are self-hosted variable WOFF2 files in `public/fonts/` (declared in `
 - **Borderless raster sketches:** Every editorial illustration must be real raster PNG or WebP artwork blended borderlessly directly onto the page surface (zero borders, zero white or cream boxes, zero drop shadows on `.story-prose img`).
 - **Light and dark ink standard:** Light mode uses rich, lively hues of blue ink blended into the light canvas. Dark mode uses borderless silver-slate or charcoal tonal engraving on a dark ground so illustrations never glow neon.
 - **Strict prohibition:** Never ship LLM-coded inline SVG doodles or SVG `feTurbulence` wobble filters as editorial illustrations.
-- **Explicit portrait exception:** The About-page charcoal portrait sketch (`/profile-sketch-charcoal.png` in `src/components/AboutPage.jsx`) keeps its white interior (`#FFFFFF`) inside a `#F8FAFC` (`bg-canvas-subtle`) frame with a subtle `#E2E8F0` (`border-canvas-border`) border.
+- **Dark-mode image dimming:** Non-sketch photographs and document previews (such as the checklist preview on `/resources/`) carry `.dm-photo-dim`, which applies `filter: brightness(0.84) contrast(1.04)` in dark mode so bright white areas do not glare. Line sketches never use this dimming; they switch to their own transparent silver-slate `-dark.png` asset instead.
+- **About Genesis card in dark mode:** The About-page Genesis card uses a dark navy tonal surface (`dark:bg-[#0F1829]`, `dark:border-slate-800/80`, `.edge-lit-dm`) with `#E8EDF5` headings and `slate-300` body copy, and the kitchen sketch swaps to the borderless silver-slate `/genesis-kitchen-dark.png`.
+- **Explicit portrait exception:** The About-page charcoal portrait sketch (`/profile-sketch-charcoal.png` in `src/components/AboutPage.jsx`) keeps its white interior (`#FFFFFF`) inside a `#F8FAFC` (`bg-canvas-subtle`) frame with a subtle `#E2E8F0` (`border-canvas-border`) border. In dark mode the framed portrait stays light, gently softened (`dark:bg-[#E4E9F0]` frame and `dark:brightness-90` on the sketch) so it honours the exception without glaring.
 - **Editorial diagrams:** Any custom HTML or SVG explainer or framework diagram (such as the Five Essentials Before/After wipe) must stay flat with no drop shadows, inherit the site's exact palette and fonts, and stay within **9 nodes, 12 arrows, and 2 accent elements** per diagram. Split into two diagrams if a concept needs more.
 
 ## 5. Elevation, Structure, Glass, and Restraint
-- **Elevation vs structure:** Use `1px` borders (`#E2E8F0` light / `#1E293B` dark) to define structure on resting cards and sections. Reserve shadows for genuine elevation (scrolled sticky header, floating mobile navigation drawer, modal overlays, and subtle `2px` hover lifts). In dark mode, `.edge-lit` and `.edge-lit-dm` apply a quiet directional `1px` top-left rim highlight.
+- **Elevation vs structure:** Use `1px` borders (`#E2E8F0` light / `#1E293B` dark) to define structure on resting cards and sections. Reserve shadows for genuine elevation (scrolled sticky header, floating mobile navigation drawer, modal overlays, and subtle `2px` hover lifts). In dark mode, `.edge-lit` and `.edge-lit-dm` apply a quiet directional `1px` top-left rim highlight. Dark surfaces step progressively lighter as they come closer: `#080D18` page ground, then `#0F1829` resting cards, then `#162238` elevated layers (popovers, modals, dropdowns, and the mobile navigation drawer).
 - **Restrained frosted glass:** Limit `backdrop-filter: blur(18px) saturate(160%)` strictly to the scrolled sticky `.site-header` and transient `.mobile-menu`, with solid fallbacks for `@supports not (backdrop-filter)` and `@media (prefers-reduced-transparency: reduce)`. Reading pages stay solid and paper-like.
 - **Icons and alignment:** Use Lucide icons matched to neighbouring text weight and optically aligned with labels and arrows.
 - **Visual restraint:** Omit decorative zero-padded `01`/`02`/`03` prefixes on cards, dropdowns, and Letterbox steps (sole approved exception: the faint `01`/`02`/`03` watermarks on the three Home desk cards). Cut redundant uppercase eyebrow subtitles and repeated adjacent framework explanations.

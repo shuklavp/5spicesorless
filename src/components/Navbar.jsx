@@ -15,8 +15,9 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
     window.addEventListener('scroll', handleScroll);
     
     if (typeof window !== 'undefined') {
-      const isDarkMode = document.documentElement.classList.contains('dark') ||
-        (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      const savedTheme = localStorage.getItem('theme');
+      const isDarkMode = savedTheme === 'dark' ||
+        (savedTheme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
       setIsDark(isDarkMode);
       if (isDarkMode) {
         document.documentElement.classList.add('dark');
@@ -153,7 +154,7 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
           hidden from view, keyboard focus and screen readers. */}
       <div
         id="mobile-menu"
-        className={'mobile-menu md:hidden bg-white/98 dark:bg-canvas-dark/98 backdrop-blur-lg ' + (mobileMenuOpen ? 'is-open shadow-xl' : '')}
+        className={'mobile-menu md:hidden bg-white/98 dark:bg-[#162238]/98 backdrop-blur-lg ' + (mobileMenuOpen ? 'is-open shadow-xl' : '')}
         aria-hidden={!mobileMenuOpen}
         inert={!mobileMenuOpen ? '' : undefined}
       >
