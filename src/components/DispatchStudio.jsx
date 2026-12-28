@@ -545,7 +545,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
 
   if (!isAuthenticated) {
     return (
-      <div className="min-h-screen pt-36 pb-24 px-6 flex items-center justify-center bg-white dark:bg-canvas-dark text-ink-900 dark:text-white">
+      <div className="min-h-dvh pt-36 pb-24 px-6 flex items-center justify-center bg-white dark:bg-canvas-dark text-ink-900 dark:text-white">
         <div className="max-w-md w-full p-8 sm:p-10 rounded-3xl bg-canvas-subtle dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder shadow-xl text-center space-y-6">
           <div className="w-12 h-12 rounded-2xl bg-berry-50 dark:bg-canvas-dark border border-berry-200 dark:border-canvas-darkBorder flex items-center justify-center text-berry-700 dark:text-berry-400 mx-auto">
             <Feather className="w-6 h-6" />
@@ -604,7 +604,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
   }
 
   return (
-    <div className="min-h-screen pt-28 pb-20 px-4 sm:px-8 bg-white dark:bg-canvas-dark text-ink-900 dark:text-white transition-colors duration-300">
+    <div className="min-h-dvh pt-28 pb-20 px-4 sm:px-8 bg-white dark:bg-canvas-dark text-ink-900 dark:text-white transition-colors duration-300">
       <div className="max-w-7xl mx-auto space-y-8">
         
         {/* Masthead Header */}
@@ -628,7 +628,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
             <div className="flex items-center rounded-xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder p-1 text-xs font-mono">
               <button
                 onClick={() => setViewMode('editor')}
-                className={`px-3 py-1.5 rounded-lg transition-all ${
+                className={`px-3 py-1.5 rounded-lg transition-colors ${
                   viewMode === 'editor'
                     ? 'bg-ink-900 text-white dark:bg-berry-600 font-bold shadow-sm'
                     : 'text-ink-600 dark:text-ink-300 hover:text-ink-900'
@@ -638,7 +638,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
               </button>
               <button
                 onClick={() => setViewMode('split')}
-                className={`px-3 py-1.5 rounded-lg transition-all hidden md:block ${
+                className={`px-3 py-1.5 rounded-lg transition-colors hidden md:block ${
                   viewMode === 'split'
                     ? 'bg-ink-900 text-white dark:bg-berry-600 font-bold shadow-sm'
                     : 'text-ink-600 dark:text-ink-300 hover:text-ink-900'
@@ -648,7 +648,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
               </button>
               <button
                 onClick={() => setViewMode('preview')}
-                className={`px-3 py-1.5 rounded-lg transition-all ${
+                className={`px-3 py-1.5 rounded-lg transition-colors ${
                   viewMode === 'preview'
                     ? 'bg-ink-900 text-white dark:bg-berry-600 font-bold shadow-sm'
                     : 'text-ink-600 dark:text-ink-300 hover:text-ink-900'
@@ -661,7 +661,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
             {/* Manage Stories Archive Interface Button */}
             <button
               onClick={() => setShowArchiveModal(true)}
-              className="px-3.5 py-2 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs font-mono font-bold flex items-center gap-1.5 shadow-sm transition-all"
+              className="px-3.5 py-2 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs font-mono font-bold flex items-center gap-1.5 shadow-sm transition-colors"
               title="Open Stories Manager to edit, delete, or commit essays.js"
             >
               <BookOpen className="w-3.5 h-3.5" />
@@ -683,7 +683,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
             {/* Quick Export Button */}
             <button
               onClick={handleCopyCode}
-              className="px-4 py-2 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-xs font-mono font-bold uppercase tracking-wider flex items-center gap-2 shadow-sm transition-all"
+              className="px-4 py-2 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-xs font-mono font-bold uppercase tracking-wider flex items-center gap-2 shadow-sm transition-colors"
             >
               {copiedCode ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
               <span>{copiedCode ? 'Copied Code!' : 'Copy Story Code'}</span>
@@ -962,7 +962,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                     <button
                       type="button"
                       onClick={() => setShowTakeaways(!showTakeaways)}
-                      className={`px-3 py-1 rounded-full text-xs font-mono font-bold transition-all flex items-center gap-1.5 ${
+                      className={`px-3 py-1 rounded-full text-xs font-mono font-bold transition-colors flex items-center gap-1.5 ${
                         showTakeaways
                           ? 'bg-berry-50 dark:bg-berry-950/50 text-berry-700 dark:text-berry-400 border border-berry-200 dark:border-berry-800'
                           : 'bg-canvas-subtle dark:bg-canvas-dark text-ink-400 border border-canvas-border dark:border-canvas-darkBorder hover:text-ink-600'
@@ -1001,7 +1001,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                         <button
                           type="button"
                           onClick={() => setTakeawaysPosition('top')}
-                          className={`px-3 py-1 rounded-lg transition-all ${
+                          className={`px-3 py-1 rounded-lg transition-colors ${
                             takeawaysPosition === 'top'
                               ? 'bg-ink-900 text-white dark:bg-berry-600 font-bold shadow-sm'
                               : 'text-ink-600 dark:text-ink-300 hover:text-ink-900'
@@ -1012,7 +1012,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                         <button
                           type="button"
                           onClick={() => setTakeawaysPosition('bottom')}
-                          className={`px-3 py-1 rounded-lg transition-all ${
+                          className={`px-3 py-1 rounded-lg transition-colors ${
                             takeawaysPosition === 'bottom'
                               ? 'bg-ink-900 text-white dark:bg-berry-600 font-bold shadow-sm'
                               : 'text-ink-600 dark:text-ink-300 hover:text-ink-900'
@@ -1218,7 +1218,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                           key={pos.id}
                           type="button"
                           onClick={() => setImage1Position(pos.id)}
-                          className={`px-2.5 py-1 rounded transition-all ${
+                          className={`px-2.5 py-1 rounded transition-colors ${
                             image1Position === pos.id
                               ? 'bg-ink-900 text-white dark:bg-berry-600 font-bold'
                               : 'text-ink-600 dark:text-ink-300 hover:text-ink-900'
@@ -1279,7 +1279,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                           key={pos.id}
                           type="button"
                           onClick={() => setImage2Position(pos.id)}
-                          className={`px-2.5 py-1 rounded transition-all ${
+                          className={`px-2.5 py-1 rounded transition-colors ${
                             image2Position === pos.id
                               ? 'bg-cobalt-600 text-white font-bold'
                               : 'text-ink-600 dark:text-ink-300 hover:text-ink-900'
@@ -1422,7 +1422,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                   <button
                     type="button"
                     onClick={handleCopyCode}
-                    className="px-5 py-2 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-xs font-mono font-bold tracking-wider uppercase flex items-center gap-2 shadow-sm transition-all"
+                    className="px-5 py-2 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-xs font-mono font-bold tracking-wider uppercase flex items-center gap-2 shadow-sm transition-colors"
                   >
                     {copiedCode ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
                     <span>{copiedCode ? 'Copied to Clipboard!' : 'Copy Code for essays.js'}</span>
@@ -1733,7 +1733,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
 
       {/* ================= MODAL: STORIES ARCHIVE & ESSAYS.JS MANAGER ================= */}
       {showArchiveModal && (
-        <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 overflow-y-auto animate-fadeIn">
+        <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-md flex items-center justify-center p-4 sm:p-6 overflow-y-auto overscroll-contain animate-fadeIn">
           <div className="max-w-4xl w-full my-8 bg-white dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder rounded-3xl shadow-2xl p-6 sm:p-8 space-y-6 text-ink-900 dark:text-white relative max-h-[90vh] flex flex-col">
             
             {/* Modal Header */}
@@ -1794,7 +1794,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                   <button
                     type="button"
                     onClick={handleOpenGitHubEditor}
-                    className="px-4 py-1.5 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-xs font-mono font-bold flex items-center gap-1.5 shadow-sm transition-all"
+                    className="px-4 py-1.5 rounded-xl bg-berry-600 hover:bg-berry-700 text-white text-xs font-mono font-bold flex items-center gap-1.5 shadow-sm transition-colors"
                   >
                     <span>Commit on GitHub (1-Click)</span>
                     <ExternalLink className="w-3.5 h-3.5" />
@@ -1828,7 +1828,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
               {allEssays.map((essayItem, index) => (
                 <div
                   key={essayItem.slug || essayItem.id || index}
-                  className="p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder hover:border-ink-400 dark:hover:border-ink-600 transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                  className="p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder hover:border-ink-400 dark:hover:border-ink-600 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-4"
                 >
                   <div className="space-y-1 flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
@@ -1912,7 +1912,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
 
       {/* ================= MODAL: DIRECT X (TWITTER) PUBLISHER ================= */}
       {showXModal && (
-        <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto animate-fadeIn">
+        <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto overscroll-contain animate-fadeIn">
           <div className="max-w-2xl w-full my-8 bg-white dark:bg-canvas-darkCard border-2 border-canvas-border dark:border-canvas-darkBorder rounded-3xl shadow-2xl p-6 sm:p-8 space-y-6 text-ink-900 dark:text-white relative">
             
             {/* Modal Header */}
@@ -1951,7 +1951,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                 <button
                   type="button"
                   onClick={() => handleSelectXAccount('5spicesorless')}
-                  className={`p-4 rounded-2xl border text-left transition-all flex items-center gap-3.5 ${
+                  className={`p-4 rounded-2xl border text-left transition-colors flex items-center gap-3.5 ${
                     selectedXAccount === '5spicesorless'
                       ? 'bg-berry-50 dark:bg-berry-950/40 border-berry-600 ring-2 ring-berry-600/30 shadow-sm'
                       : 'bg-canvas-subtle dark:bg-canvas-dark border-canvas-border dark:border-canvas-darkBorder opacity-70 hover:opacity-100'
@@ -1982,7 +1982,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                 <button
                   type="button"
                   onClick={() => handleSelectXAccount('vivekshukla')}
-                  className={`p-4 rounded-2xl border text-left transition-all flex items-center gap-3.5 ${
+                  className={`p-4 rounded-2xl border text-left transition-colors flex items-center gap-3.5 ${
                     selectedXAccount === 'vivekshukla'
                       ? 'bg-cobalt-50 dark:bg-cobalt-950/40 border-cobalt-600 ring-2 ring-cobalt-600/30 shadow-sm'
                       : 'bg-canvas-subtle dark:bg-canvas-dark border-canvas-border dark:border-canvas-darkBorder opacity-70 hover:opacity-100'
@@ -2156,7 +2156,7 @@ ${illustration ? `    image1Position: '${image1Position}',\n` : ''}${secondaryIm
                 <button
                   type="button"
                   onClick={handlePostToX}
-                  className="px-6 py-2.5 rounded-xl bg-ink-900 dark:bg-white text-white dark:text-ink-900 text-xs font-mono font-bold tracking-wider uppercase flex items-center gap-2 hover:bg-berry-600 dark:hover:bg-berry-600 dark:hover:text-white shadow-md transition-all"
+                  className="px-6 py-2.5 rounded-xl bg-ink-900 dark:bg-white text-white dark:text-ink-900 text-xs font-mono font-bold tracking-wider uppercase flex items-center gap-2 hover:bg-berry-600 dark:hover:bg-berry-600 dark:hover:text-white shadow-md transition-colors"
                 >
                   <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />

@@ -20,6 +20,13 @@
   p {
     text-wrap: pretty;
   }
+  a, button, summary, [role='button'], input, select, textarea, label {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button, [role='button'] {
+    -webkit-user-select: none;
+    user-select: none;
+  }
 }
 
 /* Light Sandpaper & Fine Grain Tactile Paper Texture (Replaces checkered grid) */
@@ -62,8 +69,10 @@
 .dark ::-webkit-scrollbar-thumb {
   background: #1E293B;
 }
-::-webkit-scrollbar-thumb:hover {
-  background: #DE2573;
+@media (hover: hover) {
+  ::-webkit-scrollbar-thumb:hover {
+    background: #DE2573;
+  }
 }
 
 /* Astro Editorial Markdown Styling */
@@ -195,18 +204,19 @@
   transition: text-decoration-color 0.2s ease, color 0.2s ease;
 }
 
-.story-prose a:hover {
-  color: #D4186C;
-  text-decoration-color: #D4186C;
-}
-
 .dark .story-prose a {
   text-decoration-color: rgba(233, 59, 134, 0.55);
 }
 
-.dark .story-prose a:hover {
-  color: #E93B86;
-  text-decoration-color: #E93B86;
+@media (hover: hover) {
+  .story-prose a:hover {
+    color: #D4186C;
+    text-decoration-color: #D4186C;
+  }
+  .dark .story-prose a:hover {
+    color: #E93B86;
+    text-decoration-color: #E93B86;
+  }
 }
 
 /* Emphasised story link: a key call-to-action link in bold site berry with a crisp matching underline.
@@ -304,12 +314,14 @@
   transition-duration: 480ms;
   transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
-.editorial-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px -18px rgba(12, 20, 39, 0.45);
-}
-.dark .editorial-card:hover {
-  box-shadow: 0 10px 24px -16px rgba(0, 0, 0, 0.7);
+@media (hover: hover) {
+  .editorial-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px -18px rgba(12, 20, 39, 0.45);
+  }
+  .dark .editorial-card:hover {
+    box-shadow: 0 10px 24px -16px rgba(0, 0, 0, 0.7);
+  }
 }
 .editorial-card svg {
   transition: transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
@@ -322,23 +334,28 @@
   grid-template-rows: 0fr;
   opacity: 0;
   visibility: hidden;
+  overscroll-behavior: contain;
   transition:
-    grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1),
-    opacity 320ms ease,
-    visibility 0s linear 420ms;
+    grid-template-rows 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 180ms ease,
+    visibility 0s linear 200ms;
 }
 .mobile-menu.is-open {
   grid-template-rows: 1fr;
   opacity: 1;
   visibility: visible;
   transition:
-    grid-template-rows 420ms cubic-bezier(0.22, 1, 0.36, 1),
-    opacity 320ms ease,
+    grid-template-rows 250ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 250ms ease,
     visibility 0s linear 0s;
 }
 .mobile-menu-inner {
   overflow: hidden;
   min-height: 0;
+  overscroll-behavior: contain;
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: env(safe-area-inset-bottom);
 }
 @media (min-width: 768px) {
   .mobile-menu {
@@ -383,6 +400,9 @@
    a 1px hairline underneath and a quiet shadow. Only colour, border colour and
    shadow change between the two states, so the blur radius is never animated. */
 .site-header {
+  padding-top: env(safe-area-inset-top);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
   background-color: #FFFFFF;
   border-bottom-color: #E2E8F0;
   box-shadow: 0 0 0 0 rgba(12, 20, 39, 0);
@@ -617,7 +637,9 @@
 /* Right-hand cards */
 .fe-card { border-color: #E6EBF2; }
 .dark .fe-card { border-color: #1E293B; }
-.fe-card:hover { border-color: var(--fe-line); }
+@media (hover: hover) {
+  .fe-card:hover { border-color: var(--fe-line); }
+}
 .fe-card.is-active {
   border-color: var(--fe-ink);
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 26px -20px var(--fe-ink);
@@ -667,12 +689,14 @@
 .fe-vessel-dot {
   fill: var(--fe-ink);
 }
-.fe-vessel:hover .fe-vessel-bg {
-  opacity: 1;
-  stroke-width: 3.3;
-}
-.fe-vessel:hover .fe-vessel-halo {
-  opacity: 0.32;
+@media (hover: hover) {
+  .fe-vessel:hover .fe-vessel-bg {
+    opacity: 1;
+    stroke-width: 3.3;
+  }
+  .fe-vessel:hover .fe-vessel-halo {
+    opacity: 0.32;
+  }
 }
 .fe-vessel.is-active .fe-vessel-bg {
   opacity: 1;
@@ -693,7 +717,9 @@
   background-color: #FFFFFF;
   color: #475569;
 }
-.fe-legend:hover { border-color: var(--fe-line); color: var(--fe-ink); }
+@media (hover: hover) {
+  .fe-legend:hover { border-color: var(--fe-line); color: var(--fe-ink); }
+}
 .fe-legend.is-active {
   border-color: var(--fe-ink);
   background-color: var(--fe-tint);
@@ -715,17 +741,19 @@
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 30px -18px color-mix(in srgb, var(--pillar-colour) 55%, transparent);
   transition: box-shadow 250ms ease, border-color 250ms ease, transform 250ms ease;
 }
-.pillar-card:hover {
-  border-color: var(--pillar-colour);
-  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05), 0 18px 38px -16px color-mix(in srgb, var(--pillar-colour) 70%, transparent);
-}
 .dark .pillar-card {
   border-color: color-mix(in srgb, var(--pillar-colour) 60%, #0F1829);
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--pillar-colour) 18%, transparent), 0 14px 34px -18px color-mix(in srgb, var(--pillar-colour) 75%, transparent);
 }
-.dark .pillar-card:hover {
-  border-color: color-mix(in srgb, var(--pillar-colour) 85%, #FFFFFF);
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--pillar-colour) 30%, transparent), 0 20px 42px -16px color-mix(in srgb, var(--pillar-colour) 90%, transparent);
+@media (hover: hover) {
+  .pillar-card:hover {
+    border-color: var(--pillar-colour);
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05), 0 18px 38px -16px color-mix(in srgb, var(--pillar-colour) 70%, transparent);
+  }
+  .dark .pillar-card:hover {
+    border-color: color-mix(in srgb, var(--pillar-colour) 85%, #FFFFFF);
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--pillar-colour) 30%, transparent), 0 20px 42px -16px color-mix(in srgb, var(--pillar-colour) 90%, transparent);
+  }
 }
 
 /* Unified Advisory Hero + SmarterHomes proof container */

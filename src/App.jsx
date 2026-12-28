@@ -157,7 +157,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white dark:bg-canvas-dark text-ink-900 dark:text-gray-100 flex flex-col font-serif transition-colors duration-300">
+    <div className="min-h-dvh bg-white dark:bg-canvas-dark text-ink-900 dark:text-gray-100 flex flex-col font-serif transition-colors duration-300">
       <Navbar
         currentPath={currentPath}
         onNavigate={handleNavigate}

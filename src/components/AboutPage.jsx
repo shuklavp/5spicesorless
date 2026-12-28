@@ -6,7 +6,7 @@ import Img from './Img.jsx';
 export default function AboutPage({ onNavigate }) {
   const [portraitError, setPortraitError] = useState(false);
   return (
-    <div className="min-h-screen pt-32 pb-24 px-6 md:px-12 bg-white dark:bg-canvas-dark relative transition-colors duration-300">
+    <div className="min-h-dvh pt-32 pb-24 px-6 md:px-12 bg-white dark:bg-canvas-dark relative transition-colors duration-300">
       <div className="max-w-6xl mx-auto">
         
         
@@ -127,7 +127,7 @@ export default function AboutPage({ onNavigate }) {
               href="https://www.linkedin.com/in/vivekshukla/"
               target="_blank"
               rel="noreferrer"
-              className="edge-lit-dm flex items-center justify-between p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-cobalt-500 group transition-all"
+              className="edge-lit-dm flex items-center justify-between p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-cobalt-500 group transition-[border-color,color,background-color,box-shadow]"
             >
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-xl bg-cobalt-50 dark:bg-cobalt-950/60 border border-cobalt-200 dark:border-cobalt-900 flex items-center justify-center text-cobalt-600 dark:text-cobalt-400">
@@ -150,7 +150,7 @@ export default function AboutPage({ onNavigate }) {
               href="https://x.com/vivekshukla"
               target="_blank"
               rel="noreferrer"
-              className="edge-lit-dm flex items-center justify-between p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-ink-900 dark:hover:border-white group transition-all"
+              className="edge-lit-dm flex items-center justify-between p-4 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder hover:border-ink-900 dark:hover:border-white group transition-[border-color,color,background-color,box-shadow]"
             >
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-xl bg-ink-100 dark:bg-ink-800 border border-ink-200 dark:border-ink-700 flex items-center justify-center text-ink-900 dark:text-white">
@@ -211,7 +211,7 @@ export default function AboutPage({ onNavigate }) {
             <div className="pt-2 flex flex-wrap items-center gap-4">
               <a
                 href="/stories/"
-                className="px-6 py-3.5 rounded-full border-2 border-canvas-border dark:border-canvas-darkBorder hover:border-berry-600 text-ink-900 dark:text-white text-xs font-bold font-mono tracking-wider uppercase transition-all inline-flex items-center gap-2"
+                className="px-6 py-3.5 rounded-full border-2 border-canvas-border dark:border-canvas-darkBorder hover:border-berry-600 text-ink-900 dark:text-white text-xs font-bold font-mono tracking-wider uppercase transition-[border-color,color,background-color,box-shadow] inline-flex items-center gap-2"
               >
                 <span>Explore Stories &amp; Lessons</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />

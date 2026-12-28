@@ -9,7 +9,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#070D1B] text-slate-300 border-t border-[#18233C] py-16 px-6 md:px-12 transition-colors duration-300">
+    <footer className="bg-[#070D1B] text-slate-300 border-t border-[#18233C] pt-16 pb-[calc(4rem+env(safe-area-inset-bottom))] px-6 md:px-12 transition-colors duration-300">
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
         
         {/* Brand Column */}

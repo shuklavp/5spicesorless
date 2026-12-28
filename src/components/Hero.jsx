@@ -20,7 +20,7 @@ export default function Hero() {
             <div className="mt-8 sm:mt-10 flex flex-wrap gap-4 items-center">
               <a
                 href="#desks"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#DE2573] hover:bg-[#c41e63] text-white font-mono text-xs tracking-wider uppercase font-semibold shadow-sm transition-all duration-200"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#DE2573] hover:bg-[#c41e63] text-white font-mono text-xs tracking-wider uppercase font-semibold shadow-sm transition-[transform,background-color,border-color,color,box-shadow] duration-200"
               >
                 <span>Read Selected Essays</span>
                 <span className="text-sm">↗</span>
@@ -28,7 +28,7 @@ export default function Hero() {
 
               <a
                 href="/advisory/"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-ink-900 dark:border-ink-200 text-ink-900 dark:text-white hover:bg-ink-50 dark:hover:bg-ink-800 font-mono text-xs tracking-wider uppercase font-semibold transition-all duration-200"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-ink-900 dark:border-ink-200 text-ink-900 dark:text-white hover:bg-ink-50 dark:hover:bg-ink-800 font-mono text-xs tracking-wider uppercase font-semibold transition-[transform,background-color,border-color,color,box-shadow] duration-200"
               >
                 <span>Advisory for Founders</span>
                 <span className="text-sm">↗</span>
@@ -42,12 +42,12 @@ export default function Hero() {
               <Img priority sizes="(min-width: 1024px) 440px, 90vw"
                 src="/sketches/house-sketch.png"
                 alt=""
-                className="w-full h-full object-contain select-none dark:hidden transition-all duration-300"
+                className="w-full h-full object-contain select-none dark:hidden transition-opacity duration-300"
               />
               <Img priority sizes="(min-width: 1024px) 440px, 90vw"
                 src="/sketches/house-sketch-dark.png"
                 alt=""
-                className="w-full h-full object-contain select-none hidden dark:block transition-all duration-300"
+                className="w-full h-full object-contain select-none hidden dark:block transition-opacity duration-300"
               />
             </div>
           </div>
