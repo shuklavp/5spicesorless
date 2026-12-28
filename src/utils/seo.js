@@ -23,6 +23,7 @@ export const OG_IMAGES = {
   'the-art-of-the-blank-page': 'Blue ink sketch of people around a meeting-room table, one man listening with a notebook beside him.',
   'the-best-time-to-start-your-own-company': 'Blue ink sketch of two hands holding a purchase order.',
   'stop-being-a-startup': 'Blue ink sketch of a long document checklist beside a stack of ring binders, a tied folder, a board folder and a pen.',
+  'same-dough-different-kitchens': 'Blue ink sketch of a cook rolling a paratha on a wooden board beside a tawa, and a mamak cook stretching roti canai over a griddle.',
 };
 
 export function absoluteUrl(pathOrUrl, site) {
