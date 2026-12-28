@@ -763,3 +763,60 @@
 .dark .advisory-hero-merged {
   background: linear-gradient(180deg, #0B1220 0%, #0E1729 52%, #111C31 100%);
 }
+
+/* Comparison table inside a story (Same Dough, Different Kitchens).
+   Hairline rules for structure, no card, no shadow. Scrolls sideways on narrow phones. */
+.story-prose .story-table-wrap {
+  margin: 2rem 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.story-prose .story-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+.story-prose .story-table th,
+.story-prose .story-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 1px solid #E2E8F0;
+}
+.story-prose .story-table th {
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0C1427;
+  border-bottom: 1px solid #CBD5E1;
+}
+.story-prose .story-table td:first-child {
+  font-weight: 600;
+  color: #0C1427;
+  white-space: nowrap;
+}
+.dark .story-prose .story-table th,
+.dark .story-prose .story-table td {
+  border-bottom-color: #1E293B;
+}
+.dark .story-prose .story-table th,
+.dark .story-prose .story-table td:first-child {
+  color: #E8EDF5;
+}
+@media (max-width: 640px) {
+  .story-prose .story-table {
+    font-size: 0.9rem;
+  }
+  .story-prose .story-table th,
+  .story-prose .story-table td {
+    padding: 0.6rem 0.6rem;
+  }
+  .story-prose .story-table td:first-child {
+    white-space: normal;
+    min-width: 7.5rem;
+  }
+}
