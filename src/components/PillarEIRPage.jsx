@@ -69,7 +69,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#1A1A1A] font-serif selection:bg-[#5B3DF5]/20 selection:text-[#111111]">
+    <div className="min-h-dvh bg-[#FAF8F5] text-[#1A1A1A] font-serif selection:bg-[#5B3DF5]/20 selection:text-[#111111]">
       
       {/* 1. ATMOSPHERIC ARCHITECTURAL BANNER (OXFORD NAVY & BLUEPRINT DRAFTING) */}
       <section className="relative w-full bg-[#090E1D] text-white pt-32 pb-24 px-6 md:px-12 lg:px-16 overflow-hidden border-b border-[#1E263D]">
@@ -310,7 +310,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="e.g. Vikram Singhal"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
 
@@ -325,7 +325,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="vikram@venturefund.com"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
               </div>
@@ -341,7 +341,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
                     value={formData.fund}
                     onChange={handleChange}
                     placeholder="Fund or studio name"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
 
@@ -353,7 +353,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
                     name="rhythm"
                     value={formData.rhythm}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   >
                     <option value="Immediate (Next 2 to 4 weeks)">Immediate (Next 2 to 4 weeks)</option>
                     <option value="Upcoming Quarter">Upcoming Quarter</option>
@@ -373,7 +373,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
                   value={formData.thesis}
                   onChange={handleChange}
                   placeholder="Briefly describe the category, business model, or operational bottleneck under review."
-                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#5B3DF5] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                 />
               </div>
 
@@ -386,7 +386,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
               <button
                 type="submit"
                 disabled={submitStatus === "submitting"}
-                className="w-full py-4 rounded-xl bg-[#5B3DF5] hover:bg-[#482ee0] text-white font-mono text-xs uppercase tracking-widest font-bold transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                className="w-full py-4 rounded-xl bg-[#5B3DF5] hover:bg-[#482ee0] text-white font-mono text-xs uppercase tracking-widest font-bold transition-[transform,background-color,color,box-shadow] shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
               >
                 <span>{submitStatus === "submitting" ? "Sending..." : "Request a Conversation"}</span>
                 <Send className="w-4 h-4" />

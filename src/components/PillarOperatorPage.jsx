@@ -68,7 +68,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#1A1A1A] font-sans selection:bg-[#E11D74]/20 selection:text-[#111111]">
+    <div className="min-h-dvh bg-[#FAF8F5] text-[#1A1A1A] font-sans selection:bg-[#E11D74]/20 selection:text-[#111111]">
       
       {/* ========================================================================= */}
       {/* 1. ATMOSPHERIC ARCHITECTURAL BANNER (MIDNIGHT SLATE & STUDY SKETCH)     */}
@@ -341,7 +341,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="e.g. Arjun Mehta"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
 
@@ -356,7 +356,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="arjun@company.com"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
               </div>
@@ -372,7 +372,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                     value={formData.company}
                     onChange={handleChange}
                     placeholder="Company name or sector"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
 
@@ -384,7 +384,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                     name="stage"
                     value={formData.stage}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   >
                     <option value="Seed (10 to 20 people)">Seed (10 to 20 people)</option>
                     <option value="Post-Seed / Series A (20 to 50 people)">Post-Seed / Series A (20 to 50 people)</option>
@@ -405,7 +405,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
                   value={formData.bottleneck}
                   onChange={handleChange}
                   placeholder="What is slowing execution down right now? Where is the team feeling the most friction?"
-                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#E11D74] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                 />
               </div>
 
@@ -418,7 +418,7 @@ export default function PillarOperatorPage({ onNavigate, isDark }) {
               <button
                 type="submit"
                 disabled={submitStatus === 'submitting'}
-                className="w-full py-4 rounded-xl bg-[#BC5259] hover:bg-[#a6474e] text-white font-mono text-xs uppercase tracking-widest font-bold transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                className="w-full py-4 rounded-xl bg-[#BC5259] hover:bg-[#a6474e] text-white font-mono text-xs uppercase tracking-widest font-bold transition-[transform,background-color,color,box-shadow] shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
               >
                 <span>{submitStatus === 'submitting' ? 'Sending...' : 'Request a Conversation'}</span>
                 <Send className="w-4 h-4" />

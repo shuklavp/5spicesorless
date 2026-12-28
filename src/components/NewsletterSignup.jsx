@@ -79,7 +79,7 @@ export default function NewsletterSignup({ id = 'newsletter', className = '' }) 
                 placeholder="you@example.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="flex-1 min-w-0 rounded-full border border-ink-300 dark:border-canvas-darkBorder bg-white dark:bg-canvas-dark px-5 py-3 text-sm text-ink-900 dark:text-white placeholder:text-ink-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-ink-900 dark:focus-visible:ring-white"
+                className="flex-1 min-w-0 rounded-full border border-ink-300 dark:border-canvas-darkBorder bg-white dark:bg-canvas-dark px-5 py-3 text-base sm:text-sm text-ink-900 dark:text-white placeholder:text-ink-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-ink-900 dark:focus-visible:ring-white"
               />
               <button
                 type="submit"

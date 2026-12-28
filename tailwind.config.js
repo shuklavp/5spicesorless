@@ -4,6 +4,9 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx,astro}",
   ],
+  future: {
+    hoverOnlyWhenSupported: true,
+  },
   darkMode: 'class',
   theme: {
     extend: {

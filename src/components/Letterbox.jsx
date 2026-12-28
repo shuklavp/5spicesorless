@@ -202,7 +202,7 @@ export default function Letterbox() {
                         type="button"
                         key={cat.id}
                         onClick={() => setSelectedCategory(cat.id)}
-                        className={`p-4 rounded-2xl border text-left transition-all flex flex-col justify-between ${
+                        className={`p-4 rounded-2xl border text-left transition-colors flex flex-col justify-between ${
                           isSelected
                             ? 'bg-berry-50 dark:bg-berry-950/40 border-berry-600 dark:border-berry-500 shadow-sm ring-1 ring-berry-600'
                             : 'bg-white dark:bg-canvas-dark border-canvas-border dark:border-canvas-darkBorder hover:border-berry-300'
@@ -236,7 +236,7 @@ export default function Letterbox() {
                   value={formData.question}
                   onChange={(e) => setFormData({ ...formData, question: e.target.value })}
                   placeholder="Ask about personal perspective, a culinary rescue with five spices, or a founder dilemma..."
-                  className="w-full px-4 py-3.5 rounded-2xl bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder text-sm text-ink-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-berry-600 focus:border-berry-600 resize-none leading-relaxed shadow-inner"
+                  className="w-full px-4 py-3.5 rounded-2xl bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder text-base sm:text-sm text-ink-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-berry-600 focus:border-berry-600 resize-none leading-relaxed shadow-inner"
                 />
               </div>
 
@@ -267,7 +267,7 @@ export default function Letterbox() {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder={isAnonymous ? "Anonymous Pen Name (e.g. 'Founder in Delhi')" : "Your Name"}
-                      className="w-full px-4 py-3 rounded-2xl bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder text-sm text-ink-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-berry-600 focus:border-berry-600"
+                      className="w-full px-4 py-3 rounded-2xl bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder text-base sm:text-sm text-ink-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-berry-600 focus:border-berry-600"
                     />
                   </div>
 
@@ -277,7 +277,7 @@ export default function Letterbox() {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="Optional: Email (to receive alert if answered)"
-                      className="w-full px-4 py-3 rounded-2xl bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder text-sm text-ink-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-berry-600 focus:border-berry-600"
+                      className="w-full px-4 py-3 rounded-2xl bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder text-base sm:text-sm text-ink-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-berry-600 focus:border-berry-600"
                     />
                   </div>
                 </div>
@@ -293,7 +293,7 @@ export default function Letterbox() {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-berry-600 hover:bg-berry-700 disabled:opacity-60 text-white font-bold text-xs font-mono tracking-wider uppercase transition-all shadow-md shadow-berry-600/20 flex items-center justify-center gap-2"
+                  className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-berry-600 hover:bg-berry-700 disabled:opacity-60 text-white font-bold text-xs font-mono tracking-wider uppercase transition-[transform,background-color,color,box-shadow] shadow-md shadow-berry-600/20 flex items-center justify-center gap-2"
                 >
                   {isSubmitting ? (
                     <>

@@ -69,7 +69,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#1A1A1A] font-serif selection:bg-[#BC5259]/20 selection:text-[#111111]">
+    <div className="min-h-dvh bg-[#FAF8F5] text-[#1A1A1A] font-serif selection:bg-[#BC5259]/20 selection:text-[#111111]">
       
       {/* 1. ATMOSPHERIC ARCHITECTURAL BANNER (HERITAGE MAHOGANY & ARMCHAIR STUDY) */}
       <section className="relative w-full bg-[#180A0C] text-white pt-32 pb-24 px-6 md:px-12 lg:px-16 overflow-hidden border-b border-[#2C1316]">
@@ -310,7 +310,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="Your name"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
 
@@ -325,7 +325,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="your.email@domain.com"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
               </div>
@@ -341,7 +341,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                     value={formData.company}
                     onChange={handleChange}
                     placeholder="Company name or sector"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   />
                 </div>
 
@@ -353,7 +353,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                     name="stage"
                     value={formData.stage}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                   >
                     <option value="Seed / Series A (10 to 30 people)">Seed / Series A (10 to 30 people)</option>
                     <option value="Series B+ (30 to 100 people)">Series B+ (30 to 100 people)</option>
@@ -373,7 +373,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
                   value={formData.mind}
                   onChange={handleChange}
                   placeholder="Share where you are feeling friction or what decision you are wrestling with right now."
-                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-[#111111]"
+                  className="w-full px-4 py-3 rounded-xl border border-[#D5CEC5] focus:outline-none focus:ring-2 focus:ring-[#BC5259] focus:border-transparent font-serif bg-[#FAF8F5]/50 text-base text-[#111111]"
                 />
               </div>
 
@@ -386,7 +386,7 @@ export default function PillarConfidantPage({ onNavigate, isDark }) {
               <button
                 type="submit"
                 disabled={submitStatus === 'submitting'}
-                className="w-full py-4 rounded-xl bg-[#BC5259] hover:bg-[#a6474e] text-white font-mono text-xs uppercase tracking-widest font-bold transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                className="w-full py-4 rounded-xl bg-[#BC5259] hover:bg-[#a6474e] text-white font-mono text-xs uppercase tracking-widest font-bold transition-[transform,background-color,color,box-shadow] shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
               >
                 <span>{submitStatus === 'submitting' ? 'Sending...' : 'Send Confidential Note'}</span>
                 <Send className="w-4 h-4" />

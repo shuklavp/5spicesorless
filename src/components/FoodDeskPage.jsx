@@ -8,7 +8,7 @@ export default function FoodDeskPage() {
 
   return (
     <>
-      <div className="min-h-screen bg-canvas dark:bg-canvas-dark text-ink-900 dark:text-white pt-36 sm:pt-44 pb-20 transition-colors duration-300">
+      <div className="min-h-dvh bg-canvas dark:bg-canvas-dark text-ink-900 dark:text-white pt-36 sm:pt-44 pb-20 transition-colors duration-300">
       <div className="max-w-6xl mx-auto px-6 md:px-12">
         <a
           href="/"

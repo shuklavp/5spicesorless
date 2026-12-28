@@ -97,7 +97,7 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
   }, [normalizedCategory, searchQuery]);
 
   return (
-    <div className="min-h-screen bg-[#FBF9F5] dark:bg-[#080D18] text-[#0C1427] dark:text-white transition-colors duration-300 pt-28 pb-16 px-6 md:px-12 flex flex-col justify-between">
+    <div className="min-h-dvh bg-[#FBF9F5] dark:bg-[#080D18] text-[#0C1427] dark:text-white transition-colors duration-300 pt-28 pb-16 px-6 md:px-12 flex flex-col justify-between">
       <div className="max-w-6xl mx-auto space-y-12 w-full">
         
         {/* Navigation Breadcrumb */}
@@ -161,7 +161,7 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
             {config.themes.map((theme, idx) => (
               <div 
                 key={idx} 
-                className="edge-lit-dm p-6 rounded-2xl bg-white/95 dark:bg-[#0F1829]/95 backdrop-blur-sm border border-slate-200/90 dark:border-slate-800 space-y-2.5 shadow-[0_10px_25px_-5px_rgba(0,0,0,0.05)] transition-all hover:shadow-[0_15px_30px_-5px_rgba(0,0,0,0.08)]"
+                className="edge-lit-dm p-6 rounded-2xl bg-white/95 dark:bg-[#0F1829]/95 backdrop-blur-sm border border-slate-200/90 dark:border-slate-800 space-y-2.5 shadow-[0_10px_25px_-5px_rgba(0,0,0,0.05)] transition-[transform,border-color,box-shadow,background-color] hover:shadow-[0_15px_30px_-5px_rgba(0,0,0,0.08)]"
               >
                 <span className="text-xs font-mono uppercase tracking-wider text-[#0C1427] dark:text-white font-bold block">
                   {theme.label}
@@ -193,7 +193,7 @@ export default function DeskPage({ category = 'stories', onNavigate }) {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search essays by keyword..."
-                className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white dark:bg-[#0F1829] border border-slate-200 dark:border-slate-800 text-xs text-[#0C1427] dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#C2185B] focus:border-[#C2185B]"
+                className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white dark:bg-[#0F1829] border border-slate-200 dark:border-slate-800 text-base sm:text-xs text-[#0C1427] dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-[#C2185B] focus:border-[#C2185B]"
               />
             </div>
           </div>

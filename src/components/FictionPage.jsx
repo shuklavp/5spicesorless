@@ -8,7 +8,7 @@ export default function FictionPage({ onNavigate, isDark }) {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] dark:bg-canvas-dark text-[#1A1A1A] dark:text-white transition-colors duration-300 font-serif pt-32 pb-24 px-6 md:px-12 selection:bg-[#BC5259]/20 selection:text-[#111111] dark:text-white">
+    <div className="min-h-dvh bg-[#FAF8F5] dark:bg-canvas-dark text-[#1A1A1A] dark:text-white transition-colors duration-300 font-serif pt-32 pb-24 px-6 md:px-12 selection:bg-[#BC5259]/20 selection:text-[#111111] dark:text-white">
       <div className="max-w-6xl mx-auto">
         
         {/* Back Navigation */}

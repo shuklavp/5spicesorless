@@ -27,7 +27,7 @@ export default function StoryPage({ slug, onNavigate }) {
   };
 
   return (
-    <div className="min-h-screen pt-32 pb-24 px-6 md:px-12 bg-white dark:bg-canvas-dark text-ink-900 dark:text-white transition-colors duration-300">
+    <div className="min-h-dvh pt-32 pb-24 px-6 md:px-12 bg-white dark:bg-canvas-dark text-ink-900 dark:text-white transition-colors duration-300">
       <div className="max-w-3xl mx-auto">
         
         {/* Breadcrumb Navigation */}
@@ -503,7 +503,7 @@ export default function StoryPage({ slug, onNavigate }) {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6 border-t border-canvas-border dark:border-canvas-darkBorder">
             <div
               onClick={() => onNavigate(`/stories/${prevEssay.slug}`)}
-              className="p-6 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder cursor-pointer hover:border-berry-600 transition-all"
+              className="p-6 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder cursor-pointer hover:border-berry-600 transition-[transform,border-color,box-shadow,background-color]"
             >
               <span className="text-[11px] font-mono text-ink-400 uppercase tracking-wider block mb-1">
                 ← Previous Essay
@@ -515,7 +515,7 @@ export default function StoryPage({ slug, onNavigate }) {
 
             <div
               onClick={() => onNavigate(`/stories/${nextEssay.slug}`)}
-              className="p-6 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder cursor-pointer hover:border-berry-600 transition-all text-left sm:text-right"
+              className="p-6 rounded-2xl bg-canvas-subtle dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder cursor-pointer hover:border-berry-600 transition-[transform,border-color,box-shadow,background-color] text-left sm:text-right"
             >
               <span className="text-[11px] font-mono text-ink-400 uppercase tracking-wider block mb-1">
                 Next Essay →

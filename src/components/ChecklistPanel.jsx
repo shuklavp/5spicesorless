@@ -26,7 +26,7 @@ const SECTIONS = [
 ];
 
 const inputClass =
-  'w-full px-4 py-3 rounded-2xl bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder text-sm text-ink-900 dark:text-white placeholder:text-ink-400 focus:outline-none focus:ring-2 focus:ring-berry-600 focus:border-berry-600';
+  'w-full px-4 py-3 rounded-2xl bg-white dark:bg-canvas-dark border border-canvas-border dark:border-canvas-darkBorder text-base sm:text-sm text-ink-900 dark:text-white placeholder:text-ink-400 focus:outline-none focus:ring-2 focus:ring-berry-600 focus:border-berry-600';
 const labelClass =
   'block text-xs font-mono uppercase tracking-wider text-ink-700 dark:text-ink-200 font-bold mb-2';
 

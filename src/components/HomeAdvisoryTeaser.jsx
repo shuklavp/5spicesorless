@@ -132,7 +132,7 @@ export default function HomeAdvisoryTeaser() {
                   type="button"
                   onClick={() => setActiveIndex(idx)}
                   aria-pressed={activeIndex === idx}
-                  className={`px-4 py-2 rounded-full border text-xs font-mono uppercase tracking-wider font-semibold transition-all cursor-pointer ${
+                  className={`px-4 py-2 rounded-full border text-xs font-mono uppercase tracking-wider font-semibold transition-colors cursor-pointer ${
                     activeIndex === idx
                       ? `${p.activeTabClass} shadow-md`
                       : 'bg-white/10 border-white/25 text-white/85 hover:bg-white/20 hover:text-white'
@@ -147,7 +147,7 @@ export default function HomeAdvisoryTeaser() {
             <div className="flex items-center gap-3">
               <a
                 href="/advisory/"
-                className={`inline-flex items-center gap-2 px-7 py-2.5 rounded-full ${active.buttonBg} text-xs font-mono uppercase tracking-widest font-bold transition-all shadow-md hover:scale-[1.02]`}
+                className={`inline-flex items-center gap-2 px-7 py-2.5 rounded-full ${active.buttonBg} text-xs font-mono uppercase tracking-widest font-bold transition-[transform,background-color,color,box-shadow] shadow-md hover:scale-[1.02]`}
               >
                 <span>See Advisory Options</span>
                 <ArrowUpRight className="w-4 h-4" />

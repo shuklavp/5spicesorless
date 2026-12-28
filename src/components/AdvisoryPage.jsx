@@ -122,7 +122,7 @@ export default function AdvisoryPage({ onNavigate }) {
   };
 
   return (
-    <div className="min-h-screen bg-[#F1F2F4] dark:bg-[#080D18] text-[#0F172A] dark:text-[#F8FAFC] transition-colors duration-300">
+    <div className="min-h-dvh bg-[#F1F2F4] dark:bg-[#080D18] text-[#0F172A] dark:text-[#F8FAFC] transition-colors duration-300">
       <div className="pt-36 sm:pt-44 pb-24 max-w-6xl mx-auto px-6 space-y-20">
 
         {/* SECTION 1: UNIFIED HERO & SMARTERHOMES PROOF */}
@@ -149,7 +149,7 @@ export default function AdvisoryPage({ onNavigate }) {
               </div>
 
               <div className="pt-2 flex flex-wrap gap-4">
-                <a href="#collaboration-modes" className="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full text-white text-xs font-mono uppercase tracking-widest font-bold bg-[#146B53] hover:bg-[#0E523F] transition-all shadow-md">
+                <a href="#collaboration-modes" className="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full text-white text-xs font-mono uppercase tracking-widest font-bold bg-[#146B53] hover:bg-[#0E523F] transition-[transform,background-color,border-color,color,box-shadow] shadow-md">
                   Start a Conversation
                   <ArrowRight className="w-3.5 h-3.5" />
                 </a>
@@ -247,7 +247,7 @@ export default function AdvisoryPage({ onNavigate }) {
                   <div className="pt-8">
                     <a
                       href={pillar.path}
-                      className="w-full py-3.5 px-6 rounded-full text-white text-xs font-mono tracking-wide uppercase transition-all shadow-md flex items-center justify-center gap-2 group-hover:opacity-95"
+                      className="w-full py-3.5 px-6 rounded-full text-white text-xs font-mono tracking-wide uppercase transition-[transform,background-color,border-color,color,box-shadow] shadow-md flex items-center justify-center gap-2 group-hover:opacity-95"
                       style={{ backgroundColor: pillar.color }}
                     >
                       {pillar.ctaLabel}
@@ -324,7 +324,7 @@ export default function AdvisoryPage({ onNavigate }) {
             </div>
             <a
               href="/resources/"
-              className="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full text-white text-xs font-mono uppercase tracking-widest font-bold bg-[#146B53] hover:bg-[#0E523F] transition-all shadow-md whitespace-nowrap self-start md:self-auto"
+              className="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-full text-white text-xs font-mono uppercase tracking-widest font-bold bg-[#146B53] hover:bg-[#0E523F] transition-[transform,background-color,border-color,color,box-shadow] shadow-md whitespace-nowrap self-start md:self-auto"
             >
               See the resources
               <ArrowRight className="w-3.5 h-3.5" />
@@ -378,7 +378,7 @@ export default function AdvisoryPage({ onNavigate }) {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="e.g. Priyesh Patel"
-                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
+                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                     />
                   </div>
                   <div>
@@ -392,7 +392,7 @@ export default function AdvisoryPage({ onNavigate }) {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="priyesh@company.com"
-                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
+                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                     />
                   </div>
                 </div>
@@ -407,7 +407,7 @@ export default function AdvisoryPage({ onNavigate }) {
                       value={formData.venture}
                       onChange={(e) => setFormData({ ...formData, venture: e.target.value })}
                       placeholder="Company name or sector"
-                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
+                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                     />
                   </div>
                   <div>
@@ -417,7 +417,7 @@ export default function AdvisoryPage({ onNavigate }) {
                     <select id="adv-collaboration-mode"
                       value={formData.advisoryMode}
                       onChange={(e) => setFormData({ ...formData, advisoryMode: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
+                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                     >
                       <option value="A Working Partner">A Working Partner</option>
                       <option value="Testing Ground">Testing Ground</option>
@@ -434,7 +434,7 @@ export default function AdvisoryPage({ onNavigate }) {
                     <select id="adv-current-stage"
                       value={formData.stage}
                       onChange={(e) => setFormData({ ...formData, stage: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
+                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                     >
                       <option value="Seed">Seed (10-20 people)</option>
                       <option value="Post-Seed / Series A">Post-Seed / Series A (20-50 people)</option>
@@ -449,7 +449,7 @@ export default function AdvisoryPage({ onNavigate }) {
                     <select id="adv-desired-timeline"
                       value={formData.timeline}
                       onChange={(e) => setFormData({ ...formData, timeline: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
+                      className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                     >
                       <option value="Immediate (Next 2-4 weeks)">Immediate (Next 2-4 weeks)</option>
                       <option value="Next Quarter Planning">Next Quarter Planning</option>
@@ -468,7 +468,7 @@ export default function AdvisoryPage({ onNavigate }) {
                     value={formData.bottleneck}
                     onChange={(e) => setFormData({ ...formData, bottleneck: e.target.value })}
                     placeholder="Briefly describe the problem, organisational challenge, or decision you are dealing with right now."
-                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white placeholder-gray-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
+                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] dark:bg-[#162342] border border-[#CBD5E1] dark:border-[#334155] text-ink-950 dark:text-white placeholder-gray-400 text-base sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#BC5259]"
                   />
                 </div>
 
@@ -482,7 +482,7 @@ export default function AdvisoryPage({ onNavigate }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-4 rounded-xl bg-[#BC5259] hover:bg-[#a6454c] text-white font-mono text-xs tracking-widest uppercase transition-all shadow-lg flex items-center justify-center gap-2 group"
+                  className="w-full py-4 rounded-xl bg-[#BC5259] hover:bg-[#a6454c] text-white font-mono text-xs tracking-widest uppercase transition-[transform,background-color,border-color,color,box-shadow] shadow-lg flex items-center justify-center gap-2 group"
                 >
                   {isSubmitting ? 'Sending Enquiry...' : 'Request a Conversation'}
                   <Send className="w-4 h-4 transition-transform group-hover:translate-x-1" />

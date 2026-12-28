@@ -78,13 +78,13 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
           <Img eager sizes="160px"
             src="/branding/logo.png"
             alt="5 Spices or Less"
-            className="h-14 sm:h-16 md:h-18 w-auto object-contain dark:hidden transition-all duration-200"
+            className="h-14 sm:h-16 md:h-18 w-auto object-contain dark:hidden transition-opacity duration-200"
             onError={(e) => { e.currentTarget.src = '/logo.png'; }}
           />
           <Img sizes="160px"
             src="/branding/logo_dark.png"
             alt="5 Spices or Less"
-            className="h-14 sm:h-16 md:h-18 w-auto object-contain hidden dark:block transition-all duration-200"
+            className="h-14 sm:h-16 md:h-18 w-auto object-contain hidden dark:block transition-opacity duration-200"
             onError={(e) => { e.currentTarget.src = '/logo.png'; }}
           />
         </a>
@@ -103,7 +103,7 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
                   <a
                     key={item.label}
                     href={item.href}
-                    className="inline-flex items-center px-5 py-2.5 rounded-full bg-ink-900 hover:bg-ink-800 dark:bg-stone-100 dark:text-ink-950 dark:hover:bg-white text-white text-xs font-mono uppercase tracking-widest font-bold transition-all shadow-sm hover:scale-[1.02] ml-1.5"
+                    className="inline-flex items-center px-5 py-2.5 rounded-full bg-ink-900 hover:bg-ink-800 dark:bg-stone-100 dark:text-ink-950 dark:hover:bg-white text-white text-xs font-mono uppercase tracking-widest font-bold transition-[transform,background-color,color,box-shadow] shadow-sm hover:scale-[1.02] ml-1.5"
                   >
                     <span>{item.label}</span>
                   </a>
@@ -114,7 +114,7 @@ export default function Navbar({ currentPath = "/", activeCategory = "" }) {
                 <a
                   key={item.label}
                   href={item.href}
-                  className={`text-xs font-mono uppercase tracking-widest transition-all duration-200 px-3.5 py-1.5 rounded-full ${
+                  className={`text-xs font-mono uppercase tracking-widest transition-colors duration-200 px-3.5 py-1.5 rounded-full ${
                     active
                       ? 'bg-berry-50 text-berry-700 dark:bg-berry-950/60 dark:text-berry-300 font-bold border border-berry-200/80 dark:border-berry-800/80'
                       : 'text-ink-600 dark:text-ink-300 hover:text-berry-600 dark:hover:text-berry-400 font-semibold'

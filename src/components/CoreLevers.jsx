@@ -930,7 +930,7 @@ export default function CoreLevers() {
                     >
                       <span
                         className={
-                          'block h-2 rounded-full transition-all duration-200 motion-reduce:transition-none group-focus-visible:ring-2 group-focus-visible:ring-[#1C4094] ' +
+                          'block h-2 rounded-full transition-[width,background-color] duration-200 motion-reduce:transition-none group-focus-visible:ring-2 group-focus-visible:ring-[#1C4094] ' +
                           (on ? 'fe-accent-bg w-6' : 'w-2 bg-[#C3CEDD] dark:bg-[#3A4A66] group-hover:bg-[#8FA3C4]')
                         }
                       />

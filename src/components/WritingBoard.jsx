@@ -30,7 +30,7 @@ export default function WritingBoard() {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-2 rounded-full text-xs font-mono uppercase tracking-wider font-bold transition-all ${
+                className={`px-4 py-2 rounded-full text-xs font-mono uppercase tracking-wider font-bold transition-colors ${
                   selectedCategory === cat
                     ? 'bg-ink-900 text-white dark:bg-berry-600 dark:text-white shadow-sm'
                     : 'bg-white dark:bg-canvas-darkCard border border-canvas-border dark:border-canvas-darkBorder text-ink-600 dark:text-ink-200 hover:border-berry-500'
@@ -97,7 +97,7 @@ export default function WritingBoard() {
           </div>
           <a
             href="/stories/"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#0A1324] hover:bg-[#15233D] text-white text-xs font-mono uppercase tracking-widest font-bold transition-all shadow-md shrink-0"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-[#0A1324] hover:bg-[#15233D] text-white text-xs font-mono uppercase tracking-widest font-bold transition-[transform,background-color,color,box-shadow] shadow-md shrink-0"
           >
             <span>EXPLORE ALL ESSAYS & STORIES</span>
             <span>&rarr;</span>

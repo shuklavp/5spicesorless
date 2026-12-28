@@ -155,7 +155,7 @@ export default function ValueProps({ onNavigate }) {
                 id={item.id}
                 onMouseEnter={() => setHoveredIndex(index)}
                 onMouseLeave={() => setHoveredIndex(null)}
-                className={`relative rounded-[2rem] p-8 ${item.cardBg} ${item.border} border shadow-sm dark:shadow-xl transition-all duration-500 flex flex-col justify-between overflow-hidden cursor-default ${
+                className={`relative rounded-[2rem] p-8 ${item.cardBg} ${item.border} border shadow-sm dark:shadow-xl transition-[transform,border-color,box-shadow,background-color] duration-300 flex flex-col justify-between overflow-hidden cursor-default ${
                   isHovered ? '-translate-y-2 shadow-lg dark:shadow-2xl scale-[1.01]' : ''
                 }`}
               >
@@ -212,7 +212,7 @@ export default function ValueProps({ onNavigate }) {
                   {/* Only this round placeholder with arrow is clickable */}
                   <a
                     href={item.path}
-                    className={`w-11 h-11 rounded-full flex items-center justify-center transition-all duration-300 shadow-lg cursor-pointer ${item.arrowBg} hover:scale-110 active:scale-95`}
+                    className={`w-11 h-11 rounded-full flex items-center justify-center transition-[transform,background-color,color,box-shadow] duration-200 shadow-lg cursor-pointer ${item.arrowBg} hover:scale-110 active:scale-95`}
                     aria-label={`Go to ${item.title}`}
                   >
                     <ArrowRight className="w-5 h-5 stroke-[2.5]" />
