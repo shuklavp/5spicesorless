@@ -42,7 +42,7 @@ We took the opposite approach. We anchored everything in simplification.
 
 We sat down and looked at the candidate's journey with a completely blank page, asking elementary questions rooted in basic psychology: Why are we asking someone for ten pages of career history before we have shown them a single relevant job? Why are we creating barriers when our only goal is to welcome them in?
 
-We stripped away the clutter. We removed the unnecessary toppings, simplified the sign-up flow to its bare essentials, and focused entirely on candidate trust and speed.
+JobStreet was a Malaysian company and couldn't fully grasp the size and scale of India, so our sign-up drop-downs listed only a few top Indian cities. A candidate signing up from Jaisalmer couldn't find their city in the list and left the process. I added more cities and colleges to the drop-downs, and that helped candidates complete their sign-up.
 
 Within months, that quiet portal went from forty or fifty daily registrations to over 15,000 resume sign-ups every single day. We did not achieve that by being the loudest voice in the market. We achieved it by removing friction and listening to how ordinary people actually behaved.
 
