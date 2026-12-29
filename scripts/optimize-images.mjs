@@ -33,17 +33,22 @@ function referencedPaths() {
       const p = path.join(dir, e.name);
       if (e.isDirectory()) { if (e.name !== 'plugins') scan(p); continue; }
       if (!/\.(jsx?|astro|mdx?|json|mjs)$/.test(e.name) || e.name === 'image-manifest.json') continue;
-      for (const m of fs.readFileSync(p, 'utf8').matchAll(/\/[A-Za-z0-9_./-]+\.(?:png|jpe?g)\b/gi)) found.add(m[0]);
+      for (const m of fs.readFileSync(p, 'utf8').matchAll(/\/[A-Za-z0-9_./-]+\.(?:png|jpe?g|webp)\b/gi)) found.add(m[0]);
     }
   };
   scan(path.join(root, 'src'));
   // Also include sibling *-dark.png files for markdown/story illustrations when present in public/
+  // When no hand-made *-dark.png exists, include the automatic *-dark-auto.webp instead.
   for (const rel of [...found]) {
     if (rel.endsWith('.png') && !rel.endsWith('-dark.png')) {
       const darkRel = rel.replace(/\.png$/, '-dark.png');
-      if (fs.existsSync(path.join(publicDir, darkRel.slice(1)))) found.add(darkRel);
+      if (fs.existsSync(path.join(publicDir, darkRel.slice(1)))) { found.add(darkRel); continue; }
+      const autoRel = rel.replace(/\.png$/, '-dark-auto.webp');
+      if (fs.existsSync(path.join(publicDir, autoRel.slice(1)))) found.add(autoRel);
     }
   }
+  // Desk pages name their dark sketch explicitly; include any auto WebP they point at.
+  for (const rel of [...found]) if (rel.endsWith('-dark-auto.webp')) found.add(rel);
   return found;
 }
 const referenced = referencedPaths();
@@ -52,7 +57,7 @@ function walk(dir, acc = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
     if (e.isDirectory()) walk(p, acc);
-    else if (/\.(png|jpe?g)$/i.test(e.name)) acc.push(p);
+    else if (/\.(png|jpe?g)$/i.test(e.name) || /-dark-auto\.webp$/i.test(e.name)) acc.push(p);
   }
   return acc;
 }

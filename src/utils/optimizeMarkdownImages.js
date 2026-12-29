@@ -31,10 +31,19 @@ export function optimizeMarkdownImages(html) {
     const darkSrc = src.endsWith('.png') && !src.endsWith('-dark.png')
       ? src.replace(/\.png$/, '-dark.png')
       : null;
-    const darkEntry = darkSrc && manifest[darkSrc];
+    let darkEntry = darkSrc && manifest[darkSrc];
+    let darkFile = darkSrc;
+    // No hand-made dark file: fall back to the automatic dark-mode WebP, if one exists.
+    if (!darkEntry && darkSrc) {
+      const autoSrc = darkSrc.replace(/-dark\.png$/, '-dark-auto.webp');
+      if (manifest[autoSrc]) {
+        darkEntry = manifest[autoSrc];
+        darkFile = autoSrc;
+      }
+    }
     if (darkEntry) {
       const lightTag = buildTag(tag, src, entry, loading, 'dark:hidden');
-      const darkTag = buildTag(tag, darkSrc, darkEntry, loading, 'hidden dark:block');
+      const darkTag = buildTag(tag, darkFile, darkEntry, loading, 'hidden dark:block');
       return lightTag + darkTag;
     }
     const srcset = entry.variants.map((v) => `${v.src} ${v.w}w`).join(', ');

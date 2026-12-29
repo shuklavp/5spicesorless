@@ -91,7 +91,7 @@ export default function PillarEIRPage({ onNavigate, isDark }) {
           </a>
 
 
-          <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.05]">
+          <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white dark:text-[#E8EDF5] mb-6 leading-[1.05]">
             Testing New <span className="italic font-normal font-serif text-[#818CF8]">Ground</span>.
           </h1>
 

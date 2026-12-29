@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
+    "prebuild": "node scripts/make-dark-sketches.mjs && node scripts/optimize-images.mjs",
     "build": "NODE_OPTIONS='-r ./spoof-node.cjs' astro build",
     "preview": "astro preview",
     "optimize-images": "node scripts/optimize-images.mjs",
