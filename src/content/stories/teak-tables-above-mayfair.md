@@ -54,6 +54,4 @@ Looking back across thirty years, three simple truths remain clear:
 2. Lifelong Curiosity: Genuine education does not happen inside examination halls. It happens when you follow your curiosity down unexpected paths and read without an agenda.
 3. The Humility to Accept Help: Perhaps most vital of all, one must possess the humility to accept help.
 
-Too many capable people recognise their own deficiencies yet refuse to speak up, suffering in silence. Others allow pride and ego to swat away honest assistance when it is extended. Both impulses are tragic mistakes.
-
-Acknowledging that you cannot do everything alone, and accepting a generous hand to bridge your gaps, is not weakness. It is the very foundation upon which a lasting life is built.
+The library closed its doors in 2001, but I still remember those teak tables, where I first saw the green BMW in Autocar and where my girlfriend helped me find the right words in English. The goal I wrote down around 1997 gave me a direction. Reading widely at the library taught me to keep learning along the way, and accepting her help showed me that I didn't have to learn everything on my own.

@@ -104,6 +104,6 @@ If you are sitting at your desk today waiting for the ideal moment to build, rec
 
 Take the first step. Keep the slate clean, write in chalk, and leave the heavy legal binders on the shelf.
 
-The only things that truly matter are the customer on the line, the working product in the crate, and the quiet clarity to strip away everything else.
+So whenever someone asks me when they should leave their salary to build their own company, my answer is still the same: ***the best time to start is now***. Talk to your first customer and deliver what they need against a Purchase Order. The twenty-page contract can wait for a later day.
 
 > **Connected Note:** *Simplicity is not the absence of ambition; it is the ruthless elimination of administrative theatre so execution can breathe.*
