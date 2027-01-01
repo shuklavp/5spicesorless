@@ -35,8 +35,18 @@ const labelClass =
 function recordDownload() {
   try {
     const url = '/api/checklist-download';
-    if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob(['download'], { type: 'text/plain' }))) return;
-    fetch(url, { method: 'POST', keepalive: true }).catch(() => {});
+    const tracking = window.__5sDownloadTracking;
+    if (tracking && tracking.isOwner()) return;
+
+    // The function rechecks these flags and reduces the referrer to a hostname.
+    let ref = 'direct';
+    if (tracking) ref = tracking.getReferrer();
+    else if (document.referrer) {
+      try { ref = new URL(document.referrer).hostname || 'direct'; } catch (err) {}
+    }
+    const body = JSON.stringify({ ref });
+    if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], { type: 'text/plain' }))) return;
+    fetch(url, { method: 'POST', body, keepalive: true, credentials: 'same-origin' }).catch(() => {});
   } catch (err) {
     // Analytics must never get in the way of the download.
   }

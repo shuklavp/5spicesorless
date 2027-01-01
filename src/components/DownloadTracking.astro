@@ -1,0 +1,76 @@
+---
+// Owner-device exclusion and landing referrer for checklist download counts.
+// See README.md for the behaviour and the stored data.
+---
+<script is:inline>
+  (function () {
+    var KEY = '5s_owner';
+    var REF_KEY = '5s_landing_ref';
+
+    function readOwner() {
+      var owner = false;
+      try { if (localStorage.getItem(KEY) === '1') owner = true; } catch (e) {}
+      try { if (/(?:^|;\s*)5s_owner=1(?:;|$)/.test(document.cookie)) owner = true; } catch (e) {}
+      return owner;
+    }
+
+    function hostOf(value) {
+      if (!value) return 'direct';
+      try {
+        var parsed = new URL(value);
+        var host = parsed.hostname.toLowerCase().replace(/\.$/, '');
+        if (!host) return 'direct';
+        host = host.replace(/^www\./, '');
+        var current = location.hostname.toLowerCase().replace(/^www\./, '');
+        if (host === current || host === '5spicesorless.com' || /\.5spicesorless\.com$/.test(host) ||
+            host === '5spicesorless.pages.dev' || /\.5spicesorless\.pages\.dev$/.test(host)) return 'internal';
+        if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:' && parsed.protocol !== 'android-app:') return 'direct';
+        if (/^\d+\.\d+\.\d+\.\d+$/.test(host) || host.indexOf(':') !== -1 || host.indexOf('[') !== -1) return 'other';
+        return host;
+      } catch (e) {
+        return 'direct';
+      }
+    }
+
+    try {
+      var url = new URL(location.href);
+      var me = url.searchParams.get('me');
+      if (me === '1' || me === '0') {
+        var secure = location.protocol === 'https:' ? '; Secure' : '';
+        try {
+          if (me === '1') localStorage.setItem(KEY, '1');
+          else localStorage.removeItem(KEY);
+        } catch (e) {}
+        try {
+          document.cookie = me === '1'
+            ? KEY + '=1; Max-Age=63072000; Path=/; SameSite=Lax' + secure
+            : KEY + '=; Max-Age=0; Path=/; SameSite=Lax' + secure;
+        } catch (e) {}
+        url.searchParams.delete('me');
+        try {
+          history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+        } catch (e) {}
+        console.info(me === '1'
+          ? '5 Spices: checklist downloads from this browser will not be counted.'
+          : '5 Spices: checklist downloads from this browser will be counted again.');
+      }
+    } catch (e) {}
+
+    var landing = hostOf(document.referrer);
+    try {
+      if (readOwner()) {
+        sessionStorage.removeItem(REF_KEY);
+      } else {
+        var saved = sessionStorage.getItem(REF_KEY);
+        var external = landing !== 'direct' && landing !== 'internal';
+        if (saved && !external) landing = saved;
+        else sessionStorage.setItem(REF_KEY, landing);
+      }
+    } catch (e) {}
+
+    window.__5sDownloadTracking = {
+      isOwner: readOwner,
+      getReferrer: function () { return landing; }
+    };
+  })();
+</script>
