@@ -1,4 +1,5 @@
 ---
+import DownloadTracking from '../components/DownloadTracking.astro';
 import Navbar from '../components/Navbar.jsx';
 import Footer from '../components/Footer.jsx';
 import SeoHead from '../components/SeoHead.astro';
@@ -37,6 +38,7 @@ const currentPath = Astro.url.pathname;
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
+    <DownloadTracking />
     <!-- Apply the saved theme before first paint, so a saved dark mode never drops or flashes light on reload. -->
     <script is:inline>
       (function () {
