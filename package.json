@@ -15,7 +15,7 @@
   "dependencies": {
     "@astrojs/react": "^7.1.1",
     "@astrojs/rss": "^4.0.19",
-    "astro": "^7.4.2",
+    "astro": "^7.4.7",
     "front-matter": "^4.0.2",
     "lucide-react": "^0.344.0",
     "marked": "^18.1.1",
